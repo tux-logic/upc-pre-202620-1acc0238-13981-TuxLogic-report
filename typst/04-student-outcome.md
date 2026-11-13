@@ -104,4 +104,11 @@ Reconoce la necesidad del aprendizaje permanente para el desempeño profesional 
   ],
 )
 #v(0.5em)
+
+#set page(
+  paper: "a4",
+  flipped: false,
+  margin: (x: 2.5cm, top: 2.5cm, bottom: 2.5cm)
+)
+#pagebreak()
 ```

@@ -48,6 +48,7 @@ Como se describe en la **Tabla 3**, las actividades de modelado estratégico DDD
 | Artefacto | Plataforma | Descripción del Contenido | Enlace Público Oficial |
 | :--- | :--- | :--- | :--- |
 | **Tablero Scrum Sprint 1** | **Jira Software** | Proyecto Scrum `SHIFTIQ` con 6 Épicas, 11 Historias de Usuario (`US-01` a `US-08` y `TS-01` a `TS-03`), 18 tareas técnicas (`WI-01` a `WI-18`) y 45 Story Points completados en columna *Done*. | [https://tuxlogic.atlassian.net/jira/software/projects/SHIFTIQ/boards/1/backlog](https://tuxlogic.atlassian.net/jira/software/projects/SHIFTIQ/boards/1/backlog) |
+| **Tablero Scrum Sprint 2 (Hito AV2)** | **Jira Software** | Proyecto Scrum SHIFTIQ con 8 Historias de Usuario para aplicaciones móviles Flutter y Kotlin (US001, US002, US005, US006, US008, US012, US013, US014, US017, US018, US026), 20 tareas técnicas de trabajo (WI-21 a WI-40) y 42 Story Points completados en columna *Done*. | [https://tuxlogic.atlassian.net/jira/software/projects/SHIFTIQ/boards/1/backlog](https://tuxlogic.atlassian.net/jira/software/projects/SHIFTIQ/boards/1/backlog) |
 | **Tablero de EventStorming** | **Miro** | Dinámicas estratégicas de *Big Picture EventStorming*, *Domain Events*, *Process Modelling*, *Candidate Context Discovery*, *Domain Message Flows* y *Bounded Context Canvases*. | [https://miro.com/app/board/uXjVHoedhIo=/?share_link_id=281932799218](https://miro.com/app/board/uXjVHoedhIo=/?share_link_id=281932799218) |
 
 ---

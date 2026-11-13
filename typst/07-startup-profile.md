@@ -1,5 +1,4 @@
-`{=typst}
-= Capítulo I: Presentación del Proyecto
+# Capítulo I: Presentación del Proyecto
 
 ## 1.1. Startup Profile
 

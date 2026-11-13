@@ -62,6 +62,35 @@ De acuerdo con lo detallado en la *Tabla 2*, se presentan los registros de las e
 )
 
 #v(0.6em)
+
+#v(0.5em)
+==== Registro de Entrevistas de Validación de Producto (Sprint 2 -- Hito AV2)
+
+De acuerdo con lo detallado en la *Tabla 2B*, se presentan los registros y evidencias audiovisuales de las entrevistas de validación realizadas sobre las aplicaciones móviles del ecosistema ShiftIQ:
+
+#v(0.3em)
+#align(center)[
+  #text(weight: "bold")[Tabla 2B] \
+  #text(style: "italic")[Registro y evidencia audiovisual de entrevistas de validación de producto]
+]
+#v(0.3em)
+#table(
+  columns: (22%, 26%, 20%, 16%, 16%),
+  stroke: 0.4pt + rgb("#cbd5e1"),
+  inset: (x: 8pt, y: 6pt),
+  fill: (x, y) => if y == 0 { rgb("#1e3a8a") } else if calc.even(y) { rgb("#f8fafc") } else { white },
+  table.header(
+    [#text(fill: white, weight: "bold")[Entrevista]],
+    [#text(fill: white, weight: "bold")[Segmento / Solución]],
+    [#text(fill: white, weight: "bold")[Entrevistado]],
+    [#text(fill: white, weight: "bold")[Entrevistador]],
+    [#text(fill: white, weight: "bold")[Grabación]],
+  ),
+  [*Validación #1*], [Segmento 1 (Talleres B2B -- Flutter)], [Jaime López (08:15 min)], [Alan Mamani], [#link("https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241e299_upc_edu_pe/IQATzt9Ura9eRqvDxLhi-ApAAQ1rDgn0sD9jFSK8PjuWVqs?e=sNnmgx&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D")[Ver Video]],
+  [*Validación #2*], [Segmento 2 (Conductores B2C -- Kotlin)], [Fátima Trujillo (05:27 min)], [Jareth Vidal], [#link("https://drive.google.com/file/d/1NQ-v7RYPOU6eMQghPgucIBd6jVuR7s7T/view?usp=sharing")[Ver Video]],
+)
+#v(0.5em)
+
 === Anexo C: Gestión Ágil y Modelado Colaborativo (Jira Software y Miro)
 
 Como se describe en la *Tabla 3*, las actividades de modelado estratégico DDD y gestión ágil del proyecto se gestionan en las plataformas oficiales siguientes:
