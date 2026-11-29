@@ -24,7 +24,7 @@ Como se muestra en la *Tabla 1*, a continuación se presentan los repositorios o
   [*Project Report*], [Informe académico oficial del proyecto en formato Markdown y Typst PDF.], [#link("https://github.com/tux-logic/upc-pre-202620-1acc0238-13981-TuxLogic-report.git")[Repositorio Reporte]],
   [*Landing Page (Código)*], [Código fuente del sitio web comercial e informativo (HTML5, CSS3, JS).], [#link("https://github.com/tux-logic/Shiftiq-Landing-Page.git")[Repositorio Landing Page]],
   [*Landing Page (Despliegue)*], [Despliegue en producción en la nube de Vercel (100% operativo y responsive).], [#link("https://shiftiq-landing-page.vercel.app/")[shiftiq-landing-page.vercel.app]],
-  [*Backend API Platform (Código)*], [Microservicios RESTful con Spring Boot 3.5.5, Java 21, PostgreSQL y DDD.], [#link("https://github.com/tux-logic/shiftiq-platform.git")[Repositorio shiftiq-platform]],
+  [*Backend API Platform (Código)*], [Monolito Modular RESTful (7 Bounded Contexts + Shared/Analytics) con Spring Boot 4.0.6, Java 26, PostgreSQL 16 y DDD.], [#link("https://github.com/tux-logic/shiftiq-platform.git")[Repositorio shiftiq-platform]],
   [*Backend API (Despliegue)*], [Despliegue público en producción del servicio Backend RESTful en Render Cloud.], [#link("https://shiftiq-platform.onrender.com/")[shiftiq-platform.onrender.com]],
   [*Swagger UI / OpenAPI*], [Documentación interactiva y ejecución pública de endpoints REST en Render Cloud.], [#link("https://shiftiq-platform.onrender.com/swagger-ui/index.html")[Swagger UI en Render]],
   [*Workshop App (Flutter - Firebase)*], [Distribución y descarga del APK para talleres automotrices mediante Firebase App Distribution.], [#link("https://appdistribution.firebase.dev/i/40720f8e62ef7ca4")[Firebase App Distribution]],
