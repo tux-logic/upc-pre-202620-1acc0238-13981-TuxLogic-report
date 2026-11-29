@@ -2,11 +2,11 @@
 
 1. **Asociación Automotriz del Perú (AAP).** (2026). *Reporte de Venta e Inscripción de Vehículos Livianos y Pesados (Primer Bimestre 2026).* Asociación Automotriz del Perú. [https://www.aap.org.pe](https://www.aap.org.pe)
 
-2. **Bimboza, J., Cárdenas, L., & Mancheno, M.** (2023). Calidad del servicio y satisfacción del cliente. El caso del mantenimiento vehicular liviano. *Religación: Revista de Ciencias Sociales y Humanidades*, 8(35), 2–10. [https://doi.org/10.46652/rgn.v8i35.1019](https://doi.org/10.46652/rgn.v8i35.1019)
+2. **Bimboza Masaquiza, J. E., Cárdenas Mora, L. A., & Mancheno Saá, M. J.** (2023). Calidad del servicio y satisfacción del cliente. El caso del mantenimiento vehicular liviano. *Religación: Revista de Ciencias Sociales y Humanidades*, 8(35), e2301019. [https://doi.org/10.46652/rgn.v8i35.1019](https://doi.org/10.46652/rgn.v8i35.1019)
 
 3. **Brown, S.** (2020). *The C4 Model for Visualising Software Architecture: Context, Containers, Components and Code.* Leanpub. [https://c4model.com](https://c4model.com)
 
-4. **Chávez, J., & Moreno, D.** (2023). *Mejorar la disponibilidad en horas operativas de los equipos del departamento de mantenimiento y reparaciones utilizando el pilar de mejora enfocada de TPM* [Tesis de licenciatura, Universidad Peruana de Ciencias Aplicadas]. Repositorio Académico UPC.
+4. **Chavez Huarac, J. A., & Moreno Obregon, D. S.** (2023). *Mejorar la disponibilidad en horas operativas de los equipos del departamento de mantenimiento y reparaciones utilizando el pilar de mejora enfocada de TPM* [Trabajo de suficiencia profesional, Universidad Peruana de Ciencias Aplicadas]. Repositorio Académico UPC. [http://hdl.handle.net/10757/671437](http://hdl.handle.net/10757/671437)
 
 5. **Evans, E.** (2003). *Domain-Driven Design: Tackling Complexity in the Heart of Software.* Addison-Wesley Professional.
 
