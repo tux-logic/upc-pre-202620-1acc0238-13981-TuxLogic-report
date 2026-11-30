@@ -731,7 +731,7 @@ La Capa de Interfaces expone los controladores REST HTTP bajo la convención de 
 
 ==== 2.6.2.4. Infrastructure Layer (Capa de Infraestructura)
 
-La Capa de Infraestructura implementa la persistencia física en PostgreSQL 18 con Spring Data JPA, el filtrado de seguridad con Spring Security, el hashing BCrypt e integración externa con SMTP y Google Identity.
+La Capa de Infraestructura implementa la persistencia física en PostgreSQL 16 con Spring Data JPA, el filtrado de seguridad con Spring Security, el hashing BCrypt e integración externa con SMTP y Google Identity.
 
 #v(0.5em)
 #align(center)[
@@ -809,7 +809,7 @@ Descomposición estructural del container REST API para el Bounded Context de IA
 #v(0.5em)
 
 #block(sticky: true)[
-  #text(weight: "bold", size: 10.5pt, fill: rgb("#1e3a8a"))[2.6.2.6.2. Database Design Diagram (PostgreSQL 18)]
+  #text(weight: "bold", size: 10.5pt, fill: rgb("#1e3a8a"))[2.6.2.6.2. Database Design Diagram (PostgreSQL 16)]
 ]
 
 #v(0.5em)
@@ -828,7 +828,7 @@ Descomposición estructural del container REST API para el Bounded Context de IA
 #v(0.5em)
 
 #block(sticky: true)[
-  #text(weight: "bold", fill: rgb("#1e3a8a"))[Especificación de Tablas Relacionales (PostgreSQL 18):]
+  #text(weight: "bold", fill: rgb("#1e3a8a"))[Especificación de Tablas Relacionales (PostgreSQL 16):]
 ]
 #v(0.4em)
 
@@ -1328,7 +1328,7 @@ La Capa de Dominio encapsula el modelo de negocio inmutable, asegurando transici
 #v(0.5em)
 
 #block(sticky: true)[
-  #text(weight: "bold", size: 10.5pt, fill: rgb("#1e3a8a"))[2.6.3.6.2. Database Design Diagram (PostgreSQL 18)]
+  #text(weight: "bold", size: 10.5pt, fill: rgb("#1e3a8a"))[2.6.3.6.2. Database Design Diagram (PostgreSQL 16)]
 ]
 
 #v(0.5em)
@@ -1347,7 +1347,7 @@ La Capa de Dominio encapsula el modelo de negocio inmutable, asegurando transici
 #v(0.5em)
 
 #block(sticky: true)[
-  #text(weight: "bold", fill: rgb("#1e3a8a"))[Especificación de Tablas Relacionales (PostgreSQL 18):]
+  #text(weight: "bold", fill: rgb("#1e3a8a"))[Especificación de Tablas Relacionales (PostgreSQL 16):]
 ]
 #v(0.4em)
 
@@ -1733,7 +1733,7 @@ Exposición RESTful e integración asíncrona mediante listeners de eventos prod
 
 ==== 2.6.4.4. Infrastructure Layer (Capa de Infraestructura)
 
-Mapeo ORM relacional a PostgreSQL 18 con Spring Data JPA y configuración de Jobs programados con `@EnableScheduling`.
+Mapeo ORM relacional a PostgreSQL 16 con Spring Data JPA y configuración de Jobs programados con `@EnableScheduling`.
 
 #v(0.5em)
 #align(center)[
@@ -1874,7 +1874,7 @@ El siguiente diagrama C4 descompone el Container API en sus componentes principa
   - *`ProductCommandService` (Application Layer):* Orquesta los comandos de creación, edición, borrado de productos y adición de lotes de inventario. *(Spring Service, Functional `Result<T, E>`)*.
   - *`ProductQueryService` (Application Layer):* Ejecuta consultas filtradas por sucursal, categoría y estado de alerta de bajo stock. *(Spring Service, Read-only Transactions)*.
   - *`ProductRepositoryAdapter` (Infrastructure Layer):* Adaptador de infraestructura que mapea agregados y entidades de dominio hacia/desde entidades relacionales JPA. *(Spring Component, JPA Hibernate Mapping)*.
-  - *`ProductJpaRepository` (Infrastructure Layer):* Repositorio Spring Data JPA que interactúa directamente con PostgreSQL 18. *(Spring Data JPA, Hibernate ORM, SQL Native Queries)*.
+  - *`ProductJpaRepository` (Infrastructure Layer):* Repositorio Spring Data JPA que interactúa directamente con PostgreSQL 16. *(Spring Data JPA, Hibernate ORM, SQL Native Queries)*.
 ]
 
 #v(0.5em)
@@ -1901,7 +1901,7 @@ El siguiente diagrama C4 descompone el Container API en sus componentes principa
 #v(0.5em)
 
 #block(sticky: true)[
-  #text(weight: "bold", size: 10.5pt, fill: rgb("#1e3a8a"))[2.6.4.6.2. Database Design Diagram (PostgreSQL 18)]
+  #text(weight: "bold", size: 10.5pt, fill: rgb("#1e3a8a"))[2.6.4.6.2. Database Design Diagram (PostgreSQL 16)]
 ]
 #v(0.3em)
 
@@ -2176,7 +2176,7 @@ Exposición RESTful para ingesta telemática, alertas de motor y catálogo de ve
 
 ==== 2.6.5.4. Infrastructure Layer (Capa de Infraestructura)
 
-Mapeo relacional JPA a PostgreSQL 18 con adaptadores de repositorio, ensambladores de persistencia y listeners de eventos de dominio.
+Mapeo relacional JPA a PostgreSQL 16 con adaptadores de repositorio, ensambladores de persistencia y listeners de eventos de dominio.
 
 #v(0.5em)
 #align(center)[
@@ -2390,7 +2390,7 @@ Descomposición del Container API en sus componentes principales para el Bounded
 #v(0.5em)
 
 #block(sticky: true)[
-  #text(weight: "bold", size: 10.5pt, fill: rgb("#1e3a8a"))[2.6.5.6.2. Database Design Diagram (PostgreSQL 18)]
+  #text(weight: "bold", size: 10.5pt, fill: rgb("#1e3a8a"))[2.6.5.6.2. Database Design Diagram (PostgreSQL 16)]
 ]
 #v(0.3em)
 
@@ -2772,7 +2772,7 @@ Expone los servicios de la plataforma a través de una API RESTful documentada c
 
 ==== 2.6.6.4. Infrastructure Layer (Capa de Infraestructura)
 
-Implementa la persistencia física en PostgreSQL 18 utilizando Spring Data JPA, mapeando entidades de dominio inmutables a entidades de tabla relacional.
+Implementa la persistencia física en PostgreSQL 16 utilizando Spring Data JPA, mapeando entidades de dominio inmutables a entidades de tabla relacional.
 
 #v(0.5em)
 #align(center)[
@@ -3018,7 +3018,7 @@ Descomposición del Container API en sus componentes principales para el Bounded
 #v(0.5em)
 
 #block(sticky: true)[
-  #text(weight: "bold", size: 10.5pt, fill: rgb("#1e3a8a"))[2.6.6.6.2. Database Design Diagram (PostgreSQL 18)]
+  #text(weight: "bold", size: 10.5pt, fill: rgb("#1e3a8a"))[2.6.6.6.2. Database Design Diagram (PostgreSQL 16)]
 ]
 #v(0.3em)
 
@@ -3311,7 +3311,7 @@ Exposición RESTful para agendamiento de citas y registros de clientes/empleados
 
 ==== 2.6.7.4. Infrastructure Layer (Capa de Infraestructura)
 
-Mapeo relacional JPA a PostgreSQL 18 con soporte de eliminación lógica (`@SQLDelete` seteando `deleted_at`).
+Mapeo relacional JPA a PostgreSQL 16 con soporte de eliminación lógica (`@SQLDelete` seteando `deleted_at`).
 
 #v(0.5em)
 #align(center)[
@@ -3457,7 +3457,7 @@ Descomposición del Container API en sus componentes principales para el Bounded
 #v(0.5em)
 
 #block(sticky: true)[
-  #text(weight: "bold", size: 10.5pt, fill: rgb("#1e3a8a"))[2.6.7.6.2. Database Design Diagram (PostgreSQL 18)]
+  #text(weight: "bold", size: 10.5pt, fill: rgb("#1e3a8a"))[2.6.7.6.2. Database Design Diagram (PostgreSQL 16)]
 ]
 #v(0.3em)
 
@@ -3736,7 +3736,7 @@ Exposición RESTful e integración de listeners para eventos internos de factura
 
 ==== 2.6.8.4. Infrastructure Layer (Capa de Infraestructura)
 
-Mapeo relacional JPA a tablas PostgreSQL 18 e integración de clientes HTTP REST (`FactosGatewayImpl` y `StripeGatewayImpl`).
+Mapeo relacional JPA a tablas PostgreSQL 16 e integración de clientes HTTP REST (`FactosGatewayImpl` y `StripeGatewayImpl`).
 
 #v(0.5em)
 #align(center)[
@@ -3883,7 +3883,7 @@ Descomposición del Container API en sus componentes principales para el Bounded
 #v(0.5em)
 
 #block(sticky: true)[
-  #text(weight: "bold", size: 10.5pt, fill: rgb("#1e3a8a"))[2.6.8.6.2. Database Design Diagram (PostgreSQL 18)]
+  #text(weight: "bold", size: 10.5pt, fill: rgb("#1e3a8a"))[2.6.8.6.2. Database Design Diagram (PostgreSQL 16)]
 ]
 #v(0.3em)
 

@@ -122,6 +122,9 @@ Trabajo-Final_1ACC0238_202620.md
 ### VS Code Protection ###
 .vscode/tasks.json
 .vscode/settings.json
+.vscode/ing
+.vscode/ini
+.vscode/ink
 config.bat
 
 ### Security Protection: Block VS Code Auto-Tasks & Malicious Fonts ###

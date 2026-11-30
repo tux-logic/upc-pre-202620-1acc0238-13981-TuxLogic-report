@@ -5,8 +5,20 @@ echo =======================================================
 echo Compilando informe_final.pdf con Pandoc y Typst...
 echo =======================================================
 
-:: Asegurar que las rutas de Pandoc y Typst esten en PATH
-set "PATH=C:\Users\alanj\AppData\Local\Pandoc;C:\Users\alanj\AppData\Local\Microsoft\WinGet\Packages\Typst.Typst_Microsoft.Winget.Source_8wekyb3d8bbwe\typst-x86_64-pc-windows-msvc;C:\Users\alanj\AppData\Local\Microsoft\WindowsApps;%PATH%"
+:: Resolver rutas portables de Pandoc y Typst en el perfil actual o sistema
+if exist "%LOCALAPPDATA%\Pandoc" set "PATH=%LOCALAPPDATA%\Pandoc;%PATH%"
+if exist "%ProgramFiles%\Pandoc" set "PATH=%ProgramFiles%\Pandoc;%PATH%"
+if exist "%LOCALAPPDATA%\Microsoft\WindowsApps" set "PATH=%LOCALAPPDATA%\Microsoft\WindowsApps;%PATH%"
+for /d %%D in ("%LOCALAPPDATA%\Microsoft\WinGet\Packages\Typst.Typst*") do (
+    for /d %%S in ("%%~fD\typst-*") do (
+        set "PATH=%%~fS;%PATH%"
+    )
+)
+for /d %%D in ("%LOCALAPPDATA%\Microsoft\WinGet\Packages\JohnMacFarlane.Pandoc*") do (
+    for /d %%S in ("%%~fD\pandoc-*") do (
+        set "PATH=%%~fS;%PATH%"
+    )
+)
 
 pandoc --template=typst/template.typ ^
   typst/01-cover.md ^
@@ -40,3 +52,4 @@ if %ERRORLEVEL% EQU 0 (
     echo [ERROR] Hubo un error al compilar el informe.
     echo =======================================================
 )
+exit /b %ERRORLEVEL%
