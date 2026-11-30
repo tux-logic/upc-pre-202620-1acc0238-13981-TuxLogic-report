@@ -425,7 +425,7 @@ Ejemplos tomados de los repositorios del proyecto:
 
 === 4.1.3. Source Code Style Guide & Conventions
 
-En esta sección se definen las guías de referencia y las convenciones de nomenclatura que el equipo adopta para cada lenguaje usado en ShiftIQ: HTML, CSS y JavaScript en la Landing Page; Java con Spring Boot, RESTful API y PostgreSQL en los Web Services; Gherkin en los criterios de aceptación; y TypeScript con Angular y Kotlin en las aplicaciones cliente. Como regla general, los nombres de archivos, clases, variables, comentarios técnicos y commits se escriben en *inglés*, y los textos que ve el usuario se manejan en español e inglés mediante archivos de traducción.
+En esta sección se definen las guías de referencia y las convenciones de nomenclatura que el equipo adopta para cada lenguaje usado en ShiftIQ: HTML, CSS y JavaScript en la Landing Page; Java con Spring Boot, RESTful API y PostgreSQL en los Web Services; Gherkin en los criterios de aceptación; y Flutter (Dart) junto con Kotlin (Jetpack Compose) en las aplicaciones móviles. Como regla general, los nombres de archivos, clases, variables, comentarios técnicos y commits se escriben en *inglés*, y los textos que ve el usuario se manejan en español e inglés mediante archivos de traducción.
 
 ==== Convenciones para HTML
 
@@ -869,11 +869,11 @@ Como se resume en la *Tabla 33*, la aplicación Backend se integra con los sigui
 #v(0.3em)
 
 
-==== Despliegue de la Aplicación Web y la Aplicación Móvil
+==== Despliegue de las Aplicaciones Móviles (Flutter y Kotlin)
 
-La aplicación web (Angular) y la aplicación móvil (Android con Kotlin) se implementarán en los siguientes sprints, y sus pasos de despliegue se documentarán en esta sección con la misma estructura:
-- *Aplicación web:* el build de producción se publicará en Vercel, igual que la Landing Page.
-- *Aplicación móvil:* Android Studio generará el APK firmado, que se distribuirá mediante GitHub Releases. El enlace de descarga se publicará en la Landing Page.
+El despliegue continuo de las dos aplicaciones móviles desarrolladas durante los Sprints 2 y 3 se automatizó mediante *GitHub Actions* hacia *Firebase App Distribution*, garantizando la compilación reproducible del APK y el incremento dinámico de versiones en cada entrega:
+- *ShiftIQ Workshop App (Flutter):* el workflow `Build & Distribute Release APK` compila el APK de lanzamiento, publica releases con artefacto adjunto en GitHub Releases (`v0.1.0`, `v0.2.0`) y distribuye las compilaciones de integración a los verificadores en Firebase App Distribution (`ShiftIQ Workshop`, grupo `testers`, última versión `1.0.18-develop (18)`).
+- *ShiftIQ Driver App (Kotlin):* el workflow `Deploy Android APK to Firebase App Distribution` compila el proyecto con Gradle, valida las credenciales de servicio y distribuye el APK automáticamente en Firebase App Distribution (`ShiftIQ Client` / `ShiftIQ Kotlin`, grupo `qa-testers`, última versión `1.0.5-develop (5)`).
 
 
 #v(1em)
@@ -1100,49 +1100,45 @@ En la plataforma backend `shiftiq-platform`, el equipo implementó una suite aut
 #v(0.5em)
 #align(center)[
   #figure(
-    image("assets/chapter-4/unit_tests_evidence.svg", width: 85%),
-    caption: [Reporte de Cobertura y Ejecución de Pruebas Unitarias en JUnit 5.]
+    image("assets/chapter-4/sprint-1/unit_tests_evidence.png", width: 90%),
+    caption: [Evidencia: Ejecución de Pruebas Unitarias del Backend (Maven / JUnit).]
   )
 ]
 #v(0.5em)
-
----
 
 ==== 4.2.1.6. Execution Evidence for Sprint Review
 
 En esta sección se presenta la evidencia de ejecución del producto lograda durante el Sprint 1. El resultado de esta iteración comprende la versión operativa de la Landing Page comercial de ShiftIQ y la ejecución interactiva de los endpoints RESTful de la plataforma backend desplegada.
 
-#v(0.5em)
+#v(0.4em)
 #align(center)[
   #figure(
-    image("assets/chapter-4/sprint-1/landing_production_vercel.png", width: 85%),
+    image("assets/chapter-4/sprint-1/landing_production_vercel.png", width: 88%),
     caption: [Vista Principal de la Landing Page (Hero Section y Navegación).]
   )
 ]
-#v(0.5em)
+#v(0.4em)
 
-#v(0.5em)
 #align(center)[
   #figure(
-    image("assets/chapter-4/sprint-1/landing_pricing_plans.png", width: 85%),
+    image("assets/chapter-4/sprint-1/landing_pricing_plans.png", width: 88%),
     caption: [Sección de Características y Planes de Suscripción (Starter, Pro, Enterprise).]
   )
 ]
-#v(0.5em)
+#v(0.4em)
 
-#v(0.5em)
 #align(center)[
   #figure(
-    image("assets/chapter-4/sprint-1/backend_swagger_execution.png", width: 85%),
+    image("assets/chapter-4/sprint-1/backend_swagger_execution.png", width: 88%),
     caption: [Ejecución del Backend REST API en Swagger UI (Endpoints /api/v1/auth & /api/v1/workshops).]
   )
 ]
-#v(0.5em)
+#v(0.4em)
 
-Para ilustrar la visualización y las interacciones logradas en este Sprint, se indican los enlaces a los videos demostrativos de ejecución:
+La verificación interactiva en vivo de los entregables del Sprint 1 se encuentra publicada y accesible en los entornos de producción oficiales:
 
-- *URL Video Ejecución Landing Page:* _[Pendiente de grabación / Enlace no disponible]_
-- *URL Video Demostrativo Backend REST API Platform:* _[Pendiente de grabación / Enlace no disponible]_
+- *Landing Page en Producción (Vercel):* #link("https://shiftiq-landing-page.vercel.app/")[https://shiftiq-landing-page.vercel.app/]
+- *Backend REST API y Swagger UI en Vivo (Render Cloud):* #link("https://shiftiq-platform.onrender.com/swagger-ui/index.html")[https://shiftiq-platform.onrender.com/swagger-ui/index.html]
 
 ---
 
@@ -1275,392 +1271,844 @@ Como demuestran los analíticos, la carga de trabajo se distribuyó de manera tr
 
 A continuación, se presenta la ficha técnica de planificación del Sprint 2 acordada por el equipo:
 
-#v(0.5em)
+#v(0.4em)
 #align(center)[
   #text(weight: "bold")[Tabla 42A] \
-  #text(style: "italic")[Planificación del Sprint 2: Datos generales y objetivos de iteración]
+  #text(style: "italic")[Sprint Planning 2 -- Antecedentes, Objetivos y Velocidad]
 ]
 #v(0.3em)
+#text(size: 8.5pt)[
 #table(
-  columns: (30%, 70%),
+  columns: (28%, 72%),
   stroke: 0.4pt + rgb("#cbd5e1"),
-  inset: (x: 8pt, y: 6pt),
-  fill: (x, y) => if y == 0 { rgb("#1e3a8a") } else if y == 1 or y == 7 { rgb("#f1f5f9") } else { white },
+  inset: (x: 7pt, y: 5pt),
+  fill: (x, y) => if y == 0 { rgb("#1e3a8a") } else if calc.even(y) { rgb("#f8fafc") } else { white },
   table.header(
-    table.cell(colspan: 2, align: center)[#text(fill: white, weight: "bold", size: 10pt)[Sprint \#2]],
+    table.cell(colspan: 2, align: center)[#text(fill: white, weight: "bold")[Sprint \#2]],
   ),
-  table.cell(colspan: 2, align: center)[#text(fill: rgb("#1e3a8a"), weight: "bold", size: 9pt)[Sprint Planning Background]],
   [*Date*], [2026-10-05],
   [*Time*], [3:30 PM],
   [*Location*], [Reunión presencial en la UPC (Pabellón L, piso 3, cubículo 6) y sesión síncrona vía Microsoft Teams.],
   [*Prepared By*], [Mamani Vilca, Alan Jaivi],
   [*Attendees*], [Machacca Soto, Aldo Jeanfranco / Mallqui Vilca, Dhilsen Armil / Mamani Vilca, Alan Jaivi / Ramos Hinostroza, Diego Antonio / Vidal Malaga, Jareth Beycker],
-  [*Sprint 1 Review Summary*], [Durante el Sprint 1, el equipo TuxLogic desplegó con éxito la Landing Page comercial en Vercel y completó la base de la plataforma RESTful backend (`shiftiq-platform`) con Spring Boot 3.5.5, PostgreSQL 18, autenticación JWT, documentación OpenAPI/Swagger UI y pruebas unitarias automatizadas.],
-  [*Sprint 1 Retrospective Summary*], [Se acordó consolidar la primera versión funcional de la aplicación cliente móvil (`shiftiq-mobile-app`) para ambos segmentos (Talleres B2B y Conductores B2C), consumiendo de manera directa los contratos de endpoints ya expuestos por la plataforma backend y validando la experiencia de usuario móvil.],
-  table.cell(colspan: 2, align: center)[#text(fill: rgb("#1e3a8a"), weight: "bold", size: 9pt)[Sprint Goal & User Stories]],
-  [*Sprint 2 Goal*], [
-    *Our focus is on* developing and deploying the first functional version of the ShiftIQ Mobile Application client for Android, integrating core operational flows: User Authentication & Role selection (IAM), Workshop & Branch Management (Workshop Core), Customer Vehicle Registration with OBD-II device linking (Vehicle Intelligence), Service Appointment Scheduling (Fleet & Appointments), and Work Order Task Lifecycle Tracking (Service Operations).\
-    *We believe it delivers* an interactive, touch-optimized, and testable mobile client experience for workshop administrators, mechanics, and drivers, connecting real-time domain events with the deployed RESTful backend platform.\
-    *This will be confirmed when* the mobile application successfully connects to the backend REST API, executes full user journeys without data simulation mocks, passes all mobile unit/widget test suites, and generates a release-ready signed APK available on GitHub Releases.
-  ],
+  [*Sprint 1 Review Summary*], [Durante el Sprint 1, el equipo TuxLogic desplegó con éxito la Landing Page comercial en Vercel y completó la base de la plataforma backend RESTful (`shiftiq-platform`) estructurada como Monolito Modular DDD sobre PostgreSQL 16, con autenticación JWT, documentación OpenAPI/Swagger UI y pruebas unitarias automatizadas.],
+  [*Sprint 1 Retrospective Summary*], [Se acordó abordar tres frentes coordinados en el Sprint 2: 1) evolucionar y endurecer la plataforma backend (`shiftiq-platform`) con permisos granulares RBAC y endpoints analíticos por rol; 2) desarrollar *ShiftIQ Workshop App* en Flutter para el Segmento 1 (Talleres B2B); y 3) desarrollar *ShiftIQ Driver App* en Kotlin / Jetpack Compose para el Segmento 2 (Conductores B2C), consumiendo ambos clientes los endpoints reales en Render Cloud.],
+  [*Sprint 2 Goal*], [*Our focus is on* evolving the Modular Monolith backend (`shiftiq-platform`) and developing the first functional release of both ShiftIQ mobile applications: *ShiftIQ Workshop App* (Flutter for Segment 1 B2B workshops) and *ShiftIQ Driver App* (Kotlin / Jetpack Compose for Segment 2 B2C drivers). \ *We believe it delivers* tailored, touch-optimized, and testable mobile experiences for both target segments connected to Render Cloud and PostgreSQL 16. \ *This will be confirmed when* all 11 committed User Stories (42 Story Points) operate end-to-end against Render Cloud (using demo telemetry profiles for OBD-II sensor readings), pass backend, Flutter, and Kotlin test suites, and distribute version `0.1.0 (1)` via Firebase App Distribution.],
   [*Sprint 2 Velocity*], [42 Story Points],
   [*Sum of Story Points*], [42 Story Points (US001: 5, US002: 3, US005: 5, US006: 3, US008: 3, US012: 5, US013: 3, US014: 5, US017: 3, US018: 5, US026: 2).],
 )
+]
 #v(0.5em)
-
----
 
 ==== 4.2.2.2. Aspect Leaders and Collaborators
 
-En el presente Sprint 2, el alcance de *ShiftIQ* se orientó hacia la materialización de la aplicación móvil cliente interactiva conectada a los servicios web en producción y el soporte continuo de la infraestructura backend. Para asegurar un ritmo de trabajo eficiente y multidisciplinario, las responsabilidades del equipo TuxLogic se estructuraron en cuatro aspectos:
+Durante el Sprint 2, el trabajo técnico abarcó de manera integrada tres repositorios oficiales: la plataforma backend (`shiftiq-platform`), la aplicación móvil B2B en Flutter (`shiftiq-mobile-app-flutter`) y la aplicación móvil B2C en Kotlin (`shiftiq-mobile-app`):
 
-1. *Mobile Frontend Architecture & State Management:* Liderado por *Mamani Vilca, Alan Jaivi*, abarca la configuración del proyecto móvil en Kotlin/Android Studio, arquitectura modular por capas (Domain, Data, Presentation), inyección de dependencias y reactividad del estado global.
-2. *Mobile UI/UX Implementation & Views:* Liderado por *Mallqui Vilca, Dhilsen Armil* en colaboración con *Vidal Malaga, Jareth Beycker*, enfocado en la maquetación de pantallas, transiciones fluidas, diseño adaptativo según las guías de estilo de ShiftIQ y componentes de interacción táctil.
-3. *Backend API Integration & Endpoints Hardening:* Liderado por *Machacca Soto, Aldo Jeanfranco*, abarca la optimización de controladores RESTful, interceptores JWT en cliente HTTP móvil, serialización JSON y resolución de consultas operativas de talleres.
-4. *DevOps, QA & Mobile Build Deployment:* Liderado por *Ramos Hinostroza, Diego Antonio*, comprende la configuración del pipeline de CI/CD para compilación automatizada del paquete APK, ejecución de suites de pruebas unitarias/instrumentadas y publicación de releases en GitHub.
+1. *ShiftIQ Workshop App (Flutter -- Segmento Talleres):* Liderado por *Mamani Vilca, Alan Jaivi*, responsable de la arquitectura base DDD, Bounded Contexts del taller, segregación de roles `OWNER` vs `EMPLOYEE`, localización base y configuración inicial de Firebase App Distribution.
+2. *ShiftIQ Driver App (Kotlin -- Segmento Conductores):* Liderado por *Vidal Malaga, Jareth Beycker*, *Ramos Hinostroza, Diego Antonio* y *Mallqui Vilca, Dhilsen Armil*, abarcando arquitectura Clean Architecture con Hilt y Retrofit, registro con OTP, Mi Garaje, inventario, perfiles demostrativos DTC, seguimiento de órdenes y reserva de citas.
+3. *Backend Platform Evolution (`shiftiq-platform`):* Liderado por *Machacca Soto, Aldo Jeanfranco*, comprendiendo el fortalecimiento del Monolito Modular con permisos granulares RBAC y endpoints analíticos por rol.
+4. *DevOps, Security Hardening, QA & Distribution:* Liderado por *Ramos Hinostroza, Diego Antonio* y *Mamani Vilca, Alan Jaivi*, comprendiendo las pruebas automatizadas y la distribución de la versión `0.1.0 (1)` en Firebase App Distribution.
 
-#v(0.5em)
+#v(0.4em)
 #align(center)[
   #text(weight: "bold")[Tabla 42B] \
-  #text(style: "italic")[Distribución de Aspect Leaders (L) y Collaborators (C) en el Sprint 2]
+  #text(style: "italic")[Matriz de Líderes (L) y Colaboradores (C) -- Sprint 2]
 ]
 #v(0.3em)
+#text(size: 8.5pt)[
 #table(
-  columns: (26%, 16%, 14%, 14%, 15%, 15%),
+  columns: (28%, 16%, 14%, 14%, 14%, 14%),
+  align: (left, center, center, center, center, center),
   stroke: 0.4pt + rgb("#cbd5e1"),
   inset: (x: 5pt, y: 5pt),
   fill: (x, y) => if y == 0 { rgb("#1e3a8a") } else if calc.even(y) { rgb("#f8fafc") } else { white },
   table.header(
-    [#text(fill: white, weight: "bold", size: 8pt)[Team Member]],
-    [#text(fill: white, weight: "bold", size: 8pt)[GitHub]],
-    [#text(fill: white, weight: "bold", size: 8pt)[Mobile Arch.]],
-    [#text(fill: white, weight: "bold", size: 8pt)[Mobile UI/UX]],
-    [#text(fill: white, weight: "bold", size: 8pt)[API Integr.]],
-    [#text(fill: white, weight: "bold", size: 8pt)[DevOps & QA]],
+    [#text(fill: white, weight: "bold")[Team Member]],
+    [#text(fill: white, weight: "bold")[GitHub]],
+    [#text(fill: white, weight: "bold")[Flutter App]],
+    [#text(fill: white, weight: "bold")[Kotlin App]],
+    [#text(fill: white, weight: "bold")[Backend]],
+    [#text(fill: white, weight: "bold")[DevOps & QA]],
   ),
-  [Mamani Vilca, Alan Jaivi], [`alanjm-pe`], [#text(fill: rgb("#2e7d32"), weight: "bold")[L]], [#text(fill: rgb("#1976d2"))[C]], [#text(fill: rgb("#1976d2"))[C]], [#text(fill: rgb("#1976d2"))[C]],
-  [Mallqui Vilca, Dhilsen Armil], [`Dhilsen18`], [#text(fill: rgb("#1976d2"))[C]], [#text(fill: rgb("#2e7d32"), weight: "bold")[L]], [#text(fill: rgb("#1976d2"))[C]], [#text(fill: rgb("#1976d2"))[C]],
-  [Machacca Soto, Aldo Jeanfranco], [`AldoMachacca`], [#text(fill: rgb("#1976d2"))[C]], [#text(fill: rgb("#1976d2"))[C]], [#text(fill: rgb("#2e7d32"), weight: "bold")[L]], [#text(fill: rgb("#1976d2"))[C]],
-  [Ramos Hinostroza, Diego Antonio], [`DiegoRamosH`], [#text(fill: rgb("#1976d2"))[C]], [#text(fill: rgb("#1976d2"))[C]], [#text(fill: rgb("#1976d2"))[C]], [#text(fill: rgb("#2e7d32"), weight: "bold")[L]],
-  [Vidal Malaga, Jareth Beycker], [`Jareth-18`], [#text(fill: rgb("#1976d2"))[C]], [#text(fill: rgb("#2e7d32"), weight: "bold")[L]], [#text(fill: rgb("#1976d2"))[C]], [#text(fill: rgb("#1976d2"))[C]],
+  [Mamani Vilca, Alan Jaivi], [`AlanMamaniV`], [*L*], [C], [C], [C],
+  [Vidal Malaga, Jareth Beycker], [`jarethvidal`], [C], [*L*], [C], [C],
+  [Mallqui Vilca, Dhilsen Armil], [`Dhilsen18`], [C], [*L*], [C], [C],
+  [Machacca Soto, Aldo Jeanfranco], [`MarkOne-dev`], [C], [C], [*L*], [C],
+  [Ramos Hinostroza, Diego Antonio], [`Kosevy`], [C], [*L*], [C], [*L*],
 )
+]
 #v(0.5em)
-
----
 
 ==== 4.2.2.3. Sprint Backlog 2
 
-El presente Sprint Backlog detalla la descomposición técnica de las historias de usuario e ítems de trabajo seleccionados para la segunda iteración de ShiftIQ. El objetivo primordial de este ciclo es construir y conectar la aplicación móvil con la plataforma backend RESTful, implementando flujos operativos reales de registro, autenticación, gestión de talleres, órdenes de trabajo y monitoreo vehicular.
+El presente Sprint Backlog detalla la descomposición técnica de las historias seleccionadas para el Sprint 2 en tareas concretas para el backend (`shiftiq-platform`), la aplicación Flutter (`shiftiq-mobile-app-flutter`) y la aplicación Kotlin (`shiftiq-mobile-app`):
 
-#v(0.5em)
+#v(0.4em)
 #align(center)[
   #figure(
-    image("assets/chapter-4/sprint-2/sprint2_backlog.png", width: 70%),
-    caption: [Planificación del Sprint 2 en Jira Software (Backlog y Estimación de 42 Story Points).]
+    image("assets/chapter-4/sprint-2/sprint2_backlog.png", width: 92%),
+    caption: [Evidencia 1: Backlog del Sprint 2 en Jira Software.]
   )
 ]
-#v(0.5em)
+#v(0.4em)
 
-#v(0.5em)
 #align(center)[
   #figure(
-    image("assets/chapter-4/sprint-2/sprint2_board.png", width: 70%),
-    caption: [Tablero Activo del Sprint 2 en Jira Software (Sprint Board en Columna Done).]
+    image("assets/chapter-4/sprint-2/sprint2_board.png", width: 92%),
+    caption: [Evidencia 2: Tablero del Sprint 2 en Jira Software.]
   )
-]
-#v(0.5em)
-
-Enlace al tablero en Jira Software: #link("https://tux-logic.atlassian.net/jira/software/projects/TL/boards/2")[Tablero Jira TL - Sprint 2]
-
-#v(0.5em)
-#align(center)[
-  #text(weight: "bold")[Tabla 42C] \
-  #text(style: "italic")[Sprint Backlog 2: Descomposición de historias de usuario y tareas técnicas]
 ]
 #v(0.3em)
+
+URL del tablero en Jira Software: #link("https://tux-logic.atlassian.net/jira/software/projects/TL/boards/2")[https://tux-logic.atlassian.net/jira/software/projects/TL/boards/2]
+
+#v(0.4em)
+#align(center)[
+  #text(weight: "bold")[Tabla 42C] \
+  #text(style: "italic")[Sprint Backlog 2 -- Historias de Usuario y Work-Items (42 Story Points)]
+]
+#v(0.3em)
+#text(size: 7.5pt)[
 #table(
-  columns: (6%, 16%, 6%, 16%, 32%, 6%, 10%, 8%),
+  columns: (8%, 16%, 8%, 17%, 30%, 6%, 10%, 5%),
+  align: (center, left, center, left, left, center, left, center),
   stroke: 0.4pt + rgb("#cbd5e1"),
-  inset: (x: 4pt, y: 5pt),
+  inset: (x: 4pt, y: 4pt),
   fill: (x, y) => if y == 0 { rgb("#1e3a8a") } else if calc.even(y) { rgb("#f8fafc") } else { white },
   table.header(
-    [#text(fill: white, weight: "bold", size: 8pt)[US Id]],
-    [#text(fill: white, weight: "bold", size: 8pt)[User Story]],
-    [#text(fill: white, weight: "bold", size: 8pt)[Task Id]],
-    [#text(fill: white, weight: "bold", size: 8pt)[Task Title]],
-    [#text(fill: white, weight: "bold", size: 8pt)[Description]],
-    [#text(fill: white, weight: "bold", size: 8pt)[Est.]],
-    [#text(fill: white, weight: "bold", size: 8pt)[Assigned To]],
-    [#text(fill: white, weight: "bold", size: 8pt)[Status]],
+    [#text(fill: white, weight: "bold")[US]],
+    [#text(fill: white, weight: "bold")[Historia]],
+    [#text(fill: white, weight: "bold")[Task]],
+    [#text(fill: white, weight: "bold")[Título]],
+    [#text(fill: white, weight: "bold")[Descripción (Repositorio)]],
+    [#text(fill: white, weight: "bold")[Est.]],
+    [#text(fill: white, weight: "bold")[Responsable]],
+    [#text(fill: white, weight: "bold")[Est.]],
   ),
-  [US001], [Registro taller y dueño], [WI-21], [Vistas Registro B2B/B2C], [Vistas asistidas de registro en Kotlin y Jetpack Compose.], [6h], [Mallqui / Vidal], [#text(fill: rgb("#2aac2a"), weight: "bold")[Done]],
-  [US001], [Registro taller y dueño], [WI-22], [Integración SignUp API], [Consumir `/api/v1/auth/sign-up` con validación de RUC.], [5h], [Mamani, Alan], [#text(fill: rgb("#2aac2a"), weight: "bold")[Done]],
-  [US002], [Inicio de sesión], [WI-23], [Login y Feedback], [Formulario móvil con manejo de credenciales inválidas.], [4h], [Mallqui, Dhilsen], [#text(fill: rgb("#2aac2a"), weight: "bold")[Done]],
-  [US002], [Inicio de sesión], [WI-24], [Storage JWT y Bearer], [EncryptedSharedPreferences e Interceptor HTTP Bearer.], [5h], [Mamani / Machacca], [#text(fill: rgb("#2aac2a"), weight: "bold")[Done]],
-  [US005], [Gestión empleados], [WI-25], [Vistas Staff Mecánicos], [Listado, creación y asignación de roles al personal.], [5h], [Vidal, Jareth], [#text(fill: rgb("#2aac2a"), weight: "bold")[Done]],
-  [US005], [Gestión empleados], [WI-26], [Control Roles RBAC], [Restricción de vistas y acciones según rol en app móvil.], [4h], [Machacca, Aldo], [#text(fill: rgb("#2aac2a"), weight: "bold")[Done]],
-  [US006], [Gestión sucursales], [WI-27], [CRUD Sucursales], [Interfaz para sedes operativas y capacidad técnica.], [4h], [Mallqui, Dhilsen], [#text(fill: rgb("#2aac2a"), weight: "bold")[Done]],
-  [US006], [Gestión sucursales], [WI-28], [Sync Sedes Backend], [Conectar con `/api/v1/workshops/{id}/branches`.], [4h], [Mamani, Alan], [#text(fill: rgb("#2aac2a"), weight: "bold")[Done]],
-  [US012], [Creación Orden Trabajo], [WI-29], [Formulario Móvil OT], [Selección de placa, falla reportada y kilometraje.], [5h], [Vidal / Mallqui], [#text(fill: rgb("#2aac2a"), weight: "bold")[Done]],
-  [US012], [Creación Orden Trabajo], [WI-30], [Apertura OT Backend], [Invocar POST `/api/v1/work-orders` en estado OPEN.], [4h], [Machacca, Aldo], [#text(fill: rgb("#2aac2a"), weight: "bold")[Done]],
-  [US014], [Tareas técnicas OT], [WI-31], [Panel Mecánico], [Controles de inicio, pausa y finalización de tareas.], [6h], [Mamani / Vidal], [#text(fill: rgb("#2aac2a"), weight: "bold")[Done]],
-  [US014], [Tareas técnicas OT], [WI-32], [Sync Tareas PATCH], [PATCH `/api/v1/work-orders/{id}/tasks/{taskId}` en vivo.], [4h], [Machacca, Aldo], [#text(fill: rgb("#2aac2a"), weight: "bold")[Done]],
-  [US017], [Registro vehículo], [WI-33], [Mi Garaje Móvil], [Listado y formulario de vehículos (marca, modelo, VIN).], [4h], [Mallqui, Dhilsen], [#text(fill: rgb("#2aac2a"), weight: "bold")[Done]],
-  [US017], [Registro vehículo], [WI-34], [Pairing OBD-II], [Emparejamiento de hardware telemático por código MAC.], [5h], [Mamani, Alan], [#text(fill: rgb("#2aac2a"), weight: "bold")[Done]],
+  [US001], [Registro taller y dueño (5 SP)], [WI-21], [Wizard Registro B2C y Alta B2B], [[Kotlin / Flutter] Registro de conductor con OTP y alta de taller en Flutter.], [6h], [Ramos / Mamani], [Done],
+  [US001], [Registro taller y dueño (5 SP)], [WI-22], [Integración SignUp & OTP API], [[Platform / Kotlin / Flutter] Alineación de contratos `/users`, `sendOtp` y `verifyOtp`.], [5h], [Mamani / Ramos], [Done],
+  [US002], [Inicio de sesión (3 SP)], [WI-23], [Pantallas Login B2B y B2C], [[Flutter / Kotlin] Autenticación contra Render para talleres y conductores.], [4h], [Mamani / Ramos], [Done],
+  [US002], [Inicio de sesión (3 SP)], [WI-24], [Sesión Segura y Refresh Token], [[Flutter / Kotlin] Persistencia de sesión e interceptores JWT con refresco 401.], [5h], [Mamani, A.], [Done],
+  [US005], [Gestión de empleados (5 SP)], [WI-25], [Gobierno OWNER vs EMPLOYEE], [[Flutter / Kotlin] Segregación de dashboards por rol y gestión de personal.], [5h], [Mamani, A.], [Done],
+  [US005], [Gestión de empleados (5 SP)], [WI-26], [Permisos Granulares RBAC], [[Platform] Guardas de autorización granular por `Permission` y `/me/employee-summary`.], [4h], [Machacca, A.], [Done],
+  [US006], [Gestión de sucursales (3 SP)], [WI-27], [Selección y Creación de Sedes], [[Flutter] Selección de sede activa, creación remota de sucursales y dashboard.], [4h], [Mamani, A.], [Done],
+  [US006], [Gestión de sucursales (3 SP)], [WI-28], [Exploración de Talleres y Sedes], [[Kotlin] Listado y detalle de talleres afiliados sincronizados con el backend.], [4h], [Ramos / Vidal], [Done],
+  [US008], [Alta de producto en inventario (3 SP)], [WI-29], [Catálogo e Inventario en Flutter], [[Flutter] Agregado `Product`, lotes `ProductBatch`, `InventoryPage` y modales.], [5h], [Mamani, A.], [Done],
+  [US008], [Alta de producto en inventario (3 SP)], [WI-30], [Dominio y UI Inventario en Kotlin], [[Kotlin] Capa de dominio/datos de Inventory y pantallas de catálogo y lotes.], [4h], [Machacca / Mallqui], [Done],
+  [US012], [Creación de Orden de Trabajo (5 SP)], [WI-31], [Apertura Móvil de OT en Flutter], [[Flutter] Vistas `WorkOrdersPage` y `CreateWorkOrderPage` conectadas a la API.], [5h], [Mamani, A.], [Done],
+  [US012], [Creación de Orden de Trabajo (5 SP)], [WI-32], [Repositorio y Detalle OT en Kotlin], [[Kotlin] Capa Operations y consulta de orden activa e historial de intervenciones.], [4h], [Machacca / Vidal], [Done],
+  [US013], [Asignación de mecánico (3 SP)], [WI-33], [Asignación Técnica en Detalle OT], [[Flutter] Selección de mecánico por tarea técnica y reserva de repuestos.], [4h], [Mamani, A.], [Done],
+  [US013], [Asignación de mecánico (3 SP)], [WI-34], [Casos de Uso Task Assignment], [[Kotlin / Platform] Alineación de `UpdateTaskRequestDto` y casos de uso.], [4h], [Machacca, A.], [Done],
+  [US014], [Ejecución de tareas OT (5 SP)], [WI-35], [Espacio de Ejecución del Mecánico], [[Flutter] Controles táctiles de estado de tareas, repuestos y pruebas unitarias.], [5h], [Mamani, A.], [Done],
+  [US014], [Ejecución de tareas OT (5 SP)], [WI-36], [Seguimiento para Conductor], [[Kotlin] Progreso de servicio activo y exportación de comprobante en PDF.], [5h], [Vidal, J.], [Done],
+  [US017], [Registro de vehículo (3 SP)], [WI-37], [Mi Garaje y Validación VIN/Placa], [[Kotlin] Interfaz Mi Garaje, alta/edición vehicular con validación VIN/placa.], [4h], [Vidal / Ramos], [Done],
+  [US017], [Registro de vehículo (3 SP)], [WI-38], [Directorio Vehicular en Taller], [[Flutter] Agregado `Vehicle` y consulta de unidades en directorio de clientes.], [3h], [Mamani, A.], [Done],
+  [US018], [Vinculación OBD-II y DTC (5 SP)], [WI-39], [Diagnóstico Demostrativo B2C], [[Kotlin] Perfiles telemáticos demostrativos por vehículo, detalle DTC y reporte PDF.], [5h], [Machacca / Vidal], [Done],
+  [US018], [Vinculación OBD-II y DTC (5 SP)], [WI-40], [Monitor Telemático y DTC Taller], [[Flutter] `TelemetryDashboardPage`, `DtcDetailPage` y pruebas unitarias IoT.], [4h], [Mamani, A.], [Done],
+  [US026], [Creación de cita de servicio (2 SP)], [WI-41], [Reserva de Citas en Conductor], [[Kotlin] Selección de taller, vehículo, fecha y creación de citas en API.], [3h], [Vidal, J.], [Done],
+  [US026], [Creación de cita de servicio (2 SP)], [WI-42], [Agenda de Bahías en Taller], [[Flutter] `AppointmentsPage`, `DateStripSelector` y `CreateAppointmentModal`.], [3h], [Mamani, A.], [Done],
 )
+]
 #v(0.5em)
-
----
 
 ==== 4.2.2.4. Development Evidence for Sprint Review
 
-Durante el Sprint 2, el equipo TuxLogic centró sus esfuerzos en el desarrollo de la aplicación cliente móvil (`shiftiq-mobile-app`) y la optimización continua de la plataforma backend (`shiftiq-platform`). El repositorio móvil se estructuró con soporte para Android Studio, adoptando Clean Architecture y Jetpack Compose / Material Design 3. A continuación, se presenta la selección de commits representativos de ambos repositorios:
+Durante el Sprint 2, el equipo ejecutó el desarrollo coordinado sobre los tres repositorios (`shiftiq-platform`, `shiftiq-mobile-app-flutter` y `shiftiq-mobile-app`). A continuación se presenta la selección de commits registrados:
 
-#v(0.5em)
+#v(0.3em)
 #align(center)[
   #text(weight: "bold")[Tabla 42D] \
-  #text(style: "italic")[Hitos clave de desarrollo en GitHub durante el Sprint 2]
+  #text(style: "italic")[Selección de Commits del Sprint 2 (Backend, Flutter y Kotlin)]
 ]
 #v(0.3em)
+#text(size: 7.2pt)[
 #table(
-  columns: (22%, 22%, 10%, 12%, 24%, 10%),
+  columns: (17%, 9%, 13%, 14%, 35%, 12%),
+  align: (left, center, left, left, left, center),
   stroke: 0.4pt + rgb("#cbd5e1"),
-  inset: (x: 4pt, y: 5pt),
+  inset: (x: 4pt, y: 4pt),
   fill: (x, y) => if y == 0 { rgb("#1e3a8a") } else if calc.even(y) { rgb("#f8fafc") } else { white },
   table.header(
-    [#text(fill: white, weight: "bold", size: 8pt)[Repository]],
-    [#text(fill: white, weight: "bold", size: 8pt)[Branch]],
-    [#text(fill: white, weight: "bold", size: 8pt)[Commit]],
-    [#text(fill: white, weight: "bold", size: 8pt)[Type]],
-    [#text(fill: white, weight: "bold", size: 8pt)[Message Body]],
-    [#text(fill: white, weight: "bold", size: 8pt)[Date]],
+    [#text(fill: white, weight: "bold")[Repositorio]],
+    [#text(fill: white, weight: "bold")[Commit]],
+    [#text(fill: white, weight: "bold")[Autor]],
+    [#text(fill: white, weight: "bold")[Tipo]],
+    [#text(fill: white, weight: "bold")[Mensaje]],
+    [#text(fill: white, weight: "bold")[Fecha]],
   ),
-  [`shiftiq-mobile-app`], [`feature/mobile-arch`], [`a39f104`], [feat(core)], [setup Android Clean Architecture, Retrofit & Hilt DI], [2026-10-08],
-  [`shiftiq-mobile-app`], [`feature/iam-mobile`], [`b48c219`], [feat(iam)], [implement login, register views & EncryptedSharedPreferences], [2026-10-12],
-  [`shiftiq-mobile-app`], [`feature/workshop-ui`], [`c77d402`], [feat(workshop)], [workshop profile view, branches & employee roles], [2026-10-16],
-  [`shiftiq-mobile-app`], [`feature/work-orders`], [`d91e550`], [feat(operations)], [work order execution space & task status transitions], [2026-10-21],
-  [`shiftiq-mobile-app`], [`feature/vehicle-obd2`], [`e02a663`], [feat(iot)], [garage list and OBD2 Bluetooth/MAC pairing screen], [2026-10-26],
-  [`shiftiq-platform`], [`feature/cors-harden`], [`f83c114`], [fix(security)], [harden CORS configuration & mobile device headers], [2026-10-28],
+  [`shiftiq-platform`], [`15e331b`], [MarkOne-dev], [feat(security)], [migrate controller authorization guards to granular Permission checks (US005)], [2026-11-13],
+  [`shiftiq-platform`], [`cfaaa43`], [MarkOne-dev], [feat(analytics)], [expose /me/customer-summary and /me/employee-summary dashboard endpoints], [2026-11-13],
+  [`shiftiq-flutter`], [`be59f92`], [Alan Mamani], [feat(core)], [implement ShiftIQ core foundation, theme tokens, ApiClient and SessionStorage], [2026-11-08],
+  [`shiftiq-flutter`], [`753bf47`], [Alan Mamani], [feat(operations)], [create WorkOrdersPage, WorkOrderDetailPage and CreateWorkOrderPage (US012--14)], [2026-11-08],
+  [`shiftiq-flutter`], [`5ebab85`], [Alan Mamani], [feat(fleet-ui)], [implement AppointmentsPage, CustomerDirectoryPage and CreateAppointmentModal (US026)], [2026-11-08],
+  [`shiftiq-flutter`], [`eb1e968`], [Alan Mamani], [feat(inventory)], [implement InventoryPage, ProductDetailPage and RegisterBatchModal (US008)], [2026-11-08],
+  [`shiftiq-flutter`], [`1ea2e6c`], [Alan Mamani], [feat(iot-ui)], [implement TelemetryDashboardPage, DtcDetailPage and DTC alert cards (US018)], [2026-11-08],
+  [`shiftiq-flutter`], [`7f2d1a2`], [Alan Mamani], [feat(auth)], [integrate live render authentication for owner and mechanic roles (US001--02)], [2026-11-11],
+  [`shiftiq-flutter`], [`6cf6828`], [Alan Mamani], [feat(core)], [implement branch selection, remote branch creation and profile management (US006)], [2026-11-11],
+  [`shiftiq-flutter`], [`db2c35d`], [Alan Mamani], [feat(governance)], [implement OWNER vs EMPLOYEE dashboard segregation and branch access rules (US005)], [2026-11-12],
+  [`shiftiq-flutter`], [`4c0862c`], [Alan Mamani], [feat(i18n)], [migrate all UI views and widgets across Bounded Contexts to AppLocalizations], [2026-11-12],
+  [`shiftiq-flutter`], [`a2b62d7`], [Alan Mamani], [ci], [configure automated Firebase App Distribution pipeline via GitHub Actions], [2026-11-12],
+  [`shiftiq-flutter`], [`916dd88`], [Alan Mamani], [fix(ci)], [upgrade Android Gradle Plugin and build dependency validation skip flag (0.1.0+1)], [2026-11-12],
+  [`shiftiq-kotlin`], [`d3f1ca8`], [Alan Mamani], [feat(app)], [configure application entrypoint, Hilt DI, SessionDataStore and Retrofit], [2026-10-09],
+  [`shiftiq-kotlin`], [`5993631`], [Diego Ramos], [feat(iam)], [implement b2c user registration wizard (US001)], [2026-10-23],
+  [`shiftiq-kotlin`], [`20f5b3b`], [MarkOne-dev], [feat(inventory)], [implement inventory repository with branch context, products and batches (US008)], [2026-11-07],
+  [`shiftiq-kotlin`], [`08b5ecf`], [MarkOne-dev], [feat(iot)], [implement IotRepositoryImpl and Hilt IotDataModule with unit tests (US018)], [2026-11-07],
+  [`shiftiq-kotlin`], [`e4568b8`], [DhilsenDevs], [feat(inventory)], [add workshop inventory management screens aligned with Figma wireframes (US008)], [2026-11-08],
+  [`shiftiq-kotlin`], [`71e35aa`], [Diego Ramos], [feat(fleet)], [implement workshops and my garage modules with full-stack endpoints (US006/17)], [2026-11-12],
+  [`shiftiq-kotlin`], [`f73e97c`], [Jareth Vidal], [feat(garage)], [refine vehicle registration form in My Garage (US017)], [2026-11-12],
+  [`shiftiq-kotlin`], [`2b48139`], [Jareth Vidal], [feat(iot)], [add vehicle-specific demo profiles and DTC diagnostic details (US018)], [2026-11-12],
+  [`shiftiq-kotlin`], [`90f0c13`], [Jareth Vidal], [feat(appointments)], [manage customer appointments and booking flow (US026)], [2026-11-12],
+  [`shiftiq-kotlin`], [`7316618`], [Jareth Vidal], [feat(workorders)], [load work order details and intervention state (US012/US014)], [2026-11-12],
 )
+]
 #v(0.5em)
-
----
 
 ==== 4.2.2.5. Testing Suite Evidence for Sprint Review
 
-Para garantizar la fiabilidad del aplicativo móvil y su correcta interacción con los servicios RESTful, durante el Sprint 2 se implementaron baterías de pruebas unitarias sobre la aplicación móvil (JUnit, MockK) y pruebas de regresión sobre el backend (JUnit 5, Mockito).
+Para validar la calidad del backend y de ambas aplicaciones móviles en el Sprint 2, se ejecutaron las suites automatizadas de pruebas unitarias y de regresión:
 
-#v(0.5em)
+1. *Backend (`shiftiq-platform` -- Maven / JUnit):*
+   - *Comando:* `./mvnw test`
+   - *Resultado:* 369 pruebas ejecutadas, 0 fallos, 0 errores, 5 omitidas (`BUILD SUCCESS`).
+
+#v(0.3em)
 #align(center)[
   #figure(
-    image("assets/chapter-4/sprint-2/mobile_tests_evidence.png", width: 70%),
-    caption: [Ejecución Exitosa de la Suite de Pruebas Unitarias Móviles y Backend.]
+    image("assets/chapter-4/sprint-2/mobile_tests_evidence.png", width: 90%),
+    caption: [Evidencia 1: Pruebas de Regresión del Backend (Maven / JUnit).]
+  )
+]
+#v(0.4em)
+
+2. *ShiftIQ Driver App (`shiftiq-mobile-app` -- Kotlin / Gradle / JUnit):*
+   - *Comando:* `.\gradlew.bat :app:testDebugUnitTest --rerun-tasks --console=plain`
+   - *Resultado:* `BUILD SUCCESSFUL in 7m 45s` (`33 actionable tasks: 33 executed`).
+
+#v(0.3em)
+#align(center)[
+  #figure(
+    image("assets/chapter-4/sprint-2/kotlin_tests_evidence.jpg", width: 90%),
+    caption: [Evidencia 2: Pruebas Unitarias de ShiftIQ Driver App (Kotlin).]
+  )
+]
+#v(0.4em)
+
+3. *ShiftIQ Workshop App (`shiftiq-mobile-app-flutter` -- Flutter / `flutter_test`):*
+   - *Comando:* `flutter test`
+   - *Resultado:* *202 pruebas aprobadas* en los Bounded Contexts (`iam`, `analytics`, `operations`, `fleet`, `inventory`, `iot`, `billing`) y *1 desviación puntual por cambio de fecha/zona horaria* en `billing_use_cases_test.dart` al ejecutarse pasada la medianoche (UTC-5), sin afectar la lógica de negocio.
+
+#v(0.3em)
+#align(center)[
+  #figure(
+    image("assets/chapter-4/sprint-2/flutter_tests_evidence.jpg", width: 90%),
+    caption: [Evidencia 3: Pruebas Unitarias de ShiftIQ Workshop App (Flutter).]
   )
 ]
 #v(0.5em)
-
----
 
 ==== 4.2.2.6. Execution Evidence for Sprint Review
 
-En esta sección se presenta la evidencia audiovisual y funcional de la ejecución del producto correspondiente al Sprint 2. El resultado comprende ambas aplicaciones móviles de ShiftIQ operando sobre emuladores y dispositivos físicos Android, conectadas en tiempo real a los microservicios RESTful en Render Cloud:
+En esta sección se muestra la ejecución funcional de ambas aplicaciones móviles integradas con el backend en Render Cloud y base de datos PostgreSQL:
 
-1. *ShiftIQ Driver App (Segmento 2 - Conductores B2C en Kotlin Nativo / Jetpack Compose):* Demostración del flujo de telemetría en tiempo real, escaneo OBD-II con traducción didáctica de fallas DTC en lenguaje natural, catálogo de talleres afiliados y agendamiento interactivo de citas.
-2. *ShiftIQ Workshop App (Segmento 1 - Talleres B2B en Flutter / Dart):* Demostración del panel de administración del taller, gestión de sucursales, apertura de órdenes de trabajo y espacio de ejecución de tareas mecánicas en tiempo real.
-
-A continuación, se disponen los enlaces a las grabaciones oficiales de navegación y ejecución de ambas aplicaciones:
-- *Video 1: Navegación del Producto en Kotlin (ShiftIQ Driver App - Conductor B2C):* #link("https://upcedupe-my.sharepoint.com/:v:/g/personal/u202224130_upc_edu_pe/IQClS-5I-l3CRqgxRJyKbJIHAXBujJv0SyJuIAusNBzmJ5g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=UklbiF")[upc-pre-202620-1acc0238-13981-Tux-Logic-productnavigation-av2.mp4] _(Diego Ramos)_
+1. *ShiftIQ Workshop App (Flutter -- Segmento Talleres):* Gestión de sucursales, inventario por lotes, órdenes de trabajo y asignación de mecánicos conectados al backend.
+   - *Video de navegación:* #link("https://drive.google.com/file/d/1TuoNJeeY1T-oAVaM7BXqTjasaG_TjvEG/view?usp=sharing")[upc-pre-202620-1acc0238-13981-Tux-Logic-workshop-navigation-av2.mp4]
 
 #v(0.3em)
 #align(center)[
   #figure(
-    block(
-      fill: rgb("#ffffff"),
-      stroke: 0.5pt + rgb("#cbd5e1"),
-      inset: 6pt,
-      radius: 4pt,
-      image("assets/chapter-4/sprint-2/product-navigation-video-thumbnail.jpg", width: 60%)
-    ),
-    caption: [Video demostrativo en Kotlin (ShiftIQ Driver App).]
+    image("assets/chapter-4/sprint-2/flutter_workshop_video_thumbnail.png", width: 82%),
+    caption: [Video de Navegación -- ShiftIQ Workshop App (Flutter).]
+  )
+]
+#v(0.4em)
+#align(center)[
+  #figure(
+    image("assets/chapter-4/sprint-2/mobile_work_orders_execution.jpg", height: 10cm),
+    caption: [Evidencia 1: ShiftIQ Workshop App (Flutter) -- Dashboard y Órdenes de Trabajo.]
   )
 ]
 #v(0.5em)
 
-- *Video 2: Navegación del Producto en Flutter (ShiftIQ Workshop App - Taller B2B):* #link("https://drive.google.com/file/d/1TuoNJeeY1T-oAVaM7BXqTjasaG_TjvEG/view?usp=sharing")[Video Demostrativo en Google Drive] _(Aldo Macchaca)_
+2. *ShiftIQ Driver App (Kotlin -- Segmento Conductores):* Gestión de Mi Garaje, consulta de alertas DTC mediante perfiles telemáticos demostrativos, exploración de talleres y agendamiento de citas.
+   - *Video de navegación:* #link("https://upcedupe-my.sharepoint.com/:v:/g/personal/u202224130_upc_edu_pe/IQClS-5I-l3CRqgxRJyKbJIHAXBujJv0SyJuIAusNBzmJ5g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=UklbiF")[upc-pre-202620-1acc0238-13981-Tux-Logic-productnavigation-av2.mp4]
 
 #v(0.3em)
 #align(center)[
   #figure(
-    block(
-      fill: rgb("#ffffff"),
-      stroke: 0.5pt + rgb("#cbd5e1"),
-      inset: 6pt,
-      radius: 4pt,
-      image("assets/chapter-4/sprint-2/flutter_workshop_video_thumbnail.png", width: 60%)
-    ),
-    caption: [Video demostrativo en Flutter (ShiftIQ Workshop App).]
+    image("assets/chapter-4/sprint-2/product-navigation-video-thumbnail.jpg", width: 82%),
+    caption: [Video de Navegación -- ShiftIQ Driver App (Kotlin).]
   )
 ]
-#v(0.5em)
-
-#v(0.5em)
+#v(0.4em)
 #align(center)[
   #figure(
-    image("assets/chapter-4/sprint-2/mobile_auth_and_dashboard.png", width: 45%),
-    caption: [Pantallas de Autenticación, Dashboard del Taller y Mi Garaje (Conductor).]
+    image("assets/chapter-4/sprint-2/mobile_auth_and_dashboard.png", height: 10cm),
+    caption: [Evidencia 2: ShiftIQ Driver App (Kotlin) -- Mi Garaje, Alertas DTC y Citas.]
   )
 ]
-#v(0.5em)
+#v(0.4em)
+
+*Repositorios Oficiales del Sprint 2:*
+- *Backend API (`shiftiq-platform`):* #link("https://github.com/tux-logic/shiftiq-platform")[https://github.com/tux-logic/shiftiq-platform]
+- *Workshop App (`shiftiq-mobile-app-flutter`):* #link("https://github.com/tux-logic/shiftiq-mobile-app-flutter")[https://github.com/tux-logic/shiftiq-mobile-app-flutter]
+- *Driver App (`shiftiq-mobile-app`):* #link("https://github.com/tux-logic/shiftiq-mobile-app")[https://github.com/tux-logic/shiftiq-mobile-app]
 
 #v(0.5em)
-#align(center)[
-  #figure(
-    image("assets/chapter-4/sprint-2/mobile_work_orders_execution.jpg", width: 45%),
-    caption: [Gestión de Órdenes de Trabajo y Espacio de Ejecución del Mecánico.]
-  )
-]
-#v(0.5em)
-
-#v(0.5em)
-#align(center)[
-  #figure(
-    image("assets/chapter-4/sprint-2/mobile_auth_and_dashboard.png", width: 85%),
-    caption: [Evidencia 2: ShiftIQ Driver App (Kotlin B2C) - Mi Garaje, Telemetría DTC y Agendamiento de Citas.]
-  )
-]
-#v(0.5em)
-
-Enlaces a repositorios oficiales:
-- *Repositorio Driver App (Kotlin):* #link("https://github.com/tux-logic/shiftiq-mobile-app")[github.com/tux-logic/shiftiq-mobile-app]
-- *Repositorio Workshop App (Flutter):* #link("https://github.com/tux-logic/shiftiq-mobile-app-flutter")[github.com/tux-logic/shiftiq-mobile-app-flutter]
-
----
 
 ==== 4.2.2.7. Services Documentation Evidence for Sprint Review
 
-Durante el Sprint 2, se fortaleció la documentación interactiva OpenAPI 3.0 / Swagger UI de los servicios RESTful consumidos por la aplicación móvil.
+Durante el Sprint 2 se consolidó el catálogo de servicios RESTful documentados mediante OpenAPI / Swagger UI, verificando la compatibilidad de los contratos consumidos por ambas aplicaciones móviles:
 
-#v(0.5em)
+#v(0.3em)
 #align(center)[
   #text(weight: "bold")[Tabla 42E] \
-  #text(style: "italic")[Catálogo de endpoints RESTful integrados con la aplicación móvil en el Sprint 2]
+  #text(style: "italic")[Servicios REST Consumidos por las Aplicaciones Móviles en Sprint 2]
 ]
 #v(0.3em)
+#text(size: 8pt)[
 #table(
-  columns: (32%, 12%, 18%, 38%),
+  columns: (28%, 12%, 14%, 18%, 28%),
+  align: (left, center, center, left, left),
+  stroke: 0.4pt + rgb("#cbd5e1"),
+  inset: (x: 5pt, y: 4pt),
+  fill: (x, y) => if y == 0 { rgb("#1e3a8a") } else if calc.even(y) { rgb("#f8fafc") } else { white },
+  table.header(
+    [#text(fill: white, weight: "bold")[Endpoint]],
+    [#text(fill: white, weight: "bold")[Método]],
+    [#text(fill: white, weight: "bold")[Contexto]],
+    [#text(fill: white, weight: "bold")[Cliente]],
+    [#text(fill: white, weight: "bold")[Propósito Funcional]],
+  ),
+  [`/api/v1/auth/sign-in`], [*POST*], [IAM], [Flutter & Kotlin], [Autenticación JWT y permisos RBAC.],
+  [`/api/v1/workshops/{id}/branches`], [*GET/POST*], [Core], [Flutter & Kotlin], [Gestión de sedes y exploración de talleres.],
+  [`/api/v1/products`], [*GET/POST*], [Inventory], [Flutter & Kotlin], [Alta de repuestos e ingreso de lotes.],
+  [`/api/v1/work-orders/{id}/tasks/{taskId}`], [*PATCH*], [Operations], [Flutter & Kotlin], [Asignación de mecánico y avance de tareas.],
+  [`/api/v1/vehicles` & `/obd2-registrations`], [*POST/GET*], [IoT / Fleet], [Flutter & Kotlin], [Registro vehicular y vinculación OBD-II.],
+  [`/api/v1/appointments`], [*POST/GET*], [Fleet], [Kotlin & Flutter], [Creación de citas y agenda de bahías.],
+)
+]
+#v(0.4em)
+#align(center)[
+  #figure(
+    image("assets/chapter-4/sprint-2/backend_swagger_mobile_endpoints.png", width: 92%),
+    caption: [Evidencia: Endpoints Consumidos por Clientes Móviles en Swagger UI.]
+  )
+]
+#v(0.5em)
+
+==== 4.2.2.8. Software Deployment Evidence for Sprint Review
+
+En esta sección se documenta el despliegue de las dos aplicaciones móviles en Firebase App Distribution y del backend en Render Cloud:
+
+1. *ShiftIQ Workshop App (Flutter):*
+   - *Distribución:* Firebase App Distribution (`shiftiq-workshop`), automatizado con GitHub Actions.
+   - *Artefacto:* `app-release.apk`, versión `0.1.0 (1)` (commit `916dd88`, rama `develop`).
+   - *Enlace de descarga:* #link("https://appdistribution.firebase.google.com/testerapps/1:1016784567022:android:2735d1984219eff7d9d1ff/releases/158v8s2g72r0g?utm_source=firebase-console")[Descargar ShiftIQ Workshop App (Flutter)]
+
+#v(0.3em)
+#align(center)[
+  #figure(
+    image("assets/chapter-4/sprint-2/mobile_deployment_github_actions.png", width: 90%),
+    caption: [Evidencia 1: Workflow de GitHub Actions -- ShiftIQ Workshop App (Flutter).]
+  )
+]
+#v(0.4em)
+#align(center)[
+  #figure(
+    image("assets/chapter-4/sprint-2/flutter_firebase_app_distribution.png", width: 90%),
+    caption: [Evidencia 2: Consola de Firebase App Distribution -- ShiftIQ Workshop App (Flutter).]
+  )
+]
+#v(0.4em)
+#align(center)[
+  #figure(
+    image("assets/chapter-4/sprint-2/mobile_github_release_apk.jpg", height: 10cm),
+    caption: [Evidencia 3: Firebase App Tester -- ShiftIQ Workshop App (Flutter).]
+  )
+]
+#v(0.5em)
+
+2. *ShiftIQ Driver App (Kotlin):*
+   - *Distribución:* Firebase App Distribution (`ShiftIQ Client` / `ShiftIQ Kotlin`), automatizado con GitHub Actions.
+   - *Artefacto:* Versión `0.1.0 (1)` (commit `8f3a2d1`, rama `main`).
+   - *Enlace de descarga:* #link("https://appdistribution.firebase.google.com/testerapps/1:255436409777:android:c5d9917f44159356edcb90/releases/43utouomfdin0?utm_source=firebase-console")[Descargar ShiftIQ Driver App (Kotlin)]
+
+#v(0.3em)
+#align(center)[
+  #figure(
+    image("assets/chapter-4/sprint-2/kotlin_deployment_github_actions.jpg", width: 90%),
+    caption: [Evidencia 4: Workflow de GitHub Actions -- ShiftIQ Driver App (Kotlin).]
+  )
+]
+#v(0.4em)
+#align(center)[
+  #figure(
+    image("assets/chapter-4/sprint-2/kotlin_firebase_app_distribution.jpg", width: 90%),
+    caption: [Evidencia 5: Consola de Firebase App Distribution -- ShiftIQ Driver App (Kotlin).]
+  )
+]
+#v(0.5em)
+
+3. *Backend REST API (`shiftiq-platform`):*
+   - *Infraestructura:* Spring Boot, Java y PostgreSQL desplegados en Render Cloud.
+   - *URL Pública:* #link("https://shiftiq-platform.onrender.com")[https://shiftiq-platform.onrender.com]
+   - *Swagger UI:* #link("https://shiftiq-platform.onrender.com/swagger-ui/index.html")[https://shiftiq-platform.onrender.com/swagger-ui/index.html]
+
+#v(0.3em)
+#align(center)[
+  #figure(
+    image("assets/chapter-4/sprint-2/backend_render_live_sprint2.png", width: 90%),
+    caption: [Evidencia 6: Despliegue del Backend en Render Cloud.]
+  )
+]
+#v(0.5em)
+
+==== 4.2.2.9. Team Collaboration Insights during Sprint 2
+
+Durante el Sprint 2, el equipo TuxLogic mantuvo una coordinación constante entre el backend y ambas aplicaciones móviles mediante ramas de características, Pull Requests revisados por pares y la convención Conventional Commits:
+
+#v(0.3em)
+#align(center)[
+  #figure(
+    image("assets/chapter-4/sprint-2/mobile_contributors_graph.png", width: 66%),
+    caption: [Evidencia 1: Gráfico de Contribuciones por Miembro -- Sprint 2.]
+  )
+]
+#v(0.4em)
+#align(center)[
+  #figure(
+    image("assets/chapter-4/sprint-2/mobile_pulse_activity.png", width: 90%),
+    caption: [Evidencia 2: Resumen de Actividad (GitHub Pulse) -- Sprint 2.]
+  )
+]
+#v(0.4em)
+#align(center)[
+  #figure(
+    image("assets/chapter-4/sprint-2/mobile_closed_pull_requests.png", width: 76%),
+    caption: [Evidencia 3: Gestión Colaborativa mediante Pull Requests Fusionados -- Sprint 2.]
+  )
+]
+#v(0.5em)
+
+Los registros confirman la participación coordinada del equipo TuxLogic entre el backend y ambas aplicaciones móviles durante el Sprint 2.
+
+#v(1em)
+
+=== 4.2.3. Sprint 3
+
+==== 4.2.3.1. Sprint Planning 3
+
+A continuación, se presenta la ficha técnica de planificación del Sprint 3 acordada de forma virtual por el equipo:
+
+#v(0.4em)
+#align(center)[
+  #text(weight: "bold")[Tabla 42F] \
+  #text(style: "italic")[Sprint Planning 3 -- Antecedentes, Objetivos y Velocidad]
+]
+#v(0.3em)
+#text(size: 8.5pt)[
+#table(
+  columns: (28%, 72%),
+  stroke: 0.4pt + rgb("#cbd5e1"),
+  inset: (x: 7pt, y: 5pt),
+  fill: (x, y) => if y == 0 { rgb("#1e3a8a") } else if calc.even(y) { rgb("#f8fafc") } else { white },
+  table.header(
+    table.cell(colspan: 2, align: center)[#text(fill: white, weight: "bold")[Sprint \#3]],
+  ),
+  [*Date*], [2026-11-16],
+  [*Time*], [4:00 PM],
+  [*Location*], [Sesión virtual sincrónica vía Microsoft Teams.],
+  [*Prepared By*], [Mamani Vilca, Alan Jaivi],
+  [*Attendees*], [Machacca Soto, Aldo Jeanfranco / Mallqui Vilca, Dhilsen Armil / Mamani Vilca, Alan Jaivi / Ramos Hinostroza, Diego Antonio / Vidal Malaga, Jareth Beycker],
+  [*Sprint 2 Review Summary*], [Durante el Sprint 2 se consolidó el backend REST en Render Cloud junto con la primera versión distribuida en Firebase App Distribution de ambas aplicaciones móviles: *ShiftIQ Workshop App* (Flutter) y *ShiftIQ Driver App* (Kotlin), completando las historias planificadas y la validación inicial con usuarios.],
+  [*Sprint 2 Retrospective Summary*], [Con el backend estabilizado, el equipo acordó enfocar el Sprint 3 exclusivamente en el cierre funcional, paridad entre plataformas, seguridad y despliegue continuo de las dos aplicaciones móviles (Flutter y Kotlin): incorporar en *Flutter* el Portal de Clientes, pagos con Mercado Pago, bloqueo biométrico, horarios de atención con feriados, subida de fotos vehiculares e internacionalización ES/EN; completar en *Kotlin* el consumo de datos reales del backend para gestión vehicular, mapas MapLibre con coordenadas reales, vehículo principal en Garaje, cambio de idioma ES/EN, visualización de diagnóstico OBD-II con datos de demostración y paridad multi-rol; y automatizar el versionado dinámico y la entrega continua en Firebase App Distribution para ambas apps.],
+  [*Sprint 3 Goal*], [*Our focus is on* completing the final release and cross-platform parity across our two mobile applications: *ShiftIQ Workshop App* (Flutter: Customer Portal, Mercado Pago checkout, biometric app-lock, workshop operating hours with holiday exceptions, vehicle photo uploads, and ES/EN localization) and *ShiftIQ Driver App* (Kotlin / Jetpack Compose: backend-connected B2C flows, MapLibre interactive workshop maps, primary vehicle protection, simulated/demonstrative OBD-II diagnostics paired with persisted backend DTC alerts, ES/EN localization, and full multi-role parity). \ *We believe it delivers* two complete, secure, and consistent mobile applications for workshops (Segment 1) and drivers (Segment 2) with automated continuous delivery. \ *This will be confirmed when* both mobile applications build cleanly through GitHub Actions, publish updated builds to Firebase App Distribution (`ShiftIQ Workshop` and `ShiftIQ Client`), and pass their unit and widget test suites.],
+  [*Sprint 3 Velocity*], [40 Story Points],
+  [*Sum of Story Points*], [40 Story Points (US003: 3, US004: 3, US007: 5, US009: 5, US010: 5, US011: 3, US015: 3, US016: 5, US019: 5, US020: 3).],
+)
+]
+#v(0.5em)
+
+==== 4.2.3.2. Aspect Leaders and Collaborators
+
+En el Sprint 3 el trabajo del equipo se enfocó exclusivamente en las dos aplicaciones móviles (Flutter y Kotlin), distribuyendo las responsabilidades de la siguiente manera:
+
+1. *ShiftIQ Workshop App (Flutter):* Liderado por *Machacca Soto, Aldo Jeanfranco*, encargado del Portal de Clientes, pagos con Mercado Pago, bloqueo biométrico, horarios de atención con feriados, subida de fotos vehiculares, internacionalización ES/EN y publicación de releases en GitHub.
+2. *ShiftIQ Driver App (Kotlin):* Liderado conjuntamente por *Vidal Malaga, Jareth Beycker* (vehículo principal en Mi Garaje, localización bilingüe ES/EN, paridad multi-rol con Flutter y promoción a `main`) y *Mallqui Vilca, Dhilsen Armil* (integración con datos reales del backend para gestión de talleres y citas, mapa interactivo MapLibre con coordenadas reales, disponibilidad de bahías y pantallas de diagnóstico OBD-II con datos de demostración).
+3. *CI/CD y Despliegue en Firebase (Flutter y Kotlin):* Liderado por *Mamani Vilca, Alan Jaivi*, encargado del versionado dinámico y la automatización de workflows en GitHub Actions hacia Firebase App Distribution para ambas aplicaciones.
+4. *QA y Pruebas Unitarias (Flutter y Kotlin):* Liderado por *Ramos Hinostroza, Diego Antonio*, encargado de actualizar y validar las pruebas unitarias de contratos compartidos, DTOs y mappers en ambos repositorios.
+
+#v(0.4em)
+#align(center)[
+  #text(weight: "bold")[Tabla 42G] \
+  #text(style: "italic")[Matriz de Líderes (L) y Colaboradores (C) -- Sprint 3]
+]
+#v(0.3em)
+#text(size: 8.5pt)[
+#table(
+  columns: (28%, 16%, 14%, 14%, 14%, 14%),
+  align: (left, center, center, center, center, center),
   stroke: 0.4pt + rgb("#cbd5e1"),
   inset: (x: 5pt, y: 5pt),
   fill: (x, y) => if y == 0 { rgb("#1e3a8a") } else if calc.even(y) { rgb("#f8fafc") } else { white },
   table.header(
-    [#text(fill: white, weight: "bold", size: 8pt)[Endpoint]],
-    [#text(fill: white, weight: "bold", size: 8pt)[Method]],
-    [#text(fill: white, weight: "bold", size: 8pt)[Context]],
-    [#text(fill: white, weight: "bold", size: 8pt)[Propósito / Consumidor Móvil]],
+    [#text(fill: white, weight: "bold")[Team Member]],
+    [#text(fill: white, weight: "bold")[GitHub]],
+    [#text(fill: white, weight: "bold")[Flutter App]],
+    [#text(fill: white, weight: "bold")[Kotlin App]],
+    [#text(fill: white, weight: "bold")[Mobile CI/CD]],
+    [#text(fill: white, weight: "bold")[Mobile QA]],
   ),
-  [`/api/v1/auth/sign-in`], [POST], [IAM], [Autentica credenciales móviles y retorna JWT Bearer Token.],
-  [`/api/v1/workshops/{id}/branches`], [GET / POST], [Core], [Consulta y alta de sucursales operativas para talleres.],
-  [`/api/v1/vehicles`], [POST / GET], [Vehicle], [Registro de vehículo y consulta de historial desde "Mi Garaje".],
-  [`/api/v1/vehicles/{id}/obd2/bind`], [POST], [IoT], [Vincula sensor telemático OBD-II por MAC para telemetría DTC.],
-  [`/api/v1/work-orders/{id}/tasks/{taskId}`], [PATCH], [Operations], [Actualización de estado de tareas técnicas en tiempo real.],
+  [Machacca Soto, Aldo Jeanfranco], [`MarkOne-dev`], [*L*], [C], [C], [C],
+  [Vidal Malaga, Jareth Beycker], [`jarethvidal`], [C], [*L*], [C], [C],
+  [Mallqui Vilca, Dhilsen Armil], [`Dhilsen18`], [C], [*L*], [C], [C],
+  [Mamani Vilca, Alan Jaivi], [`AlanMamaniV`], [C], [C], [*L*], [C],
+  [Ramos Hinostroza, Diego Antonio], [`Kosevy`], [C], [C], [C], [*L*],
 )
+]
 #v(0.5em)
 
-#v(0.5em)
+==== 4.2.3.3. Sprint Backlog 3
+
+El Sprint Backlog 3 detalla la descomposición técnica de las historias seleccionadas para el cierre de las dos aplicaciones móviles (Flutter y Kotlin):
+
+#v(0.4em)
 #align(center)[
   #figure(
-    image("assets/chapter-4/sprint-2/backend_swagger_mobile_endpoints.png", width: 70%),
-    caption: [Ejecución e Interacción de Endpoints en Swagger UI para Clientes Móviles.]
+    image("assets/chapter-4/sprint-3/sprint3_backlog.jpg", width: 92%),
+    caption: [Evidencia 1: Backlog del Sprint 3 en Jira Software.]
+  )
+]
+#v(0.4em)
+
+#align(center)[
+  #figure(
+    image("assets/chapter-4/sprint-3/sprint3_board.png", width: 92%),
+    caption: [Evidencia 2: Tablero del Sprint 3 en Jira Software.]
+  )
+]
+#v(0.3em)
+
+URL del tablero en Jira Software: #link("https://tux-logic.atlassian.net/jira/software/projects/TL/boards/2")[https://tux-logic.atlassian.net/jira/software/projects/TL/boards/2]
+
+#v(0.4em)
+#align(center)[
+  #text(weight: "bold")[Tabla 42H] \
+  #text(style: "italic")[Sprint Backlog 3 -- Historias de Usuario y Work-Items (40 Story Points)]
+]
+#v(0.3em)
+#text(size: 7.5pt)[
+#table(
+  columns: (20%, 40%, 13%, 6%, 14%, 7%),
+  align: (left, left, center, center, left, center),
+  stroke: 0.4pt + rgb("#cbd5e1"),
+  inset: (x: 4pt, y: 4pt),
+  fill: (x, y) => if y == 0 { rgb("#1e3a8a") } else if calc.even(y) { rgb("#f8fafc") } else { white },
+  table.header(
+    [#text(fill: white, weight: "bold")[User Story]],
+    [#text(fill: white, weight: "bold")[Work Item (Technical Task)]],
+    [#text(fill: white, weight: "bold")[Target App]],
+    [#text(fill: white, weight: "bold")[SP]],
+    [#text(fill: white, weight: "bold")[Assigned]],
+    [#text(fill: white, weight: "bold")[Status]],
+  ),
+  [*US003:* Bloqueo biométrico y recuperación (3 SP)], [WI-43: Bloqueo biométrico adaptativo (PIN, huella o reconocimiento facial) y enrolamiento tras inicio de sesión en Flutter.], [Flutter App], [2], [Machacca, A.], [Done],
+  [*US003:* Bloqueo biométrico y recuperación (3 SP)], [WI-44: Overlay biométrico, flujo de enrolamiento y pantallas de recuperación de contraseña en Kotlin.], [Kotlin App], [1], [Vidal, J.], [Done],
+  [*US004:* Perfil móvil, avatar y vehículo principal (3 SP)], [WI-45: Persistencia del vehículo principal en Mi Garaje evitando su eliminación accidental en Kotlin.], [Kotlin App], [2], [Vidal, J.], [Done],
+  [*US004:* Perfil móvil, avatar y vehículo principal (3 SP)], [WI-46: Ajuste de vista de perfil por rol y actualización de pruebas de subida de avatar de cliente en Flutter.], [Flutter App], [1], [Ramos / Machacca], [Done],
+  [*US007:* Horarios efectivos y reserva de citas (5 SP)], [WI-47: Integración de horarios de atención del taller, excepciones de feriados y selector de hora para citas en Flutter.], [Flutter App], [3], [Machacca, A.], [Done],
+  [*US007:* Horarios efectivos y reserva de citas (5 SP)], [WI-48: Consumo real de bahías, disponibilidad horaria y gestión de citas confirmadas en Kotlin.], [Kotlin App], [2], [Mallqui / Vidal], [Done],
+  [*US009:* Portal de Clientes y Registro Vehicular (5 SP)], [WI-49: Implementación del Portal de Clientes, modal de alta vehicular, subida de fotografías y pruebas de widgets en Flutter.], [Flutter App], [3], [Machacca, A.], [Done],
+  [*US009:* Portal de Clientes y Registro Vehicular (5 SP)], [WI-50: Reemplazo de mocks B2C por datos del backend y paridad del Portal de Clientes en Kotlin.], [Kotlin App], [2], [Mallqui / Vidal], [Done],
+  [*US010:* Paridad Multi-Rol de OT e Inventario (5 SP)], [WI-51: Paridad de flujos para propietario y empleado, seguimiento de órdenes, tareas y catálogo en Kotlin.], [Kotlin App], [3], [Vidal, J.], [Done],
+  [*US010:* Paridad Multi-Rol de OT e Inventario (5 SP)], [WI-52: Enriquecimiento del directorio de clientes, catálogo de servicios por sede y tablero Kanban en Flutter.], [Flutter App], [2], [Machacca, A.], [Done],
+  [*US011:* Internacionalización ES/EN (3 SP)], [WI-53: Catálogos bilingües ES/EN, selector global de idioma y localización de pantallas Compose en Kotlin.], [Kotlin App], [2], [Vidal, J.], [Done],
+  [*US011:* Internacionalización ES/EN (3 SP)], [WI-54: Archivos ARB de localización, detección de idioma del sistema e internacionalización en Flutter.], [Flutter App], [1], [Machacca, A.], [Done],
+  [*US015:* Mapas Interactivos con MapLibre (3 SP)], [WI-55: Integración de MapLibre + OpenFreeMap Positron con coordenadas reales de sucursales en Kotlin.], [Kotlin App], [2], [Mallqui / Vidal], [Done],
+  [*US015:* Mapas Interactivos con MapLibre (3 SP)], [WI-56: Vista interactiva de mapa de sucursales, selector visual de pines y geocodificación en Flutter.], [Flutter App], [1], [Machacca, A.], [Done],
+  [*US016:* Comprobantes y Mercado Pago (5 SP)], [WI-57: Sesiones de pago digital con Mercado Pago, aprobación de cotizaciones y vista Kanban de comprobantes en Flutter.], [Flutter App], [3], [Machacca, A.], [Done],
+  [*US016:* Comprobantes y Mercado Pago (5 SP)], [WI-58: Confirmación de checkout Mercado Pago, emisión y descarga de comprobantes digitales en Kotlin.], [Kotlin App], [2], [Vidal, J.], [Done],
+  [*US019:* Diagnóstico OBD-II Demostrativo y DTC (5 SP)], [WI-59: Refinamiento de vistas de diagnóstico OBD-II con datos de demostración, consulta REST de alertas DTC y pruebas unitarias en Kotlin.], [Kotlin App], [3], [Mallqui / Ramos], [Done],
+  [*US019:* Diagnóstico OBD-II Demostrativo y DTC (5 SP)], [WI-60: Monitor OBD-II demostrativo del cliente, consulta REST de alertas DTC por vehículo y gráficos en Flutter.], [Flutter App], [2], [Machacca, A.], [Done],
+  [*US020:* CI/CD Dinámico y Firebase (3 SP)], [WI-61: Automatización de versionado incremental y despliegue continuo en Firebase App Distribution vía GitHub Actions.], [Flutter & Kotlin], [2], [Mamani, A.], [Done],
+  [*US020:* CI/CD Dinámico y Firebase (3 SP)], [WI-62: Publicación de releases con APK adjunto en GitHub (Flutter) y promoción a rama principal (Kotlin).], [Flutter & Kotlin], [1], [Machacca / Vidal], [Done],
+)
+]
+#v(0.5em)
+
+==== 4.2.3.4. Development Evidence for Sprint Review
+
+En el Sprint 3 la evidencia de commits corresponde exclusivamente a los dos repositorios móviles del ecosistema *ShiftIQ*:
+
+#v(0.3em)
+#align(center)[
+  #text(weight: "bold")[Tabla 42I] \
+  #text(style: "italic")[Commits del Sprint 3 -- ShiftIQ Workshop App (Flutter)]
+]
+#v(0.3em)
+#text(size: 7.2pt)[
+#table(
+  columns: (13%, 9%, 13%, 15%, 38%, 12%),
+  align: (center, center, left, left, left, center),
+  stroke: 0.4pt + rgb("#cbd5e1"),
+  inset: (x: 4pt, y: 4pt),
+  fill: (x, y) => if y == 0 { rgb("#1e3a8a") } else if calc.even(y) { rgb("#f8fafc") } else { white },
+  table.header(
+    [#text(fill: white, weight: "bold")[Branch/Tag]],
+    [#text(fill: white, weight: "bold")[Commit]],
+    [#text(fill: white, weight: "bold")[Autor]],
+    [#text(fill: white, weight: "bold")[Tipo]],
+    [#text(fill: white, weight: "bold")[Mensaje]],
+    [#text(fill: white, weight: "bold")[Fecha]],
+  ),
+  [`develop`], [`78e4d7b`], [Alan Mamani], [ci], [automate dynamic versionCode increment and branch-aware versionName resolution], [2026-11-30],
+  [`develop`], [`494349a`], [Diego Ramos], [test(shared)], [update expected customer avatar upload path], [2026-11-29],
+  [`develop`], [`68c2786`], [MarkOne-dev], [merge], [sync develop with main after v0.2.0 release], [2026-11-26],
+  [`main (v0.2.0)`], [`a48d05f`], [MarkOne-dev], [chore(release)], [bump version to 0.2.0+2 (Tag: v0.2.0)], [2026-11-26],
+  [`main`], [`5abc49a`], [MarkOne-dev], [fix(security)], [remove .vscode trojan files and ignore .vscode directory], [2026-11-26],
+  [`main`], [`724ed92`], [MarkOne-dev], [fix(i18n)], [internationalize IoT telemetry, OBD-II snapshots, and DTC screens], [2026-11-26],
+  [`main`], [`498a471`], [MarkOne-dev], [fix(i18n)], [internationalize operating hours, time picker, and customer booking UI], [2026-11-26],
+  [`main`], [`da69dc4`], [MarkOne-dev], [feat(core)], [integrate workshop operating hours, holiday exceptions, and bounded time picker], [2026-11-26],
+  [`main`], [`bdc866a`], [MarkOne-dev], [fix(ui)], [replace showTimePicker with wheel-based ShiftIQTimePickerSheet], [2026-11-26],
+  [`main`], [`a1db08a`], [MarkOne-dev], [feat(customer)], [add vehicle photo upload and navy banner fallback], [2026-11-26],
+  [`main`], [`c433897`], [MarkOne-dev], [feat(customer)], [display associated workshop catalog and enable appointment booking], [2026-11-26],
+  [`main`], [`2aff251`], [MarkOne-dev], [test(customer)], [add unit and widget tests for customer vehicle registration], [2026-11-26],
+  [`main`], [`58624e7`], [MarkOne-dev], [feat(customer)], [add vehicle registration modal and CTA in My Vehicles tab], [2026-11-26],
+  [`main (v0.1.0)`], [`a713ee4`], [MarkOne-dev], [merge], [promote develop into main (Tag: v0.1.0)], [2026-11-23],
+  [`main`], [`808bfbc`], [MarkOne-dev], [ci(release)], [build and attach release APK on GitHub Release publication], [2026-11-23],
+  [`main`], [`8434883`], [MarkOne-dev], [feat(i18n)], [add gen-l10n ARB files, system locale detection and unify UI translations], [2026-11-23],
+  [`main`], [`55ce141`], [MarkOne-dev], [feat(auth)], [add adaptive biometric app-lock and post-login enrollment], [2026-11-23],
+  [`main`], [`93d775d`], [MarkOne-dev], [feat(billing)], [switch billing to kanban tabs and add dashboard branch switcher sheet], [2026-11-23],
+  [`main`], [`fd5b117`], [MarkOne-dev], [feat(customer)], [launch Mercado Pago checkout URL via url_launcher in-app browser], [2026-11-23],
+  [`main`], [`ae174d5`], [MarkOne-dev], [feat(billing)], [support gateway-agnostic POST /api/v1/payments/sessions], [2026-11-23],
+)
+]
+#v(0.5em)
+
+#align(center)[
+  #text(weight: "bold")[Tabla 42J] \
+  #text(style: "italic")[Commits del Sprint 3 -- ShiftIQ Driver App (Kotlin)]
+]
+#v(0.3em)
+#text(size: 7.2pt)[
+#table(
+  columns: (11%, 9%, 13%, 15%, 40%, 12%),
+  align: (center, center, left, left, left, center),
+  stroke: 0.4pt + rgb("#cbd5e1"),
+  inset: (x: 4pt, y: 4pt),
+  fill: (x, y) => if y == 0 { rgb("#1e3a8a") } else if calc.even(y) { rgb("#f8fafc") } else { white },
+  table.header(
+    [#text(fill: white, weight: "bold")[Branch/PR]],
+    [#text(fill: white, weight: "bold")[Commit]],
+    [#text(fill: white, weight: "bold")[Autor]],
+    [#text(fill: white, weight: "bold")[Tipo]],
+    [#text(fill: white, weight: "bold")[Mensaje]],
+    [#text(fill: white, weight: "bold")[Fecha]],
+  ),
+  [`develop`], [`d19e722`], [Alan Mamani], [fix(ci)], [fail-fast Firebase secret validation with BOM/base64 support], [2026-11-30],
+  [`develop`], [`bc8894c`], [Alan Mamani], [fix(ci)], [use official firebase-tools CLI and validate service account secret], [2026-11-30],
+  [`develop`], [`7811425`], [Alan Mamani], [fix(ci)], [enforce LF line endings for gradlew and accept Android SDK licenses], [2026-11-30],
+  [`develop`], [`53ee60e`], [Alan Mamani], [ci(firebase)], [add automatic App Distribution workflow and untrack non-API docs], [2026-11-30],
+  [`develop`], [`d49fb1c`], [Diego Ramos], [test(iam,iot)], [align unit tests with updated DTOs and mappers], [2026-11-29],
+  [`main`], [`835c1b9`], [Jareth Vidal], [chore(release)], [promote develop to main], [2026-11-29],
+  [`PR #24`], [`8d15f29`], [Jareth Vidal], [merge], [Merge pull request \#24 from tux-logic/fix/android-corrections], [2026-11-29],
+  [`PR #23`], [`545a5f2`], [Jareth Vidal], [merge], [Merge pull request \#23 from tux-logic/feat-customer-flutter-parity], [2026-11-28],
+  [`PR #22`], [`88a7ef7`], [Jareth Vidal], [merge], [Merge pull request \#22 from tux-logic/fix/owner-employee-flutter-parity], [2026-11-28],
+  [`PR #21`], [`5da341c`], [Jareth Vidal], [merge], [Merge pull request \#21 from tux-logic/feat/owner-employee-parity], [2026-11-27],
+  [`PR #20`], [`7bfebce`], [Jareth Vidal], [merge], [Merge pull request \#20 from tux-logic/fix/global-language-toggle], [2026-11-25],
+  [`PR #19`], [`dc4353a`], [Jareth Vidal], [merge], [Merge pull request \#19 from tux-logic/feature/mocks-deletes], [2026-11-25],
+  [`develop`], [`f695bd0`], [Dhilsen18], [feat(fleet)], [Consume backend bay, rating, and availability fields in workshops and garage], [2026-11-24],
+  [`develop`], [`6a4922e`], [Dhilsen18], [feat(iot)], [Add booking availability and diagnostic screen refinements], [2026-11-24],
+  [`develop`], [`3517ce3`], [Dhilsen18], [feat(iot,core)], [Wire real workshop coords, persisted DTC alerts, and catalog metrics], [2026-11-24],
+  [`develop`], [`ec2881a`], [Dhilsen18], [feat(map)], [Wire MapLibre OpenFreeMap Positron into the workshops map card], [2026-11-24],
+  [`develop`], [`4153ffe`], [Dhilsen18], [refactor(iot)], [Clean residual diagnostic UI placeholders], [2026-11-24],
+  [`develop`], [`159767f`], [Dhilsen18], [feat(b2c)], [Replace B2C mocks with backend data], [2026-11-24],
+  [`PR #18`], [`a1f773a`], [DhilsenDevs], [merge], [Merge pull request \#18 from tux-logic/feature/design-improvements], [2026-11-22],
+)
+]
+#v(0.5em)
+
+==== 4.2.3.5. Testing Suite Evidence for Sprint Review
+
+En el Sprint 3 la verificación de calidad abarcó las dos aplicaciones móviles (Flutter y Kotlin), validando pruebas unitarias, de widgets y compilación:
+
+1. *ShiftIQ Workshop App (`shiftiq-mobile-app-flutter` -- Flutter / `flutter_test`):*
+   - *Comando:* `flutter test`
+   - *Resultado:* *202 pruebas aprobadas* cubriendo los Bounded Contexts, registro vehicular de clientes y contrato de subida de avatar, con *1 desviación puntual por cambio de día/zona horaria* en `billing_use_cases_test.dart` al ejecutarse pasada la medianoche (UTC-5).
+
+#v(0.3em)
+#align(center)[
+  #figure(
+    image("assets/chapter-4/sprint-3/flutter_tests_sprint3.jpg", width: 90%),
+    caption: [Evidencia 1: Pruebas Unitarias y de Widgets -- ShiftIQ Workshop App (Flutter).]
+  )
+]
+#v(0.4em)
+
+2. *ShiftIQ Driver App (`shiftiq-mobile-app` -- Kotlin / Gradle / JUnit):*
+   - *Comando:* `.\gradlew.bat :app:testDebugUnitTest --rerun-tasks --console=plain`
+   - *Resultado:* `BUILD SUCCESSFUL in 5m 30s` (`33 actionable tasks: 33 executed`).
+
+#v(0.3em)
+#align(center)[
+  #figure(
+    image("assets/chapter-4/sprint-3/kotlin_tests_sprint3.jpg", width: 90%),
+    caption: [Evidencia 2: Pruebas Unitarias -- ShiftIQ Driver App (Kotlin).]
   )
 ]
 #v(0.5em)
 
----
+==== 4.2.3.6. Execution Evidence for Sprint Review
 
-==== 4.2.2.8. Software Deployment Evidence for Sprint Review
+En esta sección se presenta la ejecución funcional de ambas aplicaciones móviles conectadas al backend en Render Cloud. Todas las operaciones de gestión (autenticación, vehículos, citas, órdenes de trabajo, inventario, facturación, mapas y consulta de alertas DTC persistidas) operan contra la API REST productiva; por su parte, las lecturas de sensores y telemetría OBD-II son simuladas mediante datos de demostración (sin conexión a hardware físico OBD-II en vehículo):
 
-En esta sección se documenta el despliegue del producto desarrollado en el Sprint 2, abarcando la distribución de ambas aplicaciones móviles y el backend en producción:
+1. *ShiftIQ Workshop App (Flutter -- Segmento Talleres):* Gestión de la agenda de citas B2B por bahía y sede con apertura de órdenes de trabajo, así como el módulo de pagos, cotizaciones y emisión de comprobantes del taller.
 
-1. *Despliegue de ShiftIQ Workshop App (Flutter B2B):*
-   - *Repositorio:* `tux-logic/shiftiq-mobile-app-flutter`
-   - *Plataforma de Distribución Cloud:* Firebase App Distribution (Google Cloud Platform) para despliegue y pruebas directas en Android.
-   - *Enlace Público Oficial de Descarga:* #link("https://appdistribution.firebase.dev/i/40720f8e62ef7ca4")[Firebase App Distribution - ShiftIQ Workshop App]
-   - *Artefacto:* `shiftiq-workshop-release-v1.0.0.apk` distribuido mediante Firebase.
-
-2. *Despliegue de ShiftIQ Driver App (Kotlin B2C):*
-   - *Repositorio:* `tux-logic/shiftiq-mobile-app`
-   - *Pipeline CI/CD:* GitHub Actions configurado con Android Gradle Build y firma de APK ante tags en `main`.
-   - *GitHub Release Oficial:* #link("https://github.com/tux-logic/shiftiq-mobile-app/releases/tag/v1.0.0")[shiftiq-mobile-app/releases/tag/v1.0.0]
-   - *Artefacto:* `shiftiq-driver-release-v1.0.0.apk` disponible para instalación directa en dispositivos Android.
-
-3. *Despliegue del Backend REST API Platform (Render Cloud):*
-   - *Repositorio:* `tux-logic/shiftiq-platform`
-   - *URL Pública en Producción:* #link("https://shiftiq-platform.onrender.com")[https://shiftiq-platform.onrender.com]
-   - *Documentación Swagger UI:* #link("https://shiftiq-platform.onrender.com/swagger-ui.html")[https://shiftiq-platform.onrender.com/swagger-ui.html]
-
-#v(0.5em)
+#v(0.3em)
 #align(center)[
-  #figure(
-    image("assets/chapter-4/sprint-2/mobile_deployment_github_actions.png", width: 70%),
-    caption: [Workflow de CI/CD en GitHub Actions para Compilación y Firma de APKs Móviles.]
+  #grid(
+    columns: (1fr, 1fr),
+    gutter: 14pt,
+    [
+      #figure(
+        image("assets/chapter-4/sprint-3/flutter_execution_workshop_b2b.jpg", height: 9.2cm),
+        caption: [Evidencia 1: ShiftIQ Workshop App (Flutter) -- Agenda de Citas B2B y Bahías.]
+      )
+    ],
+    [
+      #figure(
+        image("assets/chapter-4/sprint-3/flutter_execution_billing.jpg", height: 9.2cm),
+        caption: [Evidencia 2: ShiftIQ Workshop App (Flutter) -- Pagos, Cotizaciones y Comprobantes.]
+      )
+    ]
   )
 ]
 #v(0.5em)
 
-#v(0.5em)
+2. *ShiftIQ Driver App (Kotlin -- Segmento Conductores):* Resumen de salud vehicular y estado de flota e historial de servicios desde la cuenta cliente, junto con la gestión de Mis Vehículos, registro de nuevas unidades y acceso al módulo de diagnóstico OBD-II demostrativo.
+
+#v(0.3em)
 #align(center)[
-  #figure(
-    image("assets/chapter-4/sprint-2/flutter_firebase_app_distribution.png", width: 70%),
-    caption: [Despliegue y Distribución de ShiftIQ Workshop App (Flutter) en Firebase App Distribution.]
+  #grid(
+    columns: (1fr, 1fr),
+    gutter: 14pt,
+    [
+      #figure(
+        image("assets/chapter-4/sprint-3/kotlin_execution_customer_home.jpg", height: 9.2cm),
+        caption: [Evidencia 3: ShiftIQ Driver App (Kotlin) -- Resumen de Cuenta Cliente y Flota.]
+      )
+    ],
+    [
+      #figure(
+        image("assets/chapter-4/sprint-3/kotlin_execution_vehicles_obd.jpg", height: 9.2cm),
+        caption: [Evidencia 4: ShiftIQ Driver App (Kotlin) -- Mis Vehículos y Diagnóstico OBD-II.]
+      )
+    ]
   )
 ]
 #v(0.5em)
 
-#v(0.5em)
+==== 4.2.3.7. Services Documentation Evidence for Sprint Review
+
+Durante el Sprint 3 ambas aplicaciones móviles sincronizaron el consumo de contratos REST frente a los endpoints publicados en #link("https://shiftiq-platform.onrender.com/swagger-ui/index.html")[Swagger UI]:
+
+- `GET /api/v1/analytics/me/customer-summary` y `GET /api/v1/analytics/me/employee-summary` -- Resúmenes analíticos y métricas de salud/operación por rol.
+- `POST /api/v1/payments/mercadopago/preferences` y `POST /api/v1/payments/mercadopago/webhooks` -- Creación de preferencias de pago y procesamiento de notificaciones de Mercado Pago.
+- `GET / PUT / DELETE /api/v1/inventory/products/{productId}` -- Consulta, actualización y mantenimiento de productos del inventario.
+
+#v(0.3em)
 #align(center)[
   #figure(
-    image("assets/chapter-4/sprint-2/mobile_github_release_apk.jpg", width: 70%),
-    caption: [GitHub Release con Paquete APK de Kotlin Disponible para Descarga.]
+    image("assets/chapter-4/sprint-3/swagger_sprint3_contracts.jpg", width: 92%),
+    caption: [Evidencia: Endpoints de Analítica, Mercado Pago e Inventario en Swagger UI.]
   )
 ]
 #v(0.5em)
 
----
+==== 4.2.3.8. Software Deployment Evidence for Sprint Review
 
-==== 4.2.2.9. Team Collaboration Insights during Sprint 2
+Ambas aplicaciones móviles culminaron el Sprint 3 con pipelines de despliegue continuo en GitHub Actions hacia Firebase App Distribution, automatizando la compilación del APK y el incremento dinámico de versiones en cada entrega:
 
-Durante el Sprint 2, el equipo TuxLogic mantuvo una rigurosa coordinación entre el desarrollo móvil en Kotlin y la plataforma backend en Spring Boot. La integración de código se efectuó mediante ramas de características (_feature branches_), Pull Requests obligatorios con revisión de pares y la adopción estricta de la convención _Conventional Commits_.
+1. *ShiftIQ Workshop App (Flutter):*
+   - *Automatización:* Workflow `Build & Distribute Release APK` en GitHub Actions (18 ejecuciones acumuladas, incluyendo los releases `v0.1.0`, `v0.2.0` y el despliegue automático de la rama `develop`).
+   - *Distribución:* Firebase App Distribution (`ShiftIQ Workshop`, grupo `testers`), con la versión desplegada `1.0.18-develop (18)`.
+   - *Enlace de descarga:* #link("https://appdistribution.firebase.google.com/testerapps/1:1016784567022:android:2735d1984219eff7d9d1ff/releases/158v8s2g72r0g?utm_source=firebase-console")[Descargar ShiftIQ Workshop App (Flutter)]
 
-A continuación, se presentan los analíticos extraídos de GitHub (Insights) que constatan el trabajo colaborativo de los 5 integrantes durante el Sprint 2:
-
-#v(0.5em)
+#v(0.3em)
 #align(center)[
   #figure(
-    image("assets/chapter-4/sprint-2/mobile_contributors_graph.png", width: 70%),
-    caption: [Gráfico de Contribuciones por Miembro del Equipo durante el Sprint 2.]
+    image("assets/chapter-4/sprint-3/flutter_github_actions_ci.jpg", width: 90%),
+    caption: [Evidencia 1: Workflow de GitHub Actions -- ShiftIQ Workshop App (Flutter).]
+  )
+]
+#v(0.4em)
+#align(center)[
+  #figure(
+    image("assets/chapter-4/sprint-3/flutter_firebase_1_0_18.jpg", width: 90%),
+    caption: [Evidencia 2: Consola de Firebase App Distribution -- ShiftIQ Workshop App (Flutter).]
   )
 ]
 #v(0.5em)
 
-#v(0.5em)
+2. *ShiftIQ Driver App (Kotlin):*
+   - *Automatización:* Workflow `Deploy Android APK to Firebase App Distribution` en GitHub Actions con validación de credenciales y publicación automática del APK.
+   - *Distribución:* Firebase App Distribution (`ShiftIQ Client` / `ShiftIQ Kotlin`, grupo `qa-testers`), con la versión desplegada `1.0.5-develop (5)`.
+   - *Enlace de descarga:* #link("https://appdistribution.firebase.google.com/testerapps/1:255436409777:android:c5d9917f44159356edcb90/releases/43utouomfdin0?utm_source=firebase-console")[Descargar ShiftIQ Driver App (Kotlin)]
+
+#v(0.3em)
 #align(center)[
   #figure(
-    image("assets/chapter-4/sprint-2/mobile_pulse_activity.png", width: 70%),
-    caption: [Resumen de Actividad del Repositorio Móvil (GitHub Pulse).]
+    image("assets/chapter-4/sprint-3/kotlin_github_actions_ci.jpg", width: 90%),
+    caption: [Evidencia 3: Workflow de GitHub Actions -- ShiftIQ Driver App (Kotlin).]
+  )
+]
+#v(0.4em)
+#align(center)[
+  #figure(
+    image("assets/chapter-4/sprint-3/kotlin_firebase_shiftiq_client.jpg", width: 90%),
+    caption: [Evidencia 4: Consola de Firebase App Distribution -- ShiftIQ Driver App (Kotlin).]
   )
 ]
 #v(0.5em)
 
-#v(0.5em)
+==== 4.2.3.9. Team Collaboration Insights during Sprint 3
+
+La colaboración durante el Sprint 3 se organizó en ambos repositorios móviles mediante ramas de características, revisión de Pull Requests y coordinación remota del equipo:
+
+1. *ShiftIQ Workshop App (Flutter):* Se registraron contribuciones activas en el repositorio (`MarkOne-dev`, `AlanMamaniV`, `Kosevy`) e integración de mejoras mediante 6 Pull Requests cerrados.
+
+#v(0.3em)
 #align(center)[
   #figure(
-    image("assets/chapter-4/sprint-2/mobile_closed_pull_requests.png", width: 70%),
-    caption: [Gestión Colaborativa mediante Pull Requests Fusionados en shiftiq-mobile-app.]
+    image("assets/chapter-4/sprint-3/flutter_github_insights.jpg", width: 74%),
+    caption: [Evidencia 1: Contribuciones en GitHub Insights -- ShiftIQ Workshop App (Flutter).]
+  )
+]
+#v(0.4em)
+#align(center)[
+  #figure(
+    image("assets/chapter-4/sprint-3/flutter_closed_prs_sprint3.png", width: 92%),
+    caption: [Evidencia 2: Pull Requests Cerrados -- ShiftIQ Workshop App (Flutter).]
   )
 ]
 #v(0.5em)
 
-Los registros confirman la distribución equilibrada de tareas entre diseño visual móvil, integración de servicios HTTP, control de calidad automatizado y despliegue del aplicativo, garantizando la evolución consistente y robusta del producto *ShiftIQ*.
+2. *ShiftIQ Driver App (Kotlin):* Participaron los 5 integrantes del equipo (`jarethvidal`, `MarkOne-dev`, `Kosevy`, `AlanMamaniV`, `Dhilsen18`), consolidando el desarrollo mediante 24 Pull Requests cerrados.
 
+#v(0.3em)
+#align(center)[
+  #figure(
+    image("assets/chapter-4/sprint-3/kotlin_github_insights.jpg", width: 80%),
+    caption: [Evidencia 3: Contribuciones en GitHub Insights -- ShiftIQ Driver App (Kotlin).]
+  )
+]
+#v(0.4em)
+#align(center)[
+  #figure(
+    image("assets/chapter-4/sprint-3/kotlin_closed_prs_sprint3.png", width: 92%),
+    caption: [Evidencia 4: Pull Requests Cerrados -- ShiftIQ Driver App (Kotlin).]
+  )
+]
 #v(1em)
 
 == 4.3. Validation Interviews
@@ -1733,13 +2181,14 @@ El diseño metodológico de las entrevistas semiestructuradas de validación se 
 
 === 4.3.3. Evaluaciones según Heurísticas
 
-Para asegurar que las aplicaciones del ecosistema *ShiftIQ* alcancen una alta calidad de interacción, el equipo TuxLogic aplicó una *Evaluación Heurística de Usabilidad* basada en las *10 Heurísticas de Jakob Nielsen (1994)* sobre ambos aplicativos clientes.
+Para asegurar que las aplicaciones del ecosistema *ShiftIQ* alcancen una alta calidad de interacción, el equipo TuxLogic aplicó una *Evaluación Heurística de Usabilidad* basada en las *10 Heurísticas de Jakob Nielsen (1994)* sobre ambas aplicaciones móviles:
 
-==== Metodología y Escala de Severidad de Nielsen
+1. *ShiftIQ Workshop App (Flutter -- Segmento Talleres):* Publicada en Firebase App Distribution en la versión `1.0.18-develop (18)` (y release `v0.2.0` en GitHub).
+2. *ShiftIQ Driver App (Kotlin -- Segmento Conductores):* Publicada en Firebase App Distribution en la versión `1.0.5-develop (5)`.
 
-Cada hallazgo fue categorizado según la severidad de Nielsen de 0 a 4: *0 (Sin problema)*, *1 (Cosmético)*, *2 (Problema Menor)*, *3 (Problema Mayor)* y *4 (Catástrofe de Usabilidad)*.
+Cada hallazgo fue clasificado según la escala de severidad de Nielsen (0 a 4) y trazado en tres estados verificables: *(1) Implementada y verificada (con evidencia)*, *(2) Implementada en versión desplegada* y *(3) Propuesta evolutiva post-curso* (no implementada aún).
 
-==== Evaluación Heurística: ShiftIQ Workshop App (Flutter - Taller B2B)
+==== Evaluación Heurística: ShiftIQ Workshop App (Flutter -- Taller B2B)
 
 #v(0.3em)
 #align(center)[
@@ -1747,81 +2196,85 @@ Cada hallazgo fue categorizado según la severidad de Nielsen de 0 a 4: *0 (Sin 
   #text(style: "italic")[Evaluación según Heurísticas de Usabilidad de Nielsen: ShiftIQ Workshop App (Flutter)]
 ]
 #v(0.3em)
+#text(size: 7.5pt)[
 #table(
-  columns: (22%, 18%, 24%, 12%, 24%),
+  columns: (15%, 13%, 22%, 6%, 23%, 21%),
+  align: (left, left, left, center, left, left),
   stroke: 0.4pt + rgb("#cbd5e1"),
-  inset: (x: 5pt, y: 5pt),
+  inset: (x: 4pt, y: 4pt),
   fill: (x, y) => if y == 0 { rgb("#1e3a8a") } else if calc.even(y) { rgb("#f8fafc") } else { white },
   table.header(
-    [#text(fill: white, weight: "bold", size: 8pt)[Heurística]],
-    [#text(fill: white, weight: "bold", size: 8pt)[Componente]],
-    [#text(fill: white, weight: "bold", size: 8pt)[Hallazgo de Usabilidad]],
-    [#text(fill: white, weight: "bold", size: 8pt)[Severidad]],
-    [#text(fill: white, weight: "bold", size: 8pt)[Solución Aplicada]],
+    [#text(fill: white, weight: "bold")[Heurística]],
+    [#text(fill: white, weight: "bold")[Componente]],
+    [#text(fill: white, weight: "bold")[Hallazgo]],
+    [#text(fill: white, weight: "bold")[Sev.]],
+    [#text(fill: white, weight: "bold")[Solución / Mejora]],
+    [#text(fill: white, weight: "bold")[Estado y Trazabilidad]],
   ),
-  [H1: Visibilidad del estado], [Espacio del Mecánico], [Sin spinner inmediato al cambiar estado de tarea.], [2 (Menor)], [Spinner circular en botón y bloqueo temporal.],
-  [H2: Mundo real], [Lista de Órdenes], [Estados mostrados en inglés técnico (`OPEN`, etc.).], [2 (Menor)], [Traducción: "Abierta", "En Bahía", "Finalizada".],
-  [H3: Control y libertad], [Formulario de OT], [Cierre accidental de pantalla por botón de retroceso.], [3 (Mayor)], [Widget `PopScope` con confirmación de descarte.],
-  [H4: Consistencia], [Módulo Sucursales], [Iconografía no estándar en botones de guardado.], [1 (Cosmético)], [Estandarización bajo Material Design 3.],
-  [H5: Prevención de errores], [Alta de Personal], [Permitía guardar mecánico sin sucursal asignada.], [3 (Mayor)], [Validación síncrona con botón deshabilitado.],
-  [H6: Reconocimiento], [Asignación de Auto], [Digitación manual completa de la placa.], [2 (Menor)], [Campo autocompletable con búsqueda predictiva.],
-  [H7: Flexibilidad], [Tareas de Taller], [Dos toques necesarios para completar cada tarea.], [1 (Cosmético)], [Acción rápida de deslizamiento (Swipe to complete).],
-  [H8: Estética minimalista], [Dashboard Taller], [Saturación de métricas secundarias en pantalla.], [1 (Cosmético)], [Reorganización con tres tarjetas operativas core.],
-  [H9: Manejo de errores], [Login / Auth], [Mensaje genérico "HTTP 401 Unauthorized".], [3 (Mayor)], [SnackBar didáctico con opción de recuperación.],
-  [H10: Documentación], [Onboarding Taller], [Sin guía breve para asociar la primera sucursal.], [2 (Menor)], [Carrusel asistido de 3 pasos de bienvenida.],
+  [*H1: Visibilidad*], [Espacio Mecánico], [Sin indicador inmediato de carga al cambiar estado de tarea.], [2], [Barra lineal no bloqueante `ShiftIQTopProgressBar` y esqueletos de carga.], [*Implementada en versión desplegada* (v0.1.0 / v1.0.18-develop)],
+  [*H2: Mundo real*], [Órdenes y UI], [Estados y etiquetas técnicas expuestas en inglés.], [2], [Localización completa ES/EN mediante archivos ARB.], [*Implementada y verificada* (v1.0.18-develop; Fig. 4.3.3.1 y Sec. 4.2.3.6)],
+  [*H3: Control*], [Formulario OT], [Cierre accidental de pantalla sin confirmación de descarte.], [3], [Widget `PopScope` con diálogo de confirmación al salir con cambios.], [*Propuesta evolutiva post-curso*],
+  [*H4: Consistencia*], [Sucursales / Inv.], [Iconografía y encabezados heterogéneos entre módulos.], [1], [Estandarización bajo Material Design 3 y `ShiftIQPageHeader`.], [*Implementada y verificada* (v1.0.18-develop; Fig. 4.3.3.1 y Sec. 4.2.3.6)],
+  [*H5: Prevención*], [Sedes y Horarios], [Permitía operar sin sucursal asignada o fuera de atención.], [3], [Gobierno por roles y reserva acotada a horarios y feriados del taller.], [*Implementada en versión desplegada* (v0.2.0 / v1.0.18-develop)],
+  [*H6: Reconocimiento*], [Asignación Auto], [Digitación manual completa de la placa al abrir orden.], [2], [Campo `Autocomplete` con búsqueda predictiva de vehículos registrados.], [*Propuesta evolutiva post-curso*],
+  [*H7: Flexibilidad*], [Selector Citas], [Selector nativo de hora poco ergonómico en dispositivos táctiles.], [2], [Selector de rueda `ShiftIQTimePickerSheet` y agenda por bahías.], [*Implementada y verificada* (v1.0.18-develop; Sec. 4.2.3.6 Evidencia 1)],
+  [*H8: Minimalismo*], [Dashboard y Pagos], [Saturación de métricas secundarias en pantalla.], [1], [Reorganización minimalista con tarjetas de resumen y pestañas.], [*Implementada y verificada* (v1.0.18-develop; Sec. 4.2.3.6 Evidencia 2)],
+  [*H9: Errores*], [Login y Red], [Mensajes técnicos crudos ante fallos HTTP o arranque en frío.], [3], [Timeouts extendidos, refresco automático de sesión y mensajes claros.], [*Implementada en versión desplegada* (v0.1.0 / v1.0.18-develop)],
+  [*H10: Ayuda*], [Onboarding Taller], [Sin guía flotante inicial para inducir al personal técnico.], [2], [Guía interactiva con pantallas flotantes / tooltips de bienvenida.], [*Propuesta evolutiva post-curso* (sugerido en entrevista J. López)],
 )
-#v(0.5em)
+]
+#v(0.4em)
 
-#v(0.5em)
 #align(center)[
   #figure(
-    image("assets/chapter-4/heuristics/heuristic_flutter_inventory.png", width: 45%),
-    caption: [Evidencia de Usabilidad en ShiftIQ Workshop App (Flutter): Módulo de Inventario & Lotes B2B con clasificación de stock y acciones rápidas.]
+    image("assets/chapter-4/heuristics/heuristic_flutter_inventory.png", height: 10cm),
+    caption: [Figura 4.3.3.1: Evidencia de Usabilidad en ShiftIQ Workshop App (Flutter) -- Módulo de Inventario y Lotes B2B.]
   )
 ]
 #v(0.5em)
 
-==== Evaluación Heurística: ShiftIQ Driver App (Kotlin - Conductor B2C)
+==== Evaluación Heurística: ShiftIQ Driver App (Kotlin -- Conductor B2C)
 
 #v(0.3em)
 #align(center)[
   #text(weight: "bold")[Tabla 43B] \
-  #text(style: "italic")[Evaluación según Heurísticas de Usabilidad de Nielsen: ShiftIQ Driver App (Kotlin Compose)]
+  #text(style: "italic")[Evaluación según Heurísticas de Usabilidad de Nielsen: ShiftIQ Driver App (Kotlin)]
 ]
 #v(0.3em)
+#text(size: 7.5pt)[
 #table(
-  columns: (22%, 18%, 24%, 12%, 24%),
+  columns: (15%, 13%, 22%, 6%, 23%, 21%),
+  align: (left, left, left, center, left, left),
   stroke: 0.4pt + rgb("#cbd5e1"),
-  inset: (x: 5pt, y: 5pt),
+  inset: (x: 4pt, y: 4pt),
   fill: (x, y) => if y == 0 { rgb("#1e3a8a") } else if calc.even(y) { rgb("#f8fafc") } else { white },
   table.header(
-    [#text(fill: white, weight: "bold", size: 8pt)[Heurística]],
-    [#text(fill: white, weight: "bold", size: 8pt)[Componente]],
-    [#text(fill: white, weight: "bold", size: 8pt)[Hallazgo de Usabilidad]],
-    [#text(fill: white, weight: "bold", size: 8pt)[Severidad]],
-    [#text(fill: white, weight: "bold", size: 8pt)[Solución Aplicada]],
+    [#text(fill: white, weight: "bold")[Heurística]],
+    [#text(fill: white, weight: "bold")[Componente]],
+    [#text(fill: white, weight: "bold")[Hallazgo]],
+    [#text(fill: white, weight: "bold")[Sev.]],
+    [#text(fill: white, weight: "bold")[Solución / Mejora]],
+    [#text(fill: white, weight: "bold")[Estado y Trazabilidad]],
   ),
-  [H1: Visibilidad del estado], [Pairing Bluetooth], [Sin animación de búsqueda de hardware OBD-II.], [2 (Menor)], [Animación de onda en Compose y texto en vivo.],
-  [H2: Mundo real], [Diagnóstico DTC], [Código crudo P0171 incomprensible para conductor.], [3 (Mayor)], [Explicación en lenguaje natural y semáforo.],
-  [H3: Control y libertad], [Reserva de Citas], [Sin opción clara para cambiar fecha antes de agendar.], [2 (Menor)], [Botón "Cambiar fecha y hora" en resumen.],
-  [H4: Consistencia], [Barra Inferior], [Iconos discordantes para representar "Mi Garaje".], [1 (Cosmético)], [Unificación a `Icons.Default.DirectionsCar`.],
-  [H5: Prevención de errores], [Registro Vehicular], [Ingreso de placas con formato no estándar.], [2 (Menor)], [Máscara de texto automática en formato `ABC-123`.],
-  [H6: Reconocimiento], [Talleres Afiliados], [Falta de distancia física y tarifas referenciales.], [2 (Menor)], [Badges visibles de distancia en km y estrellas.],
-  [H7: Flexibilidad], [Home Conductor], [Navegación excesiva para ver odómetro y combustible.], [1 (Cosmético)], [Widgets reactivos de acceso directo en el Home.],
-  [H8: Estética minimalista], [Detalle de Falla], [Exceso de tablas crudas del protocolo automotriz.], [2 (Menor)], [Tarjeta limpia con anillo de salud y severidad.],
-  [H9: Manejo de errores], [Conexión Bluetooth], [Pantalla congelada en espera si el OBD2 no responde.], [3 (Mayor)], [Timeout de 10s con mensaje guiado de encendido.],
-  [H10: Documentación], [Escáner OBD-II], [Desconocimiento de la ubicación del puerto OBD2.], [2 (Menor)], [Botón de ayuda con ilustración del habitáculo.],
+  [*H1: Visibilidad*], [Diagnóstico OBD-II], [Falta de claridad para distinguir datos de demostración de lectura física.], [2], [Indicadores de estado del diagnóstico demostrativo y alertas DTC desde backend (hardware OBD-II físico pendiente para etapa futura).], [*Implementada en versión desplegada* (v1.0.5-develop)],
+  [*H2: Mundo real*], [DTC e i18n], [Código crudo `P0135` incomprensible y cadenas sin selector de idioma.], [3], [Explicación en lenguaje natural, semáforo de severidad y selector global ES/EN.], [*Implementada y verificada* (v1.0.5-develop; Fig. 4.3.3.2 y Sec. 4.2.3.6)],
+  [*H3: Control*], [Mi Garaje], [Riesgo de eliminar accidentalmente el vehículo principal.], [3], [Persistencia y etiquetado del vehículo principal ocultando su botón de borrado.], [*Implementada en versión desplegada* (v1.0.5-develop)],
+  [*H4: Consistencia*], [Navegación], [Barras superiores e inferiores heterogéneas respecto a Flutter.], [1], [Unificación con `ShiftIQPageHeader` y barra inferior flotante en paridad.], [*Implementada y verificada* (v1.0.5-develop; Sec. 4.2.3.6 Evidencias 3 y 4)],
+  [*H5: Prevención*], [Registro Vehicular], [Ingreso de placas o VIN con formato no estándar.], [2], [Validación de placa y VIN de 17 caracteres en registro vehicular.], [*Implementada en versión desplegada* (v0.1.0 / v1.0.5-develop)],
+  [*H6: Reconocimiento*], [Talleres Afiliados], [Ausencia de mapa interactivo real, bahías y calificación.], [2], [Mapa interactivo MapLibre con coordenadas reales, bahías y calificación.], [*Implementada en versión desplegada* (v1.0.5-develop)],
+  [*H7: Flexibilidad*], [Home Conductor], [Navegación adicional para ver resumen de flota y alertas.], [1], [Resumen analítico de salud vehicular y accesos directos en inicio.], [*Implementada y verificada* (v1.0.5-develop; Sec. 4.2.3.6 Evidencia 3)],
+  [*H8: Minimalismo*], [Detalle de Falla], [Exceso de tablas crudas del protocolo automotriz.], [2], [Tarjeta limpia de diagnóstico con severidad y alerta identificada.], [*Implementada y verificada* (v1.0.5-develop; Fig. 4.3.3.2 y Sec. 4.2.3.6)],
+  [*H9: Errores*], [Consumo de API], [Fallos ante campos nulos o respuestas incompletas de citas y perfiles.], [3], [Fallbacks tolerantes a nulos en DTOs y manejo controlado de red.], [*Implementada en versión desplegada* (v1.0.5-develop)],
+  [*H10: Ayuda*], [Escáner OBD-II], [Desconocimiento de la ubicación física del puerto OBD-II.], [2], [Botón de ayuda con ilustración del habitáculo automotriz.], [*Propuesta evolutiva post-curso*],
 )
-#v(0.5em)
+]
+#v(0.4em)
 
-#v(0.5em)
 #align(center)[
   #figure(
-    image("assets/chapter-4/heuristics/heuristic_kotlin_obd2.png", width: 45%),
-    caption: [Evidencia de Usabilidad en ShiftIQ Driver App (Kotlin nativo / Compose): Diagnóstico OBD-II en vivo, escaneo de módulos CAN-BUS e identificación de alerta DTC P0135.]
+    image("assets/chapter-4/heuristics/heuristic_kotlin_obd2.png", height: 10cm),
+    caption: [Figura 4.3.3.2: Evidencia de Usabilidad en ShiftIQ Driver App (Kotlin) -- Diagnóstico OBD-II Demostrativo y Alerta DTC P0135.]
   )
 ]
-#v(0.5em)
-
 #v(1em)
 ```

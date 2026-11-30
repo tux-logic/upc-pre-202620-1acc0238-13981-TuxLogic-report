@@ -1226,7 +1226,7 @@ Como se ilustra en la *Figura 16*, el mapa de impacto del segmento B2B estructur
 #v(0.3em)
 #align(center)[
   #figure(
-    image("assets/chapter-2/needfinding/impact-mapping-segmento-1.png", width: 85%),
+    image("assets/chapter-2/needfinding/impact-mapping-segmento-1.png", height: 19.5cm),
     caption: [Impact Mapping -- Segmento Objetivo 1 (Dueños / Administradores de talleres)]
   )
 ]
@@ -1239,7 +1239,7 @@ De manera complementaria, en la *Figura 17* se modela el mapa de impacto enfocad
 #v(0.3em)
 #align(center)[
   #figure(
-    image("assets/chapter-2/needfinding/impact-mapping-segmento-2.png", width: 85%),
+    image("assets/chapter-2/needfinding/impact-mapping-segmento-2.png", height: 19.5cm),
     caption: [Impact Mapping -- Segmento Objetivo 2 (Conductores de Lima)]
   )
 ]

@@ -9,7 +9,7 @@ Esta sección documenta la infraestructura de repositorios, la metodología de t
 El desarrollo del ecosistema *ShiftIq* se gestiona bajo la organización oficial en GitHub:  
 #text(weight: "bold", fill: rgb("#1e3a8a"))[Organización de GitHub:] #link("https://github.com/tux-logic")[https://github.com/tux-logic]
 
-Como se resume en la *Tabla 1*, la organización centraliza los repositorios oficiales para el informe del proyecto, la landing page comercial, la plataforma backend y los dos aplicativos móviles desarrollados en el Sprint 2:
+Como se resume en la *Tabla 1*, la organización centraliza los repositorios oficiales para el informe del proyecto, la landing page comercial, la plataforma backend y los dos aplicativos móviles desarrollados en los Sprints 2 y 3:
 
 #v(0.3em)
 #align(center)[
@@ -105,10 +105,11 @@ A través de las herramientas de analítica de GitHub (*Insights / Contributors*
 La documentación del informe cubre los hitos desarrollados por el equipo:
 - *Entrega AV1 / Primer Hito (30/08/2026 - 16/09/2026):* Definición de la startup, problemática, investigación cualitativa de usuarios y mercado, catálogo de requerimientos con 60 historias de usuario, diagramas de Impact Mapping, modelado EventStorming, Bounded Context Canvases, Context Mapping, Arquitectura C4 y compilación nativa en Typst (`v1.0` -- `v1.13`).
 - *Entrega TB1 / Segundo Hito (Sprint 1: 17/09/2026 - 10/10/2026):* Desarrollo y publicación de la Landing Page en Vercel, contenedorización y despliegue del Backend RESTful API en Render Cloud, 42 pruebas unitarias con JUnit 5 y documentación interactiva con OpenAPI/Swagger (`v2.0` -- `v2.1`).
-- *Entrega Final / Tercer Hito (Sprint 2: 12/10/2026 - 29/11/2026):* Desarrollo dual móvil con la aplicación Flutter para talleres (B2B) y la aplicación Kotlin nativa con Jetpack Compose para conductores (B2C), distribución con Firebase App Distribution y GitHub, videos de navegación, evaluaciones de usabilidad según las 10 heurísticas de Nielsen y levantamiento integral de observaciones AV2 (`v2.2` -- `v2.3`).
+- *Entrega AV2 / Tercer Hito (Sprint 2: 12/10/2026 - 15/11/2026):* Evolución del backend y desarrollo móvil dual con la aplicación Flutter para talleres (B2B) y la aplicación Kotlin nativa con Jetpack Compose para conductores (B2C), distribución inicial `0.1.0 (1)` en Firebase App Distribution, videos de navegación y evaluaciones de usabilidad según las 10 heurísticas de Nielsen (`v2.2` -- `v2.3`).
+- *Entrega Final (Sprint 3: 16/11/2026 - 30/11/2026):* Cierre funcional y paridad multi-rol de las dos aplicaciones móviles (Flutter y Kotlin), pagos con Mercado Pago, internacionalización ES/EN, mapas MapLibre, bloqueo biométrico, pruebas unitarias y pipelines CI/CD automatizados en GitHub Actions hacia Firebase App Distribution (`1.0.18-develop (18)` en Flutter y `1.0.5-develop (5)` en Kotlin) (`v3.0`).
 
 #v(0.5em)
 === 6. Coherencia Interna con el Registro de Versiones
 
-Toda la información expuesta en esta sección guarda una estricta alineación y coherencia con la tabla del *Registro de Versiones del Informe* (Sección 02), reflejando con exactitud los autores, fechas y descripciones de las modificaciones realizadas desde la versión `v1.0` hasta la versión `v2.3`.
+Toda la información expuesta en esta sección guarda una estricta alineación y coherencia con la tabla del *Registro de Versiones del Informe* (Sección 02), reflejando con exactitud los autores, fechas y descripciones de las modificaciones realizadas desde la versión `v1.0` hasta la versión `v3.0`.
 ```

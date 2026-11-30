@@ -20,4 +20,16 @@
 9. *Observatorio Nacional de Seguridad Vial (ONSV).* (2025). #emph[Boletín Estadístico Anual de Siniestralidad Vial en el Perú (Periodo 2024)]. Ministerio de Transportes y Comunicaciones (MTC). #link("https://onsv.mtc.gob.pe")[https://onsv.mtc.gob.pe]
 
 10. *Vernik, G., & Khon, A.* (2022). #emph[EventStorming in Practice: Hands-on Domain-Driven Design for Software Architects]. Packt Publishing.
+
+11. *Conventional Commits.* (s.f.). #emph[Conventional Commits 1.0.0]. #link("https://www.conventionalcommits.org/")[https://www.conventionalcommits.org/]
+
+12. *Driessen, V.* (2010). #emph[A successful Git branching model]. #link("https://nvie.com/posts/a-successful-git-branching-model/")[https://nvie.com/posts/a-successful-git-branching-model/]
+
+13. *Google.* (s.f.-a). #emph[Google Java Style Guide]. #link("https://google.github.io/styleguide/javaguide.html")[https://google.github.io/styleguide/javaguide.html]
+
+14. *Google.* (s.f.-b). #emph[Google HTML/CSS Style Guide]. #link("https://google.github.io/styleguide/htmlcssguide.html")[https://google.github.io/styleguide/htmlcssguide.html]
+
+15. *Google.* (s.f.-c). #emph[Material Design 3]. #link("https://m3.material.io/")[https://m3.material.io/]
+
+16. *Preston-Werner, T.* (s.f.). #emph[Semantic Versioning 2.0.0]. #link("https://semver.org/")[https://semver.org/]
 ```

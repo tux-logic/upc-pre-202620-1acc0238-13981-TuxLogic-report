@@ -1,58 +1,58 @@
-``` {=typst}
-#import "typst/header.typ": *
+```{=typst}
 #align(center)[
-  #v(0.5cm)
-  #image("assets/general/UPC_logo.png", width: 130pt)
-  #v(1em)
-  #text(size: 15pt, weight: "bold", fill: rgb("#1e3a8a"))[Universidad Peruana de Ciencias Aplicadas]
-  
-  #text(size: 12pt, fill: rgb("#334155"))[Carrera de Ingeniería de Software]
+  #v(1.2cm)
+  #image("assets/general/UPC_logo.png", width: 52pt)
 
-  #v(1em)
+  #v(1.4em)
+  #text(size: 11.5pt, fill: black)[Universidad Peruana de Ciencias Aplicadas] \
+  #v(0.25em)
+  #text(size: 11.5pt, fill: black)[Carrera de Ingeniería de Software]
 
-  #text(size: 13pt, weight: "bold", fill: rgb("#b91c1c"))[1ACC0238 -- Aplicaciones para Dispositivos Móviles]
+  #v(2em)
+  #text(size: 12pt, weight: "bold", fill: black)[1ACC0238] \
+  #v(0.45em)
+  #text(size: 12pt, weight: "bold", fill: black)[Aplicaciones para Dispositivos Móviles] \
+  #v(0.45em)
+  #text(size: 11pt, fill: black)[NRC] \
+  #v(0.45em)
+  #text(size: 12pt, weight: "bold", fill: black)[13981] \
+  #v(0.55em)
+  #text(size: 14pt, weight: "bold", fill: black)[Informe del Trabajo Final] \
+  #v(0.55em)
+  #text(size: 11pt, fill: black)[Docente] \
+  #v(0.45em)
+  #text(size: 12pt, weight: "bold", fill: black)[Mayta Guillermo, Jorge Luis]
 
-  #text(size: 11pt)[*NRC:* 13981]
+  #v(2.2em)
+  #text(size: 11pt, fill: black)[Equipo] \
+  #v(0.45em)
+  #text(size: 12.5pt, weight: "bold", fill: black)[TuxLogic] \
+  #v(0.55em)
+  #text(size: 11pt, fill: black)[Proyecto] \
+  #v(0.45em)
+  #text(size: 12.5pt, weight: "bold", fill: black)[ShiftIq]
 
-  #v(1.5em)
-
-  #rect(width: 100%, fill: rgb("#f8fafc"), stroke: 1pt + rgb("#1e3a8a"), radius: 6pt, inset: 14pt)[
-    #text(size: 20pt, weight: "bold", fill: rgb("#1e3a8a"))[Informe del Trabajo Final]
-  ]
-
-  #v(1.2em)
+  #v(2.6em)
+  #text(size: 11.5pt, weight: "bold", fill: black)[Integrantes]
+  #v(0.7em)
 
   #grid(
-    columns: (1fr, 1fr),
-    gutter: 20pt,
+    columns: (92pt, auto),
+    column-gutter: 16pt,
+    row-gutter: 8pt,
     align: (left, left),
-    [
-      #text(weight: "bold", fill: rgb("#1e3a8a"))[Docente:] Mayta Guillermo, Jorge Luis \
-      #text(weight: "bold", fill: rgb("#1e3a8a"))[Equipo:] TuxLogic
-    ],
-    [
-      #text(weight: "bold", fill: rgb("#1e3a8a"))[Proyecto:] ShiftIq
-    ]
+    text(size: 11pt, weight: "bold", fill: black)[Código], text(size: 11pt, weight: "bold", fill: black)[Apellidos y Nombres],
+    text(size: 10.5pt, fill: black)[u20241e299], text(size: 10.5pt, fill: black)[Mamani Vilca, Alan Jaivi],
+    text(size: 10.5pt, fill: black)[u202419485], text(size: 10.5pt, fill: black)[Machacca Soto, Aldo Jeanfranco],
+    text(size: 10.5pt, fill: black)[U202319440], text(size: 10.5pt, fill: black)[Mallqui Vilca, Dhilsen Armil],
+    text(size: 10.5pt, fill: black)[u202224130], text(size: 10.5pt, fill: black)[Ramos Hinostroza, Diego Antonio],
+    text(size: 10.5pt, fill: black)[u202316878], text(size: 10.5pt, fill: black)[Vidal Malaga, Jareth Beycker],
   )
 
-  #v(1.2em)
-
-  #text(size: 12pt, weight: "bold", fill: rgb("#1e3a8a"))[Integrantes]
-  #v(0.4em)
-  #table(
-    columns: (110pt, 1fr),
-    align: (center, left),
-    table.header([Código], [Apellidos y Nombres]),
-    [u20241e299], [Mamani Vilca, Alan Jaivi],
-    [u202419485], [Machacca Soto, Aldo Jeanfranco],
-    [U202319440], [Mallqui Vilca, Dhilsen Armil],
-    [u202224130], [Ramos Hinostroza, Diego Antonio],
-    [u202316878], [Vidal Malaga, Jareth Beycker],
-  )
-
-  #v(1.5cm)
-
-  #text(size: 11pt, weight: "bold", fill: rgb("#64748b"))[Período 202620 -- Noviembre 2026]
+  #v(2.4em)
+  #text(size: 11pt, weight: "bold", fill: black)[Período 202620] \
+  #v(0.45em)
+  #text(size: 11pt, weight: "bold", fill: black)[Noviembre 2026]
 ]
 #pagebreak()
 ```
