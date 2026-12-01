@@ -8,20 +8,20 @@ En esta sección se presentan los artefactos derivados del análisis de necesida
 
 Para desarrollar la propuesta de solución móvil se elabora un *User Persona* por cada segmento objetivo. Cada persona sintetiza motivaciones, frustraciones, hábitos digitales y contexto de uso del smartphone, de forma que el equipo de TuxLogic diseñe flujos nativos/cross-platform alineados a comportamientos reales y no a supuestos genéricos.
 
-#v(0.5em)
+#pagebreak()
 #text(weight: "bold", fill: rgb("#1e3a8a"))[Segmento Objetivo 1: Dueños o administradores de talleres automotrices independientes en Lima]
 
 Para el Segmento Objetivo 1, se modeló el perfil de Felipe Hernández. Como se muestra en la *Figura 8* y se detalla en la *Tabla 3*, este arquetipo sintetiza las características sociodemográficas, hábitos operativos y principales frustraciones del administrador de taller automotriz:
 
-#v(0.3em)
+#v(0.2em)
 #align(center)[
   #figure(
-    image("assets/chapter-2/needfinding/user-persona-taller.png", width: 65%),
+    image("assets/chapter-2/needfinding/user-persona-taller.png", height: 19.2cm),
     caption: [User persona -- Felipe Hernández (dueño / administrador de taller)]
   )
 ]
-#v(0.3em)
 
+#pagebreak()
 #align(center)[
   #text(weight: "bold")[Tabla 3] \
   #text(style: "italic")[Ficha de caracterización del User Persona -- Felipe Hernández]
@@ -46,20 +46,20 @@ Para el Segmento Objetivo 1, se modeló el perfil de Felipe Hernández. Como se 
   [*Cita destacada (Quote)*], [#emph[«¡Si me avisan antes de que el auto se quede parado, yo llamo al cliente y lleno mi agenda!»]],
 )
 
-#v(0.8em)
+#pagebreak()
 #text(weight: "bold", fill: rgb("#1e3a8a"))[Segmento Objetivo 2: Conductores de vehículos de Lima]
 
 Para el Segmento Objetivo 2, se formuló el perfil de Raúl Jiménez. De acuerdo con la *Figura 9* y las especificaciones descritas en la *Tabla 4*, el arquetipo representa las motivaciones, temores de costos y requerimientos de información clara por parte del conductor particular:
 
-#v(0.3em)
+#v(0.2em)
 #align(center)[
   #figure(
-    image("assets/chapter-2/needfinding/user-persona-conductor.png", width: 65%),
+    image("assets/chapter-2/needfinding/user-persona-conductor.png", height: 19.2cm),
     caption: [User persona -- Raúl Jiménez (conductor particular)]
   )
 ]
-#v(0.3em)
 
+#pagebreak()
 #align(center)[
   #text(weight: "bold")[Tabla 4] \
   #text(style: "italic")[Ficha de caracterización del User Persona -- Raúl Jiménez]
@@ -133,22 +133,20 @@ Se presenta la *User Task Matrix* de los segmentos objetivo. Cada tarea se eval�
 
 El *User Journey Mapping* visualiza el recorrido del usuario para alcanzar un objetivo, incluyendo acciones, touchpoints (sobre todo *móviles*), emociones y puntos de dolor. Sirve para detectar dónde ShiftIq debe intervenir con la app.
 
-#v(0.5em)
+#set page(paper: "a4", flipped: true, margin: (x: 1.5cm, top: 2.0cm, bottom: 1.5cm))
 #text(weight: "bold", fill: rgb("#1e3a8a"))[Segmento Objetivo 1: Dueños o administradores de talleres]
 
-#text(style: "italic")[Objetivo del journey: llenar la agenda con servicios preventivos y reducir la demanda solo-reactiva.]
+#text(style: "italic")[Objetivo del journey: llenar la agenda con servicios preventivos y reducir la demanda solo-reactiva.] Como se aprecia en la *Figura 10* y se detalla en las etapas operativas de la *Tabla 6*, el recorrido del dueño de taller muestra momentos clave de fricción en la recepción física que la solución móvil transforma en puntos de contacto estructurados:
 
-Como se aprecia en la *Figura 10* y se detalla en las etapas operativas de la *Tabla 6*, el recorrido del dueño de taller muestra momentos clave de fricción en la recepción física que la solución móvil transforma en puntos de contacto estructurados:
-
-#v(0.3em)
+#v(0.15em)
 #align(center)[
   #figure(
-    image("assets/chapter-2/needfinding/user-journey-taller.png", width: 72%),
+    image("assets/chapter-2/needfinding/user-journey-taller.png", height: 13.4cm),
     caption: [User journey mapping -- Felipe Hernández (taller)]
   )
 ]
-#v(0.3em)
 
+#set page(paper: "a4", flipped: false, margin: (x: 2.5cm, top: 2.8cm, bottom: 2.5cm))
 #align(center)[
   #text(weight: "bold")[Tabla 6] \
   #text(style: "italic")[Matriz descriptiva de fases del User Journey Map -- Felipe Hernández]
@@ -173,22 +171,20 @@ Como se aprecia en la *Figura 10* y se detalla en las etapas operativas de la *T
   [5. POST-SERVICE], [Espera que el cliente vuelva solo], [Decepción], [Baja lealtad; imagen de "taller de paso"], [Alertas preventivas cada 30 días + métricas de recurrencia],
 )
 
-#v(0.8em)
+#set page(paper: "a4", flipped: true, margin: (x: 1.5cm, top: 2.0cm, bottom: 1.5cm))
 #text(weight: "bold", fill: rgb("#1e3a8a"))[Segmento Objetivo 2: Conductores de vehículos]
 
-#text(style: "italic")[Objetivo del journey: prevenir una avería grave y agendar mantenimiento con confianza.]
+#text(style: "italic")[Objetivo del journey: prevenir una avería grave y agendar mantenimiento con confianza.] De manera análoga, el análisis visual presentado en la *Figura 11* y desglosado en la *Tabla 7* ilustra la experiencia del conductor, evidenciando que el punto de mayor estrés emocional ocurre ante la incertidumbre de una alerta mecánica imprevista:
 
-De manera análoga, el análisis visual presentado en la *Figura 11* y desglosado en la *Tabla 7* ilustra la experiencia del conductor, evidenciando que el punto de mayor estrés emocional ocurre ante la incertidumbre de una alerta mecánica imprevista:
-
-#v(0.3em)
+#v(0.15em)
 #align(center)[
   #figure(
-    image("assets/chapter-2/needfinding/user-journey-conductor.png", width: 95%),
+    image("assets/chapter-2/needfinding/user-journey-conductor.png", height: 13.4cm),
     caption: [User journey mapping -- Raúl Jiménez (conductor)]
   )
 ]
-#v(0.3em)
 
+#set page(paper: "a4", flipped: false, margin: (x: 2.5cm, top: 2.8cm, bottom: 2.5cm))
 #align(center)[
   #text(weight: "bold")[Tabla 7] \
   #text(style: "italic")[Matriz descriptiva de fases del User Journey Map -- Raúl Jiménez]
@@ -219,20 +215,20 @@ De manera análoga, el análisis visual presentado en la *Figura 11* y desglosad
 
 El *Empathy Mapping* profundiza en lo que cada persona *dice, piensa, hace y siente*, además de sus dolores (*pains*) y ganancias deseadas (*gains*). Orienta decisiones de UX móvil, tono de las notificaciones y ética de comunicación (transparencia, sin alarmismo engañoso).
 
-#v(0.5em)
+#pagebreak()
 #text(weight: "bold", fill: rgb("#1e3a8a"))[Segmento Objetivo 1: Dueño / administrador de taller]
 
 De acuerdo con el mapa de empatía visualizado en la *Figura 12* y sintetizado en la *Tabla 8*, se identifican los cuadrantes emocionales y operativos que experimenta el administrador de taller durante su rutina laboral:
 
-#v(0.3em)
+#v(0.2em)
 #align(center)[
   #figure(
-    image("assets/chapter-2/needfinding/empathy-map-taller.png", width: 60%),
+    image("assets/chapter-2/needfinding/empathy-map-taller.png", height: 19.2cm),
     caption: [Empathy Mapping -- Felipe Hernández]
   )
 ]
-#v(0.3em)
 
+#pagebreak()
 #align(center)[
   #text(weight: "bold")[Tabla 8] \
   #text(style: "italic")[Matriz descriptiva del Empathy Map -- Felipe Hernández]
@@ -257,20 +253,20 @@ De acuerdo con el mapa de empatía visualizado en la *Figura 12* y sintetizado e
   [*Gains*], [Agenda constante; alertas tempranas; fidelización; plataforma intuitiva centralizada; más ingresos planificados],
 )
 
-#v(0.8em)
+#pagebreak()
 #text(weight: "bold", fill: rgb("#1e3a8a"))[Segmento Objetivo 2: Conductor]
 
 Asimismo, la perspectiva del conductor se ilustra en la *Figura 13* y se complementa analíticamente en la *Tabla 9*, donde se destaca la necesidad de recibir explicaciones claras y transparentes sin tecnicismos abrumadores:
 
-#v(0.3em)
+#v(0.2em)
 #align(center)[
   #figure(
-    image("assets/chapter-2/needfinding/empathy-map-conductor.png", width: 60%),
+    image("assets/chapter-2/needfinding/empathy-map-conductor.png", height: 19.2cm),
     caption: [Empathy Mapping -- Raúl Jiménez]
   )
 ]
-#v(0.3em)
 
+#pagebreak()
 #align(center)[
   #text(weight: "bold")[Tabla 9] \
   #text(style: "italic")[Matriz descriptiva del Empathy Map -- Raúl Jiménez]
@@ -298,7 +294,7 @@ Asimismo, la perspectiva del conductor se ilustra en la *Figura 13* y se complem
 #v(0.3em)
 *Consideración ética:* las alertas móviles deben informar con precisión, evitar presión comercial engañosa, respetar privacidad de telemetría/ubicación y exponer términos claros de uso y tratamiento de datos en la app.
 
-#v(0.5em)
+#pagebreak()
 === 2.3.5. Big Picture EventStorming
 
 El *Big Picture EventStorming* es una técnica colaborativa que ordena en una línea de tiempo los *eventos de dominio* (hechos en pasado) del negocio automotriz digitalizado por ShiftIq. Permite ver el flujo completo --desde la telemetría hasta la orden de trabajo-- e identificar *hotspots* (fricciones, dudas o riesgos) antes de especificar requerimientos móviles. Como se aprecia en la *Figura 14* (flujo de servicio) y en la *Figura 15* (flujo de telemetría y diagnóstico), el modelado abarca todos los hitos del ecosistema:

@@ -24,6 +24,9 @@
    - *ShiftIQ Workshop App (Flutter):* Suite ejecutada con `flutter test` (*202 pruebas aprobadas* y 1 desviación puntual por cambio de fecha/zona horaria en `billing_use_cases_test.dart` al ejecutarse pasada la medianoche UTC-5), releases `v0.1.0` y `v0.2.0` en GitHub y despliegue continuo en Firebase App Distribution (`ShiftIQ Workshop`, versión `1.0.18-develop (18)`).
    - *ShiftIQ Driver App (Kotlin):* Suite de pruebas unitarias validada en Gradle (`:app:testDebugUnitTest`, `BUILD SUCCESSFUL`, 33 tareas ejecutadas), 24 Pull Requests integrados con participación de los 5 miembros del equipo y despliegue continuo en Firebase App Distribution (`ShiftIQ Client`, versión `1.0.5-develop (5)`).
 
+5. *Trabajo Colaborativo, Organización y Aprendizaje como Equipo TuxLogic:*
+   El desarrollo paralelo de un ecosistema multirrepositorio --compuesto por la Landing Page, el backend Spring Boot DDD, dos aplicaciones móviles en pilas tecnológicas distintas (_Flutter/Dart_ para B2B y _Kotlin/Jetpack Compose_ para B2C) y el informe técnico biformato Markdown/Typst-- fortaleció la madurez técnica y organizativa de los cinco integrantes del equipo (*Alan Mamani, Aldo Machacca, Dhilsen Mallqui, Diego Ramos y Jareth Vidal*). La adopción disciplinada de Scrum en tres Sprints trazables en Jira, el flujo de ramas GitFlow con _Conventional Commits_, la revisión colaborativa de Pull Requests (24 PRs integrados en Kotlin y 297 commits acumulados en el repositorio de documentación) y la automatización de entregas en GitHub Actions y Firebase App Distribution permitieron coordinar frentes complementarios sin bloquear integraciones críticas. Como principal aprendizaje de equipo, se comprobó el valor de definir contratos REST claros desde etapas tempranas, complementar cada funcionalidad con pruebas automatizadas y mantener transparencia técnica rigurosa entre la operación conectada al backend real y los módulos con datos demostrativos.
+
 #v(0.6em)
 === Recomendaciones
 
@@ -38,4 +41,7 @@
 
 4. *Publicación en Tiendas Oficiales, Notificaciones Push (FCM) y Observabilidad Productiva:*
    - Gestionar la publicación firmada en *Google Play Store* y *Apple App Store*, integrar *Firebase Cloud Messaging (FCM)* para alertas preventivas push en segundo plano ante códigos DTC críticos, y añadir monitoreo operativo y homologación directa con un Operador de Servicios Electrónicos (OSE/SUNAT).
+
+5. *Fortalecimiento de Prácticas de Equipo y Gobernanza Multirrepositorio:*
+   - Para futuras iteraciones del proyecto o nuevos desarrollos móviles, se recomienda al equipo institucionalizar sesiones breves de validación _contract-first_ sobre OpenAPI/Swagger antes de iniciar cada Sprint --reduciendo desajustes de DTOs entre Flutter, Kotlin y Spring Boot--, fomentar revisiones cruzadas de código (_cross-stack code reviews_) para distribuir el conocimiento entre todos los repositorios y evitar cuellos de botella por especialización, estandarizar las pruebas unitarias con relojes deterministas independientes de la zona horaria (`UTC`) y mantener automatizada la trazabilidad de commits, releases y evidencias entre Jira, GitHub y la documentación técnica.
 ```

@@ -574,7 +574,7 @@ El wireframe fija la estructura de la landing page de ShiftIQ antes de aplicar c
 
 ===== 1. Header / Navbar y Hero
 
-La barra de navegación queda sobre el primer pantallazo: marca, enlaces, idioma y llamado a la acción. Debajo está el mensaje principal del taller, tal como se ilustra en la *Figura 100*.
+La barra de navegación queda sobre el primer pantallazo: marca, enlaces, idioma y llamado a la acción. Debajo está el mensaje principal del taller, tal como se ilustra en la *Figura 102*.
 
 
 #v(0.5em)
@@ -587,7 +587,7 @@ La barra de navegación queda sobre el primer pantallazo: marca, enlaces, idioma
 
 ===== 2. Marco regulatorio
 
-En la *Figura 101* se presenta la franja de instituciones del sector, alineada con el contexto de la operación automotriz.
+En la *Figura 103* se presenta la franja de instituciones del sector, alineada con el contexto de la operación automotriz.
 
 
 #v(0.5em)
@@ -600,7 +600,7 @@ En la *Figura 101* se presenta la franja de instituciones del sector, alineada c
 
 ===== 3. Los retos del taller
 
-Como se observa en la *Figura 102*, se diseña un acordeón de problemas operativos junto al texto del desafío.
+Como se observa en la *Figura 104*, se diseña un acordeón de problemas operativos junto al texto del desafío.
 
 
 #v(0.5em)
@@ -613,7 +613,7 @@ Como se observa en la *Figura 102*, se diseña un acordeón de problemas operati
 
 ===== 4. Video
 
-De acuerdo con la *Figura 103*, se dispone un bloque de contexto visual antes de entrar al detalle de la solución.
+De acuerdo con la *Figura 105*, se dispone un bloque de contexto visual antes de entrar al detalle de la solución.
 
 
 #v(0.5em)
@@ -626,7 +626,7 @@ De acuerdo con la *Figura 103*, se dispone un bloque de contexto visual antes de
 
 ===== 5. Solución
 
-Tal como se detalla en la *Figura 104*, se presentan las tarjetas de capacidades, resultados esperados y el bloque de recomendación.
+Tal como se detalla en la *Figura 106*, se presentan las tarjetas de capacidades, resultados esperados y el bloque de recomendación.
 
 
 #v(0.5em)
@@ -639,7 +639,7 @@ Tal como se detalla en la *Figura 104*, se presentan las tarjetas de capacidades
 
 ===== 6. Segmentos
 
-Como se esquematiza en la *Figura 105*, se visualizan las dos experiencias de la plataforma: taller y conductor.
+Como se esquematiza en la *Figura 107*, se visualizan las dos experiencias de la plataforma: taller y conductor.
 
 
 #v(0.5em)
@@ -652,7 +652,7 @@ Como se esquematiza en la *Figura 105*, se visualizan las dos experiencias de la
 
 ===== 7. Historia
 
-En la *Figura 106* se estructuran los tres momentos de la propuesta: operación, control y telemetría.
+En la *Figura 108* se estructuran los tres momentos de la propuesta: operación, control y telemetría.
 
 
 #v(0.5em)
@@ -665,7 +665,7 @@ En la *Figura 106* se estructuran los tres momentos de la propuesta: operación,
 
 ===== 8. Equipo
 
-Como se ilustra en la *Figura 107*, se incorpora el carrusel de las personas que construyen ShiftIQ.
+Como se ilustra en la *Figura 109*, se incorpora el carrusel de las personas que construyen ShiftIQ.
 
 
 #v(0.5em)
@@ -678,7 +678,7 @@ Como se ilustra en la *Figura 107*, se incorpora el carrusel de las personas que
 
 ===== 9. Perspectiva
 
-De acuerdo con la *Figura 108*, se establece el cierre de la mirada del producto antes de los planes.
+De acuerdo con la *Figura 110*, se establece el cierre de la mirada del producto antes de los planes.
 
 
 #v(0.5em)
@@ -691,7 +691,7 @@ De acuerdo con la *Figura 108*, se establece el cierre de la mirada del producto
 
 ===== 10. Planes
 
-Tal como se modela en la *Figura 109*, se presenta la comparación de planes, con el plan recomendado al centro.
+Tal como se modela en la *Figura 111*, se presenta la comparación de planes, con el plan recomendado al centro.
 
 
 #v(0.5em)
@@ -704,7 +704,7 @@ Tal como se modela en la *Figura 109*, se presenta la comparación de planes, co
 
 ===== 11. Contacto
 
-Como se muestra en la *Figura 110*, se ubica el llamado final para empezar con ShiftIQ.
+Como se muestra en la *Figura 112*, se ubica el llamado final para empezar con ShiftIQ.
 
 
 #v(0.5em)
@@ -717,7 +717,7 @@ Como se muestra en la *Figura 110*, se ubica el llamado final para empezar con S
 
 ===== 12. Pie de página
 
-En la *Figura 111* se distribuyen los enlaces, redes y datos de cierre.
+En la *Figura 113* se distribuyen los enlaces, redes y datos de cierre.
 
 
 #v(0.5em)
@@ -734,7 +734,7 @@ En el navegador móvil el menú se colapsa y cada sección pasa a una columna. E
 
 ===== 1. Header / Navbar y Hero
 
-Como se observa en la *Figura 112*, el hero se adapta en columna para navegación móvil:
+Como se observa en la *Figura 114*, el hero se adapta en columna para navegación móvil:
 
 
 #v(0.5em)
@@ -747,7 +747,7 @@ Como se observa en la *Figura 112*, el hero se adapta en columna para navegació
 
 ===== 2. Marco regulatorio
 
-En la *Figura 113* se muestra la franja institucional en disposición vertical:
+En la *Figura 115* se muestra la franja institucional en disposición vertical:
 
 
 #v(0.5em)
@@ -760,7 +760,7 @@ En la *Figura 113* se muestra la franja institucional en disposición vertical:
 
 ===== 3. Los retos del taller
 
-Tal como se detalla en la *Figura 114*, el acordeón de retos operativos se apila en una sola columna:
+Tal como se detalla en la *Figura 116*, el acordeón de retos operativos se apila en una sola columna:
 
 
 #v(0.5em)
@@ -773,7 +773,7 @@ Tal como se detalla en la *Figura 114*, el acordeón de retos operativos se apil
 
 ===== 4. Video
 
-De acuerdo con la *Figura 115*, se ubica el bloque contenedor de video demostrativo:
+De acuerdo con la *Figura 117*, se ubica el bloque contenedor de video demostrativo:
 
 
 #v(0.5em)
@@ -786,7 +786,7 @@ De acuerdo con la *Figura 115*, se ubica el bloque contenedor de video demostrat
 
 ===== 5. Solución
 
-Como se ilustra en la *Figura 116*, las tarjetas de solución se despliegan en scroll vertical:
+Como se ilustra en la *Figura 118*, las tarjetas de solución se despliegan en scroll vertical:
 
 
 #v(0.5em)
@@ -799,7 +799,7 @@ Como se ilustra en la *Figura 116*, las tarjetas de solución se despliegan en s
 
 ===== 6. Segmentos
 
-En la *Figura 117* se presenta la segmentación de conductores y talleres adaptada a pantallas móviles:
+En la *Figura 119* se presenta la segmentación de conductores y talleres adaptada a pantallas móviles:
 
 
 #v(0.5em)
@@ -812,7 +812,7 @@ En la *Figura 117* se presenta la segmentación de conductores y talleres adapta
 
 ===== 7. Historia
 
-Tal como se aprecia en la *Figura 118*, la línea temporal de la solución se distribuye verticalmente:
+Tal como se aprecia en la *Figura 120*, la línea temporal de la solución se distribuye verticalmente:
 
 
 #v(0.5em)
@@ -825,7 +825,7 @@ Tal como se aprecia en la *Figura 118*, la línea temporal de la solución se di
 
 ===== 8. Equipo
 
-De acuerdo con la *Figura 119*, el carrusel de integrantes se ajusta para gestos táctiles en teléfonos:
+De acuerdo con la *Figura 121*, el carrusel de integrantes se ajusta para gestos táctiles en teléfonos:
 
 
 #v(0.5em)
@@ -838,7 +838,7 @@ De acuerdo con la *Figura 119*, el carrusel de integrantes se ajusta para gestos
 
 ===== 9. Perspectiva
 
-Como se muestra en la *Figura 120*, la sección de perspectiva sintetiza el valor preventivo:
+Como se muestra en la *Figura 122*, la sección de perspectiva sintetiza el valor preventivo:
 
 
 #v(0.5em)
@@ -851,7 +851,7 @@ Como se muestra en la *Figura 120*, la sección de perspectiva sintetiza el valo
 
 ===== 10. Planes
 
-En la *Figura 121* se presenta la selección de suscripciones con navegación táctil entre tarjetas:
+En la *Figura 123* se presenta la selección de suscripciones con navegación táctil entre tarjetas:
 
 
 #v(0.5em)
@@ -864,7 +864,7 @@ En la *Figura 121* se presenta la selección de suscripciones con navegación t�
 
 ===== 11. Contacto
 
-Tal como se detalla en la *Figura 122*, el formulario de contacto móvil simplifica la captura de datos:
+Tal como se detalla en la *Figura 124*, el formulario de contacto móvil simplifica la captura de datos:
 
 
 #v(0.5em)
@@ -877,7 +877,7 @@ Tal como se detalla en la *Figura 122*, el formulario de contacto móvil simplif
 
 ===== 12. Pie de página
 
-En la *Figura 123* se disponen los enlaces de navegación inferior y redes sociales:
+En la *Figura 125* se disponen los enlaces de navegación inferior y redes sociales:
 
 
 #v(0.5em)
@@ -898,7 +898,7 @@ El primer pantallazo se presenta dentro del marco del navegador. Las secciones s
 
 ===== 1. Header / Navbar y Hero
 
-Como se aprecia en la *Figura 124*, el mockup desktop incorpora la imagen hero de alto impacto y la botonera de navegación completa:
+Como se aprecia en la *Figura 126*, el mockup desktop incorpora la imagen hero de alto impacto y la botonera de navegación completa:
 
 
 #v(0.5em)
@@ -911,7 +911,7 @@ Como se aprecia en la *Figura 124*, el mockup desktop incorpora la imagen hero d
 
 ===== 2. Marco regulatorio
 
-En la *Figura 125* se muestra el marco regulatorio con logotipos reales y fondos institucionales:
+En la *Figura 127* se muestra el marco regulatorio con logotipos reales y fondos institucionales:
 
 
 #v(0.5em)
@@ -924,7 +924,7 @@ En la *Figura 125* se muestra el marco regulatorio con logotipos reales y fondos
 
 ===== 3. Los retos del taller
 
-Tal como se ilustra en la *Figura 126*, el acordeón interactivo despliega las problemáticas del sector con contrastes WCAG AA:
+Tal como se ilustra en la *Figura 128*, el acordeón interactivo despliega las problemáticas del sector con contrastes WCAG AA:
 
 
 #v(0.5em)
@@ -937,7 +937,7 @@ Tal como se ilustra en la *Figura 126*, el acordeón interactivo despliega las p
 
 ===== 4. Video
 
-De acuerdo con la *Figura 127*, se integra el reproductor multimedia sobre fondo oscuro:
+De acuerdo con la *Figura 129*, se integra el reproductor multimedia sobre fondo oscuro:
 
 
 #v(0.5em)
@@ -950,7 +950,7 @@ De acuerdo con la *Figura 127*, se integra el reproductor multimedia sobre fondo
 
 ===== 5. Solución
 
-Como se esquematiza en la *Figura 128*, las tarjetas de producto aplican la paleta Primary Blue y Severity tokens:
+Como se esquematiza en la *Figura 130*, las tarjetas de producto aplican la paleta Primary Blue y Severity tokens:
 
 
 #v(0.5em)
@@ -963,7 +963,7 @@ Como se esquematiza en la *Figura 128*, las tarjetas de producto aplican la pale
 
 ===== 6. Segmentos
 
-En la *Figura 129* se diferencian las interfaces del conductor y del dueño de taller:
+En la *Figura 131* se diferencian las interfaces del conductor y del dueño de taller:
 
 
 #v(0.5em)
@@ -976,7 +976,7 @@ En la *Figura 129* se diferencian las interfaces del conductor y del dueño de t
 
 ===== 7. Historia
 
-Tal como se detalla en la *Figura 130*, se expone la narrativa de valor y evolución tecnológica de ShiftIQ:
+Tal como se detalla en la *Figura 132*, se expone la narrativa de valor y evolución tecnológica de ShiftIQ:
 
 
 #v(0.5em)
@@ -989,7 +989,7 @@ Tal como se detalla en la *Figura 130*, se expone la narrativa de valor y evoluc
 
 ===== 8. Equipo
 
-De acuerdo con la *Figura 131*, se presentan las fotografías y perfiles profesionales del equipo TuxLogic:
+De acuerdo con la *Figura 133*, se presentan las fotografías y perfiles profesionales del equipo TuxLogic:
 
 
 #v(0.5em)
@@ -1002,7 +1002,7 @@ De acuerdo con la *Figura 131*, se presentan las fotografías y perfiles profesi
 
 ===== 9. Perspectiva
 
-Como se observa en la *Figura 132*, se refuerza el compromiso con la eficiencia y el diagnóstico en tiempo real:
+Como se observa en la *Figura 134*, se refuerza el compromiso con la eficiencia y el diagnóstico en tiempo real:
 
 
 #v(0.5em)
@@ -1015,7 +1015,7 @@ Como se observa en la *Figura 132*, se refuerza el compromiso con la eficiencia 
 
 ===== 10. Planes
 
-En la *Figura 133* se muestra el comparador de precios destacando el plan Profesional como opción recomendada:
+En la *Figura 135* se muestra el comparador de precios destacando el plan Profesional como opción recomendada:
 
 
 #v(0.5em)
@@ -1028,7 +1028,7 @@ En la *Figura 133* se muestra el comparador de precios destacando el plan Profes
 
 ===== 11. Contacto
 
-Tal como se aprecia en la *Figura 134*, se incluye el formulario de conversión final con validaciones visibles:
+Tal como se aprecia en la *Figura 136*, se incluye el formulario de conversión final con validaciones visibles:
 
 
 #v(0.5em)
@@ -1041,7 +1041,7 @@ Tal como se aprecia en la *Figura 134*, se incluye el formulario de conversión 
 
 ===== 12. Pie de página
 
-En la *Figura 135* se presenta el pie de página con enlaces legales, copyright e integración interactiva:
+En la *Figura 137* se presenta el pie de página con enlaces legales, copyright e integración interactiva:
 
 
 #v(0.5em)
@@ -1058,7 +1058,7 @@ Esta versión es el navegador web en móvil. La landing es responsive: el menú 
 
 ===== 1. Header / Navbar y Hero
 
-Como se visualiza en la *Figura 136*, el mockup móvil enmarca el Hero en un dispositivo telefónico representativo:
+Como se visualiza en la *Figura 138*, el mockup móvil enmarca el Hero en un dispositivo telefónico representativo:
 
 
 #v(0.5em)
@@ -1071,7 +1071,7 @@ Como se visualiza en la *Figura 136*, el mockup móvil enmarca el Hero en un dis
 
 ===== 2. Marco regulatorio
 
-En la *Figura 137* se exhibe la sección de instituciones reguladoras en vista móvil:
+En la *Figura 139* se exhibe la sección de instituciones reguladoras en vista móvil:
 
 
 #v(0.5em)
@@ -1084,7 +1084,7 @@ En la *Figura 137* se exhibe la sección de instituciones reguladoras en vista m
 
 ===== 3. Los retos del taller
 
-Tal como se ilustra en la *Figura 138*, los acordeones adaptados permiten consultar los retos mediante interacción táctil:
+Tal como se ilustra en la *Figura 140*, los acordeones adaptados permiten consultar los retos mediante interacción táctil:
 
 
 #v(0.5em)
@@ -1097,7 +1097,7 @@ Tal como se ilustra en la *Figura 138*, los acordeones adaptados permiten consul
 
 ===== 4. Video
 
-De acuerdo con la *Figura 139*, la cápsula de video se ajusta al ancho completo del visor móvil:
+De acuerdo con la *Figura 141*, la cápsula de video se ajusta al ancho completo del visor móvil:
 
 
 #v(0.5em)
@@ -1110,7 +1110,7 @@ De acuerdo con la *Figura 139*, la cápsula de video se ajusta al ancho completo
 
 ===== 5. Solución
 
-Como se muestra en la *Figura 140*, las tarjetas de características se apilan secuencialmente:
+Como se muestra en la *Figura 142*, las tarjetas de características se apilan secuencialmente:
 
 
 #v(0.5em)
@@ -1123,7 +1123,7 @@ Como se muestra en la *Figura 140*, las tarjetas de características se apilan s
 
 ===== 6. Segmentos
 
-En la *Figura 141* se exponen los perfiles de usuario en tarjetas deslizables:
+En la *Figura 143* se exponen los perfiles de usuario en tarjetas deslizables:
 
 
 #v(0.5em)
@@ -1136,7 +1136,7 @@ En la *Figura 141* se exponen los perfiles de usuario en tarjetas deslizables:
 
 ===== 7. Historia
 
-Tal como se detalla en la *Figura 142*, los hitos narrativos de la plataforma se leen de forma fluida en pantalla pequeña:
+Tal como se detalla en la *Figura 144*, los hitos narrativos de la plataforma se leen de forma fluida en pantalla pequeña:
 
 
 #v(0.5em)
@@ -1149,7 +1149,7 @@ Tal como se detalla en la *Figura 142*, los hitos narrativos de la plataforma se
 
 ===== 8. Equipo
 
-De acuerdo con la *Figura 143*, las tarjetas de los ingenieros de TuxLogic se adaptan para navegación táctil:
+De acuerdo con la *Figura 145*, las tarjetas de los ingenieros de TuxLogic se adaptan para navegación táctil:
 
 
 #v(0.5em)
@@ -1162,7 +1162,7 @@ De acuerdo con la *Figura 143*, las tarjetas de los ingenieros de TuxLogic se ad
 
 ===== 9. Perspectiva
 
-Como se esquematiza en la *Figura 144*, la propuesta de innovación automotriz se resume en una columna:
+Como se esquematiza en la *Figura 146*, la propuesta de innovación automotriz se resume en una columna:
 
 
 #v(0.5em)
@@ -1175,7 +1175,7 @@ Como se esquematiza en la *Figura 144*, la propuesta de innovación automotriz s
 
 ===== 10. Planes
 
-En la *Figura 145* se presentan las opciones de facturación y paquetes de suscripción optimizados para móviles:
+En la *Figura 147* se presentan las opciones de facturación y paquetes de suscripción optimizados para móviles:
 
 
 #v(0.5em)
@@ -1188,7 +1188,7 @@ En la *Figura 145* se presentan las opciones de facturación y paquetes de suscr
 
 ===== 11. Contacto
 
-Tal como se aprecia en la *Figura 146*, el formulario de captación optimiza los campos para teclado virtual:
+Tal como se aprecia en la *Figura 148*, el formulario de captación optimiza los campos para teclado virtual:
 
 
 #v(0.5em)
@@ -1201,7 +1201,7 @@ Tal como se aprecia en la *Figura 146*, el formulario de captación optimiza los
 
 ===== 12. Pie de página
 
-En la *Figura 147* se concluye con los enlaces de navegación, redes sociales y créditos de autoría:
+En la *Figura 149* se concluye con los enlaces de navegación, redes sociales y créditos de autoría:
 
 
 #v(0.5em)
@@ -1234,7 +1234,7 @@ A continuación, se presentan *todos los wireframes del sistema*, organizados po
 
 ===== Flujo 1.1: Onboarding y Registro de Usuarios (B2B y B2C)
 
-Proceso de bienvenida, presentación de la propuesta de valor IoT e incorporación de cuentas tanto para talleres mecánicos como para conductores particulares. Tal como se observa en la secuencia interactiva de las *Figuras 148 a 155*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
+Proceso de bienvenida, presentación de la propuesta de valor IoT e incorporación de cuentas tanto para talleres mecánicos como para conductores particulares. Tal como se observa en la secuencia interactiva de las *Figuras 150 a 157*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
 
 #v(0.5em)
 #grid(
@@ -1289,7 +1289,7 @@ Proceso de bienvenida, presentación de la propuesta de valor IoT e incorporaci�
 
 ===== Flujo 1.2: Autenticación e Inicio de Sesión
 
-Acceso seguro a la plataforma móvil mediante credenciales corporativas o autenticación federada. Tal como se observa en la secuencia interactiva de las *Figuras 156 a 157*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
+Acceso seguro a la plataforma móvil mediante credenciales corporativas o autenticación federada. Tal como se observa en la secuencia interactiva de las *Figuras 158 a 159*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
 
 #v(0.5em)
 #grid(
@@ -1314,7 +1314,7 @@ Acceso seguro a la plataforma móvil mediante credenciales corporativas o autent
 
 ===== Flujo 1.3: Recuperación de Cuenta y Verificación OTP (B2B y B2C)
 
-Mecanismo de seguridad de triple factor para restablecimiento de credenciales olvidadas. Tal como se observa en la secuencia interactiva de las *Figuras 158 a 165*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
+Mecanismo de seguridad de triple factor para restablecimiento de credenciales olvidadas. Tal como se observa en la secuencia interactiva de las *Figuras 160 a 167*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
 
 #v(0.5em)
 #grid(
@@ -1369,7 +1369,7 @@ Mecanismo de seguridad de triple factor para restablecimiento de credenciales ol
 
 ===== Flujo 1.4: Perfil de Usuario, Actualización de Correo y Seguridad
 
-Gestión autónoma de datos personales, credenciales y validaciones de seguridad por parte del usuario. Tal como se observa en la secuencia interactiva de las *Figuras 166 a 173*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
+Gestión autónoma de datos personales, credenciales y validaciones de seguridad por parte del usuario. Tal como se observa en la secuencia interactiva de las *Figuras 168 a 175*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
 
 #v(0.5em)
 #grid(
@@ -1428,7 +1428,7 @@ Gestión autónoma de datos personales, credenciales y validaciones de seguridad
 
 ===== Flujo 2.1: Consola de Operaciones y Navegación de Planta
 
-Centro de control del taller mecánico con métricas en tiempo real de ocupación de bahías y navegación general. Tal como se observa en la secuencia interactiva de las *Figuras 174 a 175*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
+Centro de control del taller mecánico con métricas en tiempo real de ocupación de bahías y navegación general. Tal como se observa en la secuencia interactiva de las *Figuras 176 a 177*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
 
 #v(0.5em)
 #grid(
@@ -1453,7 +1453,7 @@ Centro de control del taller mecánico con métricas en tiempo real de ocupació
 
 ===== Flujo 2.2: Directorio de Personal, Alta de Empleado y Revocación de Accesos
 
-Administración integral del equipo técnico de mecánicos y jefes de taller por sucursal. Tal como se observa en la secuencia interactiva de las *Figuras 176 a 179*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
+Administración integral del equipo técnico de mecánicos y jefes de taller por sucursal. Tal como se observa en la secuencia interactiva de las *Figuras 178 a 181*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
 
 #v(0.5em)
 #grid(
@@ -1488,7 +1488,7 @@ Administración integral del equipo técnico de mecánicos y jefes de taller por
 
 ===== Flujo 2.3: Sucursales, Capacidad de Bahías y Suscripción SaaS
 
-Control de infraestructura de sedes físicas y licenciamiento multitenant de la plataforma. Tal como se observa en la secuencia interactiva de las *Figuras 180 a 186*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
+Control de infraestructura de sedes físicas y licenciamiento multitenant de la plataforma. Tal como se observa en la secuencia interactiva de las *Figuras 182 a 188*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
 
 #v(0.5em)
 #grid(
@@ -1542,7 +1542,7 @@ Control de infraestructura de sedes físicas y licenciamiento multitenant de la 
 
 ===== Flujo 3.1: Enrolamiento de Vehículo y Ficha Telemática
 
-Ingreso de la unidad vehicular al ecosistema de monitoreo conectada a su hardware OBD-II. Tal como se observa en la secuencia interactiva de las *Figuras 187 a 188*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
+Ingreso de la unidad vehicular al ecosistema de monitoreo conectada a su hardware OBD-II. Tal como se observa en la secuencia interactiva de las *Figuras 189 a 190*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
 
 #v(0.5em)
 #grid(
@@ -1567,7 +1567,7 @@ Ingreso de la unidad vehicular al ecosistema de monitoreo conectada a su hardwar
 
 ===== Flujo 3.2: Vinculación y Gestión de Dongles OBD-II Bluetooth
 
-Enlace inalámbrico por Bluetooth BLE con escáneres OBD-II de taller. Tal como se observa en la secuencia interactiva de las *Figuras 189 a 194*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
+Enlace inalámbrico por Bluetooth BLE con escáneres OBD-II de taller. Tal como se observa en la secuencia interactiva de las *Figuras 191 a 196*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
 
 #v(0.5em)
 #grid(
@@ -1612,7 +1612,7 @@ Enlace inalámbrico por Bluetooth BLE con escáneres OBD-II de taller. Tal como 
 
 ===== Flujo 3.3: Telemetría en Vivo, Cola de Sincronización y Modo Offline
 
-Captura continua de datos de sensores automotrices y tolerancia a fallos de conectividad. Tal como se observa en la secuencia interactiva de las *Figuras 195 a 197*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
+Captura continua de datos de sensores automotrices y tolerancia a fallos de conectividad. Tal como se observa en la secuencia interactiva de las *Figuras 197 a 199*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
 
 #v(0.5em)
 #grid(
@@ -1642,7 +1642,7 @@ Captura continua de datos de sensores automotrices y tolerancia a fallos de cone
 
 ===== Flujo 3.4: Escaneo Electrónico de ECUs y Diagnóstico de Fallas DTC
 
-Barrido integral de subsistemas automotrices y traducción didáctica de códigos SAE. Tal como se observa en la secuencia interactiva de las *Figuras 198 a 203*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
+Barrido integral de subsistemas automotrices y traducción didáctica de códigos SAE. Tal como se observa en la secuencia interactiva de las *Figuras 200 a 205*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
 
 #v(0.5em)
 #grid(
@@ -1691,7 +1691,7 @@ Barrido integral de subsistemas automotrices y traducción didáctica de código
 
 ===== Flujo 4.1: Agenda de Citas Técnicas y Reserva de Bahías
 
-Planificación de ingresos vehiculares según disponibilidad horaria y capacidad de elevadores mecánicos. Tal como se observa en la secuencia interactiva de las *Figuras 204 a 210*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
+Planificación de ingresos vehiculares según disponibilidad horaria y capacidad de elevadores mecánicos. Tal como se observa en la secuencia interactiva de las *Figuras 206 a 212*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
 
 #v(0.5em)
 #grid(
@@ -1741,7 +1741,7 @@ Planificación de ingresos vehiculares según disponibilidad horaria y capacidad
 
 ===== Flujo 4.2: Reprogramación y Cancelación de Citas
 
-Gestión de modificaciones y anulaciones de turnos de servicio. Tal como se observa en la secuencia interactiva de las *Figuras 211 a 213*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
+Gestión de modificaciones y anulaciones de turnos de servicio. Tal como se observa en la secuencia interactiva de las *Figuras 213 a 215*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
 
 #v(0.5em)
 #grid(
@@ -1771,7 +1771,7 @@ Gestión de modificaciones y anulaciones de turnos de servicio. Tal como se obse
 
 ===== Flujo 4.3: Directorio de Clientes Corporativos y Flotas
 
-Gestión de empresas con múltiples unidades vehiculares y conductores asignados. Tal como se observa en la secuencia interactiva de las *Figuras 214 a 223*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
+Gestión de empresas con múltiples unidades vehiculares y conductores asignados. Tal como se observa en la secuencia interactiva de las *Figuras 216 a 225*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
 
 #v(0.5em)
 #grid(
@@ -1840,7 +1840,7 @@ Gestión de empresas con múltiples unidades vehiculares y conductores asignados
 
 ===== Flujo 5.1: Catálogo General y Ficha de Repuesto
 
-Exploración de piezas, repuestos, fluidos y componentes con niveles de stock por sede. Tal como se observa en la secuencia interactiva de las *Figuras 224 a 225*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
+Exploración de piezas, repuestos, fluidos y componentes con niveles de stock por sede. Tal como se observa en la secuencia interactiva de las *Figuras 226 a 227*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
 
 #v(0.5em)
 #grid(
@@ -1865,7 +1865,7 @@ Exploración de piezas, repuestos, fluidos y componentes con niveles de stock po
 
 ===== Flujo 5.2: Alta de Repuesto y Detección de SKU Duplicado
 
-Incorporación de nuevas piezas al maestro de almacén con controles de unicidad. Tal como se observa en la secuencia interactiva de las *Figuras 226 a 228*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
+Incorporación de nuevas piezas al maestro de almacén con controles de unicidad. Tal como se observa en la secuencia interactiva de las *Figuras 228 a 230*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
 
 #v(0.5em)
 #grid(
@@ -1895,7 +1895,7 @@ Incorporación de nuevas piezas al maestro de almacén con controles de unicidad
 
 ===== Flujo 5.3: Ingreso de Lotes FIFO, Ajuste de Existencias y Restricciones
 
-Costeo automatizado First-In, First-Out y prevención de inconsistencias en inventario físico. Tal como se observa en la secuencia interactiva de las *Figuras 229 a 231*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
+Costeo automatizado First-In, First-Out y prevención de inconsistencias en inventario físico. Tal como se observa en la secuencia interactiva de las *Figuras 231 a 233*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
 
 #v(0.5em)
 #grid(
@@ -1929,7 +1929,7 @@ Costeo automatizado First-In, First-Out y prevención de inconsistencias en inve
 
 ===== Flujo 6.1: Catálogo Maestro de Servicios y Tarifario
 
-Configuración de la oferta de mano de obra y servicios mecánicos del taller. Tal como se observa en la secuencia interactiva de las *Figuras 232 a 235*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
+Configuración de la oferta de mano de obra y servicios mecánicos del taller. Tal como se observa en la secuencia interactiva de las *Figuras 234 a 237*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
 
 #v(0.5em)
 #grid(
@@ -1964,7 +1964,7 @@ Configuración de la oferta de mano de obra y servicios mecánicos del taller. T
 
 ===== Flujo 6.2: Tablero Kanban de Órdenes y Creación de OT
 
-Gestión visual del flujo de trabajo de planta y apertura formal de expedientes mecánicos. Tal como se observa en la secuencia interactiva de las *Figuras 236 a 240*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
+Gestión visual del flujo de trabajo de planta y apertura formal de expedientes mecánicos. Tal como se observa en la secuencia interactiva de las *Figuras 238 a 242*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
 
 #v(0.5em)
 #grid(
@@ -2004,7 +2004,7 @@ Gestión visual del flujo de trabajo de planta y apertura formal de expedientes 
 
 ===== Flujo 6.3: Asignación de Tareas, Mecánico y Consumo de Repuestos
 
-Delegación técnica de actividades a los mecánicos de bahía y gestión de insumos requeridos. Tal como se observa en la secuencia interactiva de las *Figuras 241 a 248*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
+Delegación técnica de actividades a los mecánicos de bahía y gestión de insumos requeridos. Tal como se observa en la secuencia interactiva de las *Figuras 243 a 250*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
 
 #v(0.5em)
 #grid(
@@ -2059,7 +2059,7 @@ Delegación técnica de actividades a los mecánicos de bahía y gestión de ins
 
 ===== Flujo 6.4: Espacio de Ejecución Técnica del Mecánico y Bloqueos
 
-Entorno interactivo para que el técnico de bahía registre avances y cierre las labores. Tal como se observa en la secuencia interactiva de las *Figuras 249 a 252*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
+Entorno interactivo para que el técnico de bahía registre avances y cierre las labores. Tal como se observa en la secuencia interactiva de las *Figuras 251 a 254*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
 
 #v(0.5em)
 #grid(
@@ -2098,7 +2098,7 @@ Entorno interactivo para que el técnico de bahía registre avances y cierre las
 
 ===== Flujo 7.1: Elaboración y Emisión de Cotización Digital
 
-Cálculo del presupuesto consolidado de mano de obra y piezas bajo regla FIFO. Tal como se observa en la secuencia interactiva de las *Figuras 253 a 256*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
+Cálculo del presupuesto consolidado de mano de obra y piezas bajo regla FIFO. Tal como se observa en la secuencia interactiva de las *Figuras 255 a 258*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
 
 #v(0.5em)
 #grid(
@@ -2133,7 +2133,7 @@ Cálculo del presupuesto consolidado de mano de obra y piezas bajo regla FIFO. T
 
 ===== Flujo 7.2: Aprobación y Rechazo de Cotización DRAFT
 
-Interacción con el cliente para autorizar o desistir del presupuesto acordado. Tal como se observa en la secuencia interactiva de las *Figuras 257 a 258*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
+Interacción con el cliente para autorizar o desistir del presupuesto acordado. Tal como se observa en la secuencia interactiva de las *Figuras 259 a 260*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
 
 #v(0.5em)
 #grid(
@@ -2158,7 +2158,7 @@ Interacción con el cliente para autorizar o desistir del presupuesto acordado. 
 
 ===== Flujo 7.3: Checkout y Procesamiento con Pasarela Stripe
 
-Pasarela de pagos en línea para liquidación de servicios mecánicos. Tal como se observa en la secuencia interactiva de las *Figuras 259 a 265*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
+Pasarela de pagos en línea para liquidación de servicios mecánicos. Tal como se observa en la secuencia interactiva de las *Figuras 261 a 267*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
 
 #v(0.5em)
 #grid(
@@ -2208,7 +2208,7 @@ Pasarela de pagos en línea para liquidación de servicios mecánicos. Tal como 
 
 ===== Flujo 7.4: Comprobantes Fiscales y Descarga de Voucher PDF
 
-Emisión de documentos tributarios electrónicos oficiales (Boletas y Facturas). Tal como se observa en la secuencia interactiva de las *Figuras 266 a 271*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
+Emisión de documentos tributarios electrónicos oficiales (Boletas y Facturas). Tal como se observa en la secuencia interactiva de las *Figuras 268 a 273*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
 
 #v(0.5em)
 #grid(
@@ -2257,7 +2257,7 @@ Emisión de documentos tributarios electrónicos oficiales (Boletas y Facturas).
 
 ===== Flujo 8.1: Driver Home Dashboard y Estado del Vehículo
 
-Pantalla principal para conductores con métricas telemáticas e indicadores de salud automotriz. Tal como se observa en la secuencia interactiva de las *Figura 272*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
+Pantalla principal para conductores con métricas telemáticas e indicadores de salud automotriz. Tal como se observa en la secuencia interactiva de las *Figura 274*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
 
 #v(0.5em)
 #align(center)[
@@ -2274,7 +2274,7 @@ Pantalla principal para conductores con métricas telemáticas e indicadores de 
 
 ===== Flujo 8.2: Mi Garaje Digital e Historial Vehicular
 
-Hoja de vida mecánica de las unidades registradas por el conductor particular. Tal como se observa en la secuencia interactiva de las *Figuras 273 a 274*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
+Hoja de vida mecánica de las unidades registradas por el conductor particular. Tal como se observa en la secuencia interactiva de las *Figuras 275 a 276*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
 
 #v(0.5em)
 #grid(
@@ -2299,7 +2299,7 @@ Hoja de vida mecánica de las unidades registradas por el conductor particular. 
 
 ===== Flujo 8.3: Monitoreo en Vivo de Orden de Trabajo y Autorizaciones
 
-Seguimiento en tiempo real de la reparación del auto y aprobación de tareas adicionales solicitadas por el mecánico. Tal como se observa en la secuencia interactiva de las *Figuras 275 a 276*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
+Seguimiento en tiempo real de la reparación del auto y aprobación de tareas adicionales solicitadas por el mecánico. Tal como se observa en la secuencia interactiva de las *Figuras 277 a 278*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
 
 #v(0.5em)
 #grid(
@@ -2324,7 +2324,7 @@ Seguimiento en tiempo real de la reparación del auto y aprobación de tareas ad
 
 ===== Flujo 8.4: Directorio de Talleres en Red y Servicios Externos
 
-Localización de talleres certificados ShiftIQ y gestión de intervenciones fuera de red. Tal como se observa en la secuencia interactiva de las *Figuras 277 a 279*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
+Localización de talleres certificados ShiftIQ y gestión de intervenciones fuera de red. Tal como se observa en la secuencia interactiva de las *Figuras 279 a 281*, el flujo operativo del módulo guía al usuario paso a paso a través de las siguientes pantallas consecutivas:
 
 #v(0.5em)
 #grid(
@@ -2399,7 +2399,7 @@ Los *Wireflow Diagrams* integran la arquitectura esquemática de los wireframes 
 #v(0.5em)
 #align(center)[
   #figure(
-    image("assets/chapter-3/mobile/flowcharts/wf-flowchart-escenario-1.svg", height: 18cm)),
+    image("assets/chapter-3/mobile/flowcharts/wf-flowchart-escenario-1.svg", height: 17.5cm),
     caption: [Diagrama de Decisión Lógica del Wireflow -- Escenario 1: Recepción, Apertura de OT y Diagnóstico.]
   )
 ]
@@ -2448,7 +2448,7 @@ Los *Wireflow Diagrams* integran la arquitectura esquemática de los wireframes 
 #v(0.5em)
 #align(center)[
   #figure(
-    image("assets/chapter-3/mobile/flowcharts/wf-flowchart-escenario-2.svg", height: 18cm)),
+    image("assets/chapter-3/mobile/flowcharts/wf-flowchart-escenario-2.svg", height: 17.5cm),
     caption: [Diagrama de Decisión Lógica del Wireflow -- Escenario 2: Asignación Técnica, Despacho FIFO y Ejecución.]
   )
 ]
@@ -2497,7 +2497,7 @@ Los *Wireflow Diagrams* integran la arquitectura esquemática de los wireframes 
 #v(0.5em)
 #align(center)[
   #figure(
-    image("assets/chapter-3/mobile/flowcharts/wf-flowchart-escenario-3.svg", height: 18cm)),
+    image("assets/chapter-3/mobile/flowcharts/wf-flowchart-escenario-3.svg", height: 17.5cm),
     caption: [Diagrama de Decisión Lógica del Wireflow -- Escenario 3: Presupuestación, Liquidación y Facturación PDF.]
   )
 ]
@@ -2540,7 +2540,7 @@ A continuación, se presentan *todos los mockups en alta fidelidad del sistema*,
 
 ===== Flujo 1.1: Onboarding y Registro de Usuarios (B2B y B2C)
 
-Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 283 a 290*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
+Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 285 a 292*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
 
 #v(0.5em)
 #grid(
@@ -2595,7 +2595,7 @@ Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 283 a 2
 
 ===== Flujo 1.2: Autenticación e Inicio de Sesión
 
-Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 291 a 292*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
+Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 293 a 294*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
 
 #v(0.5em)
 #grid(
@@ -2620,7 +2620,7 @@ Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 291 a 2
 
 ===== Flujo 1.3: Recuperación de Cuenta y Verificación OTP (B2B y B2C)
 
-Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 293 a 300*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
+Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 295 a 302*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
 
 #v(0.5em)
 #grid(
@@ -2675,7 +2675,7 @@ Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 293 a 3
 
 ===== Flujo 1.4: Perfil de Usuario, Actualización de Correo y Seguridad
 
-Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 301 a 308*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
+Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 303 a 310*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
 
 #v(0.5em)
 #grid(
@@ -2734,7 +2734,7 @@ Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 301 a 3
 
 ===== Flujo 2.1: Consola de Operaciones y Navegación de Planta
 
-Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 309 a 310*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
+Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 311 a 312*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
 
 #v(0.5em)
 #grid(
@@ -2759,7 +2759,7 @@ Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 309 a 3
 
 ===== Flujo 2.2: Directorio de Personal, Alta de Empleado y Revocación de Accesos
 
-Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 311 a 314*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
+Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 313 a 316*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
 
 #v(0.5em)
 #grid(
@@ -2794,7 +2794,7 @@ Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 311 a 3
 
 ===== Flujo 2.3: Sucursales, Capacidad de Bahías y Suscripción SaaS
 
-Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 315 a 321*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
+Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 317 a 323*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
 
 #v(0.5em)
 #grid(
@@ -2848,7 +2848,7 @@ Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 315 a 3
 
 ===== Flujo 3.1: Enrolamiento de Vehículo y Ficha Telemática
 
-Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 322 a 323*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
+Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 324 a 325*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
 
 #v(0.5em)
 #grid(
@@ -2873,7 +2873,7 @@ Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 322 a 3
 
 ===== Flujo 3.2: Vinculación y Gestión de Dongles OBD-II Bluetooth
 
-Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 324 a 329*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
+Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 326 a 331*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
 
 #v(0.5em)
 #grid(
@@ -2918,7 +2918,7 @@ Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 324 a 3
 
 ===== Flujo 3.3: Telemetría en Vivo, Cola de Sincronización y Modo Offline
 
-Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 330 a 332*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
+Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 332 a 334*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
 
 #v(0.5em)
 #grid(
@@ -2948,7 +2948,7 @@ Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 330 a 3
 
 ===== Flujo 3.4: Escaneo Electrónico de ECUs y Diagnóstico de Fallas DTC
 
-Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 333 a 338*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
+Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 335 a 340*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
 
 #v(0.5em)
 #grid(
@@ -2997,7 +2997,7 @@ Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 333 a 3
 
 ===== Flujo 4.1: Agenda de Citas Técnicas y Reserva de Bahías
 
-Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 339 a 345*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
+Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 341 a 347*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
 
 #v(0.5em)
 #grid(
@@ -3047,7 +3047,7 @@ Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 339 a 3
 
 ===== Flujo 4.2: Reprogramación y Cancelación de Citas
 
-Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 346 a 348*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
+Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 348 a 350*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
 
 #v(0.5em)
 #grid(
@@ -3077,7 +3077,7 @@ Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 346 a 3
 
 ===== Flujo 4.3: Directorio de Clientes Corporativos y Flotas
 
-Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 349 a 358*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
+Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 351 a 360*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
 
 #v(0.5em)
 #grid(
@@ -3146,7 +3146,7 @@ Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 349 a 3
 
 ===== Flujo 5.1: Catálogo General y Ficha de Repuesto
 
-Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 359 a 360*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
+Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 361 a 362*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
 
 #v(0.5em)
 #grid(
@@ -3171,7 +3171,7 @@ Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 359 a 3
 
 ===== Flujo 5.2: Alta de Repuesto y Detección de SKU Duplicado
 
-Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 361 a 363*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
+Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 363 a 365*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
 
 #v(0.5em)
 #grid(
@@ -3201,7 +3201,7 @@ Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 361 a 3
 
 ===== Flujo 5.3: Ingreso de Lotes FIFO, Ajuste de Existencias y Restricciones
 
-Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 364 a 366*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
+Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 366 a 368*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
 
 #v(0.5em)
 #grid(
@@ -3235,7 +3235,7 @@ Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 364 a 3
 
 ===== Flujo 6.1: Catálogo Maestro de Servicios y Tarifario
 
-Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 367 a 370*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
+Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 369 a 372*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
 
 #v(0.5em)
 #grid(
@@ -3270,7 +3270,7 @@ Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 367 a 3
 
 ===== Flujo 6.2: Tablero Kanban de Órdenes y Creación de OT
 
-Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 371 a 375*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
+Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 373 a 377*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
 
 #v(0.5em)
 #grid(
@@ -3310,7 +3310,7 @@ Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 371 a 3
 
 ===== Flujo 6.3: Asignación de Tareas, Mecánico y Consumo de Repuestos
 
-Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 376 a 383*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
+Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 378 a 385*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
 
 #v(0.5em)
 #grid(
@@ -3365,7 +3365,7 @@ Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 376 a 3
 
 ===== Flujo 6.4: Espacio de Ejecución Técnica del Mecánico y Bloqueos
 
-Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 384 a 387*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
+Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 386 a 389*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
 
 #v(0.5em)
 #grid(
@@ -3404,7 +3404,7 @@ Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 384 a 3
 
 ===== Flujo 7.1: Elaboración y Emisión de Cotización Digital
 
-Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 388 a 391*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
+Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 390 a 393*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
 
 #v(0.5em)
 #grid(
@@ -3439,7 +3439,7 @@ Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 388 a 3
 
 ===== Flujo 7.2: Aprobación y Rechazo de Cotización DRAFT
 
-Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 392 a 393*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
+Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 394 a 395*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
 
 #v(0.5em)
 #grid(
@@ -3464,7 +3464,7 @@ Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 392 a 3
 
 ===== Flujo 7.3: Checkout y Procesamiento con Pasarela Stripe
 
-Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 394 a 400*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
+Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 396 a 402*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
 
 #v(0.5em)
 #grid(
@@ -3514,7 +3514,7 @@ Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 394 a 4
 
 ===== Flujo 7.4: Comprobantes Fiscales y Descarga de Voucher PDF
 
-Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 401 a 406*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
+Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 403 a 408*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
 
 #v(0.5em)
 #grid(
@@ -3563,7 +3563,7 @@ Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 401 a 4
 
 ===== Flujo 8.1: Driver Home Dashboard y Estado del Vehículo
 
-Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 407*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
+Como se aprecia en la secuencia visual de alta fidelidad de las *Figura 409*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
 
 #v(0.5em)
 #align(center)[
@@ -3580,7 +3580,7 @@ Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 407*, e
 
 ===== Flujo 8.2: Mi Garaje Digital e Historial Vehicular
 
-Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 408 a 409*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
+Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 410 a 411*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
 
 #v(0.5em)
 #grid(
@@ -3605,7 +3605,7 @@ Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 408 a 4
 
 ===== Flujo 8.3: Monitoreo en Vivo de Orden de Trabajo y Autorizaciones
 
-Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 410 a 411*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
+Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 412 a 413*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
 
 #v(0.5em)
 #grid(
@@ -3630,7 +3630,7 @@ Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 410 a 4
 
 ===== Flujo 8.4: Directorio de Talleres en Red y Servicios Externos
 
-Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 412 a 414*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
+Como se aprecia en la secuencia visual de alta fidelidad de las *Figuras 414 a 416*, el diseño final incorpora la identidad cromática corporativa (`#1E3A8A`), componentes táctiles enriquecidos y microinteracciones de estado a lo largo del flujo:
 
 #v(0.5em)
 #grid(
@@ -3704,7 +3704,7 @@ A continuación, se documentan los *tres escenarios clave del conductor*, cada u
 #v(0.5em)
 #align(center)[
   #figure(
-    image("assets/chapter-3/mobile/flowcharts/uf-flowchart-escenario-1.svg", height: 18cm)),
+    image("assets/chapter-3/mobile/flowcharts/uf-flowchart-escenario-1.svg", height: 17.5cm),
     caption: [Diagrama de Decisión Lógica del User Flow -- Escenario 1: Monitoreo, Alerta Didáctica y Reserva.]
   )
 ]
@@ -3750,7 +3750,7 @@ A continuación, se documentan los *tres escenarios clave del conductor*, cada u
 #v(0.5em)
 #align(center)[
   #figure(
-    image("assets/chapter-3/mobile/flowcharts/uf-flowchart-escenario-2.svg", height: 18cm)),
+    image("assets/chapter-3/mobile/flowcharts/uf-flowchart-escenario-2.svg", height: 17.5cm),
     caption: [Diagrama de Decisión Lógica del User Flow -- Escenario 2: Monitoreo en Bahía, Evidencia y Aprobación.]
   )
 ]
@@ -3796,7 +3796,7 @@ A continuación, se documentan los *tres escenarios clave del conductor*, cada u
 #v(0.5em)
 #align(center)[
   #figure(
-    image("assets/chapter-3/mobile/flowcharts/uf-flowchart-escenario-3.svg", height: 18cm)),
+    image("assets/chapter-3/mobile/flowcharts/uf-flowchart-escenario-3.svg", height: 17.5cm),
     caption: [Diagrama de Decisión Lógica del User Flow -- Escenario 3: Liquidación, Checkout Stripe y Comprobante Fiscal.]
   )
 ]

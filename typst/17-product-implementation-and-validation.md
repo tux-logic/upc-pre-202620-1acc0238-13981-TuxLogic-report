@@ -387,7 +387,7 @@ En ShiftIQ, la primera entrega estable de cada producto será `v1.0.0`, al cerra
 
 ==== Commits Conventions
 
-Los mensajes de commit siguen la especificación Conventional Commits 1.0.0 (Conventional Commits, s.f.), tal como se ilustra en la *Figura 418*. Su objetivo es que cualquier integrante entienda qué cambió con solo leer el historial.
+Los mensajes de commit siguen la especificación Conventional Commits 1.0.0 (Conventional Commits, s.f.), tal como se ilustra en la *Figura 421*. Su objetivo es que cualquier integrante entienda qué cambió con solo leer el historial.
 
 
 #v(0.5em)
@@ -550,7 +550,7 @@ En esta sección se especifica la configuración y los pasos seguidos para despl
 
 ===== Paso 1: Creación del repositorio
 
-Como primer paso, se crea el repositorio en GitHub dentro de la organización `tux-logic` (ver *Figura 419*). En él se aloja todo lo relacionado con la Landing Page.
+Como primer paso, se crea el repositorio en GitHub dentro de la organización `tux-logic` (ver *Figura 422*). En él se aloja todo lo relacionado con la Landing Page.
 
 
 #v(0.5em)
@@ -565,7 +565,7 @@ Como primer paso, se crea el repositorio en GitHub dentro de la organización `t
 
 ===== Paso 2: Creación del proyecto en WebStorm
 
-Como segundo paso, se crea el proyecto en WebStorm con la opción *Create Git repository* activada y JavaScript como lenguaje (tal como se ilustra en la *Figura 420*), para luego vincularlo con el repositorio remoto.
+Como segundo paso, se crea el proyecto en WebStorm con la opción *Create Git repository* activada y JavaScript como lenguaje (tal como se ilustra en la *Figura 423*), para luego vincularlo con el repositorio remoto.
 
 
 #v(0.5em)
@@ -580,7 +580,7 @@ Como segundo paso, se crea el proyecto en WebStorm con la opción *Create Git re
 
 ===== Paso 3: Carga de archivos necesarios
 
-Como tercer paso, se incorporan los archivos necesarios para la Landing Page: las páginas HTML, la hoja de estilos, los scripts de JavaScript (incluido el archivo de traducciones `i18n.js`) y los recursos gráficos, como se observa en la *Figura 421*.
+Como tercer paso, se incorporan los archivos necesarios para la Landing Page: las páginas HTML, la hoja de estilos, los scripts de JavaScript (incluido el archivo de traducciones `i18n.js`) y los recursos gráficos, como se observa en la *Figura 424*.
 
 
 #v(0.5em)
@@ -595,7 +595,7 @@ Como tercer paso, se incorporan los archivos necesarios para la Landing Page: la
 
 ===== Paso 4: Preparar el lanzamiento
 
-Como cuarto paso, se integran todas las funcionalidades en la rama principal `main` y se verifica que el repositorio contenga los archivos que se publicarán (ver *Figura 422*): `index.html`, `terminos.html`, las carpetas `css`, `js`, `Imagenes` y `Videos`, y el archivo `vercel.json`, que configura el despliegue.
+Como cuarto paso, se integran todas las funcionalidades en la rama principal `main` y se verifica que el repositorio contenga los archivos que se publicarán (ver *Figura 425*): `index.html`, `terminos.html`, las carpetas `css`, `js`, `Imagenes` y `Videos`, y el archivo `vercel.json`, que configura el despliegue.
 
 
 #v(0.5em)
@@ -618,7 +618,7 @@ El archivo `vercel.json` declara que el proyecto es un sitio estático:
 
 ===== Paso 5: Desplegar la Landing Page
 
-Como quinto paso, se inicia sesión en Vercel con la cuenta de GitHub, se selecciona *Add New → Project* y se importa el repositorio `Shiftiq-Landing-Page`, tal como se muestra en la *Figura 423*. Vercel detecta el `vercel.json` y publica la rama `main` como *Production Deployment*. Desde ese momento, cada push a `main` genera un nuevo despliegue de forma automática.
+Como quinto paso, se inicia sesión en Vercel con la cuenta de GitHub, se selecciona *Add New → Project* y se importa el repositorio `Shiftiq-Landing-Page`, tal como se muestra en la *Figura 426*. Vercel detecta el `vercel.json` y publica la rama `main` como *Production Deployment*. Desde ese momento, cada push a `main` genera un nuevo despliegue de forma automática.
 
 
 #v(0.5em)
@@ -633,7 +633,7 @@ Como quinto paso, se inicia sesión en Vercel con la cuenta de GitHub, se selecc
 
 ===== Paso 6: Acceder a la Landing Page
 
-Como paso final, Vercel asigna el dominio público desde el cual se accede a la Landing Page desplegada: #link("https://shiftiq-landing-page.vercel.app")[https://shiftiq-landing-page.vercel.app], según se visualiza en la *Figura 424*.
+Como paso final, Vercel asigna el dominio público desde el cual se accede a la Landing Page desplegada: #link("https://shiftiq-landing-page.vercel.app")[https://shiftiq-landing-page.vercel.app], según se visualiza en la *Figura 427*.
 
 
 #v(0.5em)
@@ -650,7 +650,7 @@ Como paso final, Vercel asigna el dominio público desde el cual se accede a la 
 
 ===== Paso 1: Creación del repositorio
 
-Como primer paso, se crea el repositorio en GitHub dentro de la organización `tux-logic` (ver *Figura 425*). En él se aloja todo lo relacionado con la aplicación Backend: #link("https://github.com/tux-logic/shiftiq-platform")[shiftiq-platform].
+Como primer paso, se crea el repositorio en GitHub dentro de la organización `tux-logic` (ver *Figura 428*). En él se aloja todo lo relacionado con la aplicación Backend: #link("https://github.com/tux-logic/shiftiq-platform")[shiftiq-platform].
 
 
 #v(0.5em)
@@ -665,7 +665,7 @@ Como primer paso, se crea el repositorio en GitHub dentro de la organización `t
 
 ===== Paso 2: Estructura y carga de archivos necesarios
 
-Como segundo paso, se crea el proyecto Spring Boot con Java 26 y Maven, y se cargan los archivos necesarios, tal como se ilustra en la *Figura 426*:
+Como segundo paso, se crea el proyecto Spring Boot con Java 26 y Maven, y se cargan los archivos necesarios, tal como se ilustra en la *Figura 429*:
 - El código fuente en `src/main/java`, organizado por Bounded Context: `analytics`, `billing`, `core`, `fleet`, `iam`, `inventory`, `iot`, `operations` y `shared`.
 - Las configuraciones y migraciones en `src/main/resources`.
 - Las pruebas en `src/test`.
@@ -736,9 +736,9 @@ El contenedor `shiftiq-app` se conecta a `shiftiq-postgres`, aplica las migracio
 
 ===== Paso 7: Verificación de los endpoints en Swagger UI
 
-Como último paso, se accede a la documentación interactiva de la API agregando `/swagger-ui/index.html` a la URL del servicio. En ella se verifica que los endpoints de todos los Bounded Contexts estén publicados bajo `/api/v1/` y protegidos con JWT (ícono de candado), tal como se evidencia en la secuencia de capturas de la *Figura 427* a la *Figura 434*:
+Como último paso, se accede a la documentación interactiva de la API agregando `/swagger-ui/index.html` a la URL del servicio. En ella se verifica que los endpoints de todos los Bounded Contexts estén publicados bajo `/api/v1/` y protegidos con JWT (ícono de candado), tal como se evidencia en la secuencia de capturas de la *Figura 430* a la *Figura 437*:
 
-Como se aprecia en la *Figura 428*, se presentan los endpoints de registros y especialidades:
+Como se aprecia en la *Figura 430*, se presentan los endpoints de registros y especialidades:
 
 
 #v(0.5em)
@@ -751,7 +751,7 @@ Como se aprecia en la *Figura 428*, se presentan los endpoints de registros y es
 #v(0.5em)
 
 
-De acuerdo con la *Figura 429*, se exponen las operaciones de checkouts y órdenes de trabajo:
+De acuerdo con la *Figura 431*, se exponen las operaciones de checkouts y órdenes de trabajo:
 
 
 #v(0.5em)
@@ -764,7 +764,7 @@ De acuerdo con la *Figura 429*, se exponen las operaciones de checkouts y órden
 #v(0.5em)
 
 
-Tal como se muestra en la *Figura 430*, se verifican los endpoints de empleados, perfiles y dispositivos OBD2:
+Tal como se muestra en la *Figura 432*, se verifican los endpoints de empleados, perfiles y dispositivos OBD2:
 
 
 #v(0.5em)
@@ -778,7 +778,7 @@ Tal como se muestra en la *Figura 430*, se verifican los endpoints de empleados,
 
 
 
-En la *Figura 431* se visualizan los servicios multimedia y catálogo de dispositivos:
+En la *Figura 433* se visualizan los servicios multimedia y catálogo de dispositivos:
 
 
 #v(0.5em)
@@ -791,7 +791,7 @@ En la *Figura 431* se visualizan los servicios multimedia y catálogo de disposi
 #v(0.5em)
 
 
-Como se observa en la *Figura 432*, se listan los recursos de talleres, autenticación y vehículos:
+Como se observa en la *Figura 434*, se listan los recursos de talleres, autenticación y vehículos:
 
 
 #v(0.5em)
@@ -804,7 +804,7 @@ Como se observa en la *Figura 432*, se listan los recursos de talleres, autentic
 #v(0.5em)
 
 
-De acuerdo con la *Figura 433*, se presentan los endpoints de telemetría, cotizaciones y sucursales:
+De acuerdo con la *Figura 435*, se presentan los endpoints de telemetría, cotizaciones y sucursales:
 
 
 #v(0.5em)
@@ -817,7 +817,7 @@ De acuerdo con la *Figura 433*, se presentan los endpoints de telemetría, cotiz
 #v(0.5em)
 
 
-Tal como se ilustra en la *Figura 434*, se exhiben los endpoints de comprobantes, tareas de órdenes de trabajo y salud:
+Tal como se ilustra en la *Figura 436*, se exhiben los endpoints de comprobantes, tareas de órdenes de trabajo y salud:
 
 
 #v(0.5em)
@@ -830,7 +830,7 @@ Tal como se ilustra en la *Figura 434*, se exhiben los endpoints de comprobantes
 #v(0.5em)
 
 
-Asimismo, en la *Figura 435* se comprueban los endpoints de analítica, pasarela de pago Mercado Pago y productos de inventario:
+Asimismo, en la *Figura 437* se comprueban los endpoints de analítica, pasarela de pago Mercado Pago y productos de inventario:
 
 
 #v(0.5em)
@@ -2212,9 +2212,9 @@ Cada hallazgo fue clasificado según la escala de severidad de Nielsen (0 a 4) y
     [#text(fill: white, weight: "bold")[Estado y Trazabilidad]],
   ),
   [*H1: Visibilidad*], [Espacio Mecánico], [Sin indicador inmediato de carga al cambiar estado de tarea.], [2], [Barra lineal no bloqueante `ShiftIQTopProgressBar` y esqueletos de carga.], [*Implementada en versión desplegada* (v0.1.0 / v1.0.18-develop)],
-  [*H2: Mundo real*], [Órdenes y UI], [Estados y etiquetas técnicas expuestas en inglés.], [2], [Localización completa ES/EN mediante archivos ARB.], [*Implementada y verificada* (v1.0.18-develop; Fig. 4.3.3.1 y Sec. 4.2.3.6)],
+  [*H2: Mundo real*], [Órdenes y UI], [Estados y etiquetas técnicas expuestas en inglés.], [2], [Localización completa ES/EN mediante archivos ARB.], [*Implementada y verificada* (v1.0.18-develop; Figura 487 y Sec. 4.2.3.6)],
   [*H3: Control*], [Formulario OT], [Cierre accidental de pantalla sin confirmación de descarte.], [3], [Widget `PopScope` con diálogo de confirmación al salir con cambios.], [*Propuesta evolutiva post-curso*],
-  [*H4: Consistencia*], [Sucursales / Inv.], [Iconografía y encabezados heterogéneos entre módulos.], [1], [Estandarización bajo Material Design 3 y `ShiftIQPageHeader`.], [*Implementada y verificada* (v1.0.18-develop; Fig. 4.3.3.1 y Sec. 4.2.3.6)],
+  [*H4: Consistencia*], [Sucursales / Inv.], [Iconografía y encabezados heterogéneos entre módulos.], [1], [Estandarización bajo Material Design 3 y `ShiftIQPageHeader`.], [*Implementada y verificada* (v1.0.18-develop; Figura 487 y Sec. 4.2.3.6)],
   [*H5: Prevención*], [Sedes y Horarios], [Permitía operar sin sucursal asignada o fuera de atención.], [3], [Gobierno por roles y reserva acotada a horarios y feriados del taller.], [*Implementada en versión desplegada* (v0.2.0 / v1.0.18-develop)],
   [*H6: Reconocimiento*], [Asignación Auto], [Digitación manual completa de la placa al abrir orden.], [2], [Campo `Autocomplete` con búsqueda predictiva de vehículos registrados.], [*Propuesta evolutiva post-curso*],
   [*H7: Flexibilidad*], [Selector Citas], [Selector nativo de hora poco ergonómico en dispositivos táctiles.], [2], [Selector de rueda `ShiftIQTimePickerSheet` y agenda por bahías.], [*Implementada y verificada* (v1.0.18-develop; Sec. 4.2.3.6 Evidencia 1)],
@@ -2228,7 +2228,7 @@ Cada hallazgo fue clasificado según la escala de severidad de Nielsen (0 a 4) y
 #align(center)[
   #figure(
     image("assets/chapter-4/heuristics/heuristic_flutter_inventory.png", height: 10cm),
-    caption: [Figura 4.3.3.1: Evidencia de Usabilidad en ShiftIQ Workshop App (Flutter) -- Módulo de Inventario y Lotes B2B.]
+    caption: [Evidencia de Usabilidad en ShiftIQ Workshop App (Flutter) -- Módulo de Inventario y Lotes B2B.]
   )
 ]
 #v(0.5em)
@@ -2257,13 +2257,13 @@ Cada hallazgo fue clasificado según la escala de severidad de Nielsen (0 a 4) y
     [#text(fill: white, weight: "bold")[Estado y Trazabilidad]],
   ),
   [*H1: Visibilidad*], [Diagnóstico OBD-II], [Falta de claridad para distinguir datos de demostración de lectura física.], [2], [Indicadores de estado del diagnóstico demostrativo y alertas DTC desde backend (hardware OBD-II físico pendiente para etapa futura).], [*Implementada en versión desplegada* (v1.0.5-develop)],
-  [*H2: Mundo real*], [DTC e i18n], [Código crudo `P0135` incomprensible y cadenas sin selector de idioma.], [3], [Explicación en lenguaje natural, semáforo de severidad y selector global ES/EN.], [*Implementada y verificada* (v1.0.5-develop; Fig. 4.3.3.2 y Sec. 4.2.3.6)],
+  [*H2: Mundo real*], [DTC e i18n], [Código crudo `P0135` incomprensible y cadenas sin selector de idioma.], [3], [Explicación en lenguaje natural, semáforo de severidad y selector global ES/EN.], [*Implementada y verificada* (v1.0.5-develop; Figura 488 y Sec. 4.2.3.6)],
   [*H3: Control*], [Mi Garaje], [Riesgo de eliminar accidentalmente el vehículo principal.], [3], [Persistencia y etiquetado del vehículo principal ocultando su botón de borrado.], [*Implementada en versión desplegada* (v1.0.5-develop)],
   [*H4: Consistencia*], [Navegación], [Barras superiores e inferiores heterogéneas respecto a Flutter.], [1], [Unificación con `ShiftIQPageHeader` y barra inferior flotante en paridad.], [*Implementada y verificada* (v1.0.5-develop; Sec. 4.2.3.6 Evidencias 3 y 4)],
   [*H5: Prevención*], [Registro Vehicular], [Ingreso de placas o VIN con formato no estándar.], [2], [Validación de placa y VIN de 17 caracteres en registro vehicular.], [*Implementada en versión desplegada* (v0.1.0 / v1.0.5-develop)],
   [*H6: Reconocimiento*], [Talleres Afiliados], [Ausencia de mapa interactivo real, bahías y calificación.], [2], [Mapa interactivo MapLibre con coordenadas reales, bahías y calificación.], [*Implementada en versión desplegada* (v1.0.5-develop)],
   [*H7: Flexibilidad*], [Home Conductor], [Navegación adicional para ver resumen de flota y alertas.], [1], [Resumen analítico de salud vehicular y accesos directos en inicio.], [*Implementada y verificada* (v1.0.5-develop; Sec. 4.2.3.6 Evidencia 3)],
-  [*H8: Minimalismo*], [Detalle de Falla], [Exceso de tablas crudas del protocolo automotriz.], [2], [Tarjeta limpia de diagnóstico con severidad y alerta identificada.], [*Implementada y verificada* (v1.0.5-develop; Fig. 4.3.3.2 y Sec. 4.2.3.6)],
+  [*H8: Minimalismo*], [Detalle de Falla], [Exceso de tablas crudas del protocolo automotriz.], [2], [Tarjeta limpia de diagnóstico con severidad y alerta identificada.], [*Implementada y verificada* (v1.0.5-develop; Figura 488 y Sec. 4.2.3.6)],
   [*H9: Errores*], [Consumo de API], [Fallos ante campos nulos o respuestas incompletas de citas y perfiles.], [3], [Fallbacks tolerantes a nulos en DTOs y manejo controlado de red.], [*Implementada en versión desplegada* (v1.0.5-develop)],
   [*H10: Ayuda*], [Escáner OBD-II], [Desconocimiento de la ubicación física del puerto OBD-II.], [2], [Botón de ayuda con ilustración del habitáculo automotriz.], [*Propuesta evolutiva post-curso*],
 )
@@ -2273,7 +2273,7 @@ Cada hallazgo fue clasificado según la escala de severidad de Nielsen (0 a 4) y
 #align(center)[
   #figure(
     image("assets/chapter-4/heuristics/heuristic_kotlin_obd2.png", height: 10cm),
-    caption: [Figura 4.3.3.2: Evidencia de Usabilidad en ShiftIQ Driver App (Kotlin) -- Diagnóstico OBD-II Demostrativo y Alerta DTC P0135.]
+    caption: [Evidencia de Usabilidad en ShiftIQ Driver App (Kotlin) -- Diagnóstico OBD-II Demostrativo y Alerta DTC P0135.]
   )
 ]
 #v(1em)

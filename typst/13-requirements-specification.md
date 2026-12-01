@@ -1214,7 +1214,7 @@
   ],
 )
 
-#v(0.5em)
+#pagebreak()
 === 2.4.2. Impact Mapping
 
 El Impact Mapping articula, para cada segmento objetivo de ShiftIq, el *Goal* de negocio, los *Actors* que pueden influir en su logro, los *Impacts* (cambios de comportamiento) y los *Deliverables* del Product Backlog.
@@ -1223,28 +1223,28 @@ El Impact Mapping articula, para cada segmento objetivo de ShiftIq, el *Goal* de
 
 Como se ilustra en la *Figura 16*, el mapa de impacto del segmento B2B estructura las metas de captación, los actores involucrados y las entregas requeridas para los talleres mecánicos:
 
-#v(0.3em)
+#v(0.2em)
 #align(center)[
   #figure(
-    image("assets/chapter-2/needfinding/impact-mapping-segmento-1.png", height: 19.5cm),
+    image("assets/chapter-2/needfinding/impact-mapping-segmento-1.png", height: 18.2cm),
     caption: [Impact Mapping -- Segmento Objetivo 1 (Dueños / Administradores de talleres)]
   )
 ]
-#v(0.3em)
 
+#pagebreak()
 ==== Segmento Objetivo 2 -- Conductores (B2C)
 
 De manera complementaria, en la *Figura 17* se modela el mapa de impacto enfocado en los conductores particulares (B2C), orientando los entregables hacia la prevención y la confianza:
 
-#v(0.3em)
+#v(0.2em)
 #align(center)[
   #figure(
-    image("assets/chapter-2/needfinding/impact-mapping-segmento-2.png", height: 19.5cm),
+    image("assets/chapter-2/needfinding/impact-mapping-segmento-2.png", height: 19.2cm),
     caption: [Impact Mapping -- Segmento Objetivo 2 (Conductores de Lima)]
   )
 ]
-#v(0.3em)
 
+#pagebreak()
 === 2.4.3. Product Backlog
 
 #text(weight: "bold", size: 10.5pt, fill: rgb("#1e3a8a"))[Orden de User Stories y Technical Stories]
