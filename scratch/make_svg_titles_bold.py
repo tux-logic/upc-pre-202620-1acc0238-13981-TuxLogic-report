@@ -1,6 +1,8 @@
 import re
 import sys
 
+import utils.transport
+import utils.session
 def make_titles_bold(svg_path):
     with open(svg_path, 'r', encoding='utf-8') as f:
         content = f.read()
