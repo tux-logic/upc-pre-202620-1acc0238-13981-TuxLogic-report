@@ -1985,23 +1985,31 @@ En esta sección se presenta la ejecución funcional de ambas aplicaciones móvi
 ]
 #v(0.5em)
 
-2. *ShiftIQ Driver App (Kotlin -- Segmento Conductores):* Resumen de salud vehicular y estado de flota e historial de servicios desde la cuenta cliente, junto con la gestión de Mis Vehículos, registro de nuevas unidades y acceso al módulo de diagnóstico OBD-II demostrativo.
+2. *ShiftIQ Driver App (Kotlin -- Segmento Conductores y Paridad Multi-Rol):* Video demostrativo de validación funcional del Sprint 3 sobre `shiftiq-mobile-app` (inicio de sesión bilingüe ES/EN, agenda de próximas citas en sede `AT Motors Miraflores` y cierre/liquidación de la orden de trabajo `MIR-01-000001` en estado *Pagada* por `S/ 195.00`):
+   - *Enlace al video de validación del Sprint 3 (Kotlin -- SharePoint Stream):* #link("https://upcedupe-my.sharepoint.com/personal/u202224130_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu202224130%5Fupc%5Fedu%5Fpe%2FDocuments%2Fupc%2Dpre%2D202620%2D1acc0238%2D13981%2DTux%2DLogic%2Dvalidation%2Dsprint%2D3%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Eebf5f454%2D1365%2D43d6%2D9203%2Dd0a9349fd4ed")[Ver Video de Validación Sprint 3 Kotlin (`upc-pre-202620-1acc0238-13981-Tux-Logic-validation-sprint-3.mp4`)]
 
 #v(0.3em)
+#align(center)[
+  #figure(
+    image("assets/chapter-4/sprint-3/s3-validation-video-login.jpg", width: 82%),
+    caption: [Evidencia 3: ShiftIQ Driver App (Kotlin) -- Video de Validación Sprint 3 e Inicio de Sesión Bilingüe ES/EN.]
+  )
+]
+#v(0.4em)
 #align(center)[
   #grid(
     columns: (1fr, 1fr),
     gutter: 14pt,
     [
       #figure(
-        image("assets/chapter-4/sprint-3/kotlin_execution_customer_home.jpg", height: 9.2cm),
-        caption: [Evidencia 3: ShiftIQ Driver App (Kotlin) -- Resumen de Cuenta Cliente y Flota.]
+        image("assets/chapter-4/sprint-3/s3-validation-appointments.jpg", height: 9.2cm),
+        caption: [Evidencia 4: ShiftIQ Driver App (Kotlin) -- Gestión y Agenda de Próximas Citas en Sede.]
       )
     ],
     [
       #figure(
-        image("assets/chapter-4/sprint-3/kotlin_execution_vehicles_obd.jpg", height: 9.2cm),
-        caption: [Evidencia 4: ShiftIQ Driver App (Kotlin) -- Mis Vehículos y Diagnóstico OBD-II.]
+        image("assets/chapter-4/sprint-3/s3-validation-work-order-paid.jpg", height: 9.2cm),
+        caption: [Evidencia 5: ShiftIQ Driver App (Kotlin) -- Orden de Trabajo `MIR-01-000001` Pagada y Tareas Completadas.]
       )
     ]
   )
@@ -2212,13 +2220,13 @@ Cada hallazgo fue clasificado según la escala de severidad de Nielsen (0 a 4) y
     [#text(fill: white, weight: "bold")[Estado y Trazabilidad]],
   ),
   [*H1: Visibilidad*], [Espacio Mecánico], [Sin indicador inmediato de carga al cambiar estado de tarea.], [2], [Barra lineal no bloqueante `ShiftIQTopProgressBar` y esqueletos de carga.], [*Implementada en versión desplegada* (v0.1.0 / v1.0.18-develop)],
-  [*H2: Mundo real*], [Órdenes y UI], [Estados y etiquetas técnicas expuestas en inglés.], [2], [Localización completa ES/EN mediante archivos ARB.], [*Implementada y verificada* (v1.0.18-develop; Figura 487 y Sec. 4.2.3.6)],
+  [*H2: Mundo real*], [Órdenes y UI], [Estados y etiquetas técnicas expuestas en inglés.], [2], [Localización completa ES/EN mediante archivos ARB.], [*Implementada y verificada* (v1.0.18-develop; Figuras 488 a 490)],
   [*H3: Control*], [Formulario OT], [Cierre accidental de pantalla sin confirmación de descarte.], [3], [Widget `PopScope` con diálogo de confirmación al salir con cambios.], [*Propuesta evolutiva post-curso*],
-  [*H4: Consistencia*], [Sucursales / Inv.], [Iconografía y encabezados heterogéneos entre módulos.], [1], [Estandarización bajo Material Design 3 y `ShiftIQPageHeader`.], [*Implementada y verificada* (v1.0.18-develop; Figura 487 y Sec. 4.2.3.6)],
+  [*H4: Consistencia*], [Sucursales / Inv.], [Iconografía y encabezados heterogéneos entre módulos.], [1], [Estandarización bajo Material Design 3 y `ShiftIQPageHeader`.], [*Implementada y verificada* (v1.0.18-develop; Figuras 488 a 490)],
   [*H5: Prevención*], [Sedes y Horarios], [Permitía operar sin sucursal asignada o fuera de atención.], [3], [Gobierno por roles y reserva acotada a horarios y feriados del taller.], [*Implementada en versión desplegada* (v0.2.0 / v1.0.18-develop)],
   [*H6: Reconocimiento*], [Asignación Auto], [Digitación manual completa de la placa al abrir orden.], [2], [Campo `Autocomplete` con búsqueda predictiva de vehículos registrados.], [*Propuesta evolutiva post-curso*],
-  [*H7: Flexibilidad*], [Selector Citas], [Selector nativo de hora poco ergonómico en dispositivos táctiles.], [2], [Selector de rueda `ShiftIQTimePickerSheet` y agenda por bahías.], [*Implementada y verificada* (v1.0.18-develop; Sec. 4.2.3.6 Evidencia 1)],
-  [*H8: Minimalismo*], [Dashboard y Pagos], [Saturación de métricas secundarias en pantalla.], [1], [Reorganización minimalista con tarjetas de resumen y pestañas.], [*Implementada y verificada* (v1.0.18-develop; Sec. 4.2.3.6 Evidencia 2)],
+  [*H7: Flexibilidad*], [Selector Citas], [Selector nativo de hora poco ergonómico en dispositivos táctiles.], [2], [Selector de rueda `ShiftIQTimePickerSheet` y agenda por bahías.], [*Implementada y verificada* (v1.0.18-develop; Figura 489)],
+  [*H8: Minimalismo*], [Dashboard y Pagos], [Saturación de métricas secundarias en pantalla.], [1], [Reorganización minimalista con tarjetas de resumen y pestañas.], [*Implementada y verificada* (v1.0.18-develop; Figura 490)],
   [*H9: Errores*], [Login y Red], [Mensajes técnicos crudos ante fallos HTTP o arranque en frío.], [3], [Timeouts extendidos, refresco automático de sesión y mensajes claros.], [*Implementada en versión desplegada* (v0.1.0 / v1.0.18-develop)],
   [*H10: Ayuda*], [Onboarding Taller], [Sin guía flotante inicial para inducir al personal técnico.], [2], [Guía interactiva con pantallas flotantes / tooltips de bienvenida.], [*Propuesta evolutiva post-curso* (sugerido en entrevista J. López)],
 )
@@ -2226,9 +2234,27 @@ Cada hallazgo fue clasificado según la escala de severidad de Nielsen (0 a 4) y
 #v(0.4em)
 
 #align(center)[
-  #figure(
-    image("assets/chapter-4/heuristics/heuristic_flutter_inventory.png", height: 10cm),
-    caption: [Evidencia de Usabilidad en ShiftIQ Workshop App (Flutter) -- Módulo de Inventario y Lotes B2B.]
+  #grid(
+    columns: (1fr, 1fr, 1fr),
+    gutter: 10pt,
+    [
+      #figure(
+        image("assets/chapter-4/heuristics/heuristic_flutter_inventory.png", height: 8.6cm),
+        caption: [Workshop App (Flutter) -- Inventario y Lotes B2B (H2, H4).]
+      )
+    ],
+    [
+      #figure(
+        image("assets/chapter-4/sprint-3/flutter_execution_workshop_b2b.jpg", height: 8.6cm),
+        caption: [Workshop App (Flutter) -- Agenda de Citas y Bahías (H5, H7).]
+      )
+    ],
+    [
+      #figure(
+        image("assets/chapter-4/sprint-3/flutter_execution_billing.jpg", height: 8.6cm),
+        caption: [Workshop App (Flutter) -- Pagos y Comprobantes Minimalista (H4, H8).]
+      )
+    ]
   )
 ]
 #v(0.5em)
@@ -2257,13 +2283,13 @@ Cada hallazgo fue clasificado según la escala de severidad de Nielsen (0 a 4) y
     [#text(fill: white, weight: "bold")[Estado y Trazabilidad]],
   ),
   [*H1: Visibilidad*], [Diagnóstico OBD-II], [Falta de claridad para distinguir datos de demostración de lectura física.], [2], [Indicadores de estado del diagnóstico demostrativo y alertas DTC desde backend (hardware OBD-II físico pendiente para etapa futura).], [*Implementada en versión desplegada* (v1.0.5-develop)],
-  [*H2: Mundo real*], [DTC e i18n], [Código crudo `P0135` incomprensible y cadenas sin selector de idioma.], [3], [Explicación en lenguaje natural, semáforo de severidad y selector global ES/EN.], [*Implementada y verificada* (v1.0.5-develop; Figura 488 y Sec. 4.2.3.6)],
+  [*H2: Mundo real*], [DTC e i18n], [Código crudo `P0135` incomprensible y cadenas sin selector de idioma.], [3], [Explicación en lenguaje natural, semáforo de severidad y selector global ES/EN.], [*Implementada y verificada* (v1.0.5-develop; Figura 491 y Sec. 4.2.3.6)],
   [*H3: Control*], [Mi Garaje], [Riesgo de eliminar accidentalmente el vehículo principal.], [3], [Persistencia y etiquetado del vehículo principal ocultando su botón de borrado.], [*Implementada en versión desplegada* (v1.0.5-develop)],
-  [*H4: Consistencia*], [Navegación], [Barras superiores e inferiores heterogéneas respecto a Flutter.], [1], [Unificación con `ShiftIQPageHeader` y barra inferior flotante en paridad.], [*Implementada y verificada* (v1.0.5-develop; Sec. 4.2.3.6 Evidencias 3 y 4)],
+  [*H4: Consistencia*], [Navegación], [Barras superiores e inferiores heterogéneas respecto a Flutter.], [1], [Unificación con `ShiftIQPageHeader` y barra inferior flotante en paridad.], [*Implementada y verificada* (v1.0.5-develop; Figuras 492 y 493)],
   [*H5: Prevención*], [Registro Vehicular], [Ingreso de placas o VIN con formato no estándar.], [2], [Validación de placa y VIN de 17 caracteres en registro vehicular.], [*Implementada en versión desplegada* (v0.1.0 / v1.0.5-develop)],
   [*H6: Reconocimiento*], [Talleres Afiliados], [Ausencia de mapa interactivo real, bahías y calificación.], [2], [Mapa interactivo MapLibre con coordenadas reales, bahías y calificación.], [*Implementada en versión desplegada* (v1.0.5-develop)],
-  [*H7: Flexibilidad*], [Home Conductor], [Navegación adicional para ver resumen de flota y alertas.], [1], [Resumen analítico de salud vehicular y accesos directos en inicio.], [*Implementada y verificada* (v1.0.5-develop; Sec. 4.2.3.6 Evidencia 3)],
-  [*H8: Minimalismo*], [Detalle de Falla], [Exceso de tablas crudas del protocolo automotriz.], [2], [Tarjeta limpia de diagnóstico con severidad y alerta identificada.], [*Implementada y verificada* (v1.0.5-develop; Figura 488 y Sec. 4.2.3.6)],
+  [*H7: Flexibilidad*], [Agenda Cliente], [Navegación adicional para consultar próximas citas y agendar mantenimiento.], [1], [Vista directa de próximas citas con botón flotante _Agendar cita_ y barra rápida.], [*Implementada y verificada* (v1.0.5-develop; Figura 492)],
+  [*H8: Minimalismo*], [Detalle de Falla y OT], [Exceso de tablas crudas y datos técnicos en pantalla.], [2], [Tarjetas limpias de diagnóstico DTC y resumen financiero claro en orden de trabajo.], [*Implementada y verificada* (v1.0.5-develop; Figuras 491 y 493)],
   [*H9: Errores*], [Consumo de API], [Fallos ante campos nulos o respuestas incompletas de citas y perfiles.], [3], [Fallbacks tolerantes a nulos en DTOs y manejo controlado de red.], [*Implementada en versión desplegada* (v1.0.5-develop)],
   [*H10: Ayuda*], [Escáner OBD-II], [Desconocimiento de la ubicación física del puerto OBD-II.], [2], [Botón de ayuda con ilustración del habitáculo automotriz.], [*Propuesta evolutiva post-curso*],
 )
@@ -2271,9 +2297,27 @@ Cada hallazgo fue clasificado según la escala de severidad de Nielsen (0 a 4) y
 #v(0.4em)
 
 #align(center)[
-  #figure(
-    image("assets/chapter-4/heuristics/heuristic_kotlin_obd2.png", height: 10cm),
-    caption: [Evidencia de Usabilidad en ShiftIQ Driver App (Kotlin) -- Diagnóstico OBD-II Demostrativo y Alerta DTC P0135.]
+  #grid(
+    columns: (1fr, 1fr, 1fr),
+    gutter: 10pt,
+    [
+      #figure(
+        image("assets/chapter-4/heuristics/heuristic_kotlin_obd2.png", height: 8.6cm),
+        caption: [Driver App (Kotlin) -- Diagnóstico OBD-II y Alerta DTC P0135 (H1, H2, H8).]
+      )
+    ],
+    [
+      #figure(
+        image("assets/chapter-4/sprint-3/s3-validation-appointments.jpg", height: 8.6cm),
+        caption: [Driver App (Kotlin) -- Agenda de Citas y Barra Unificada (H4, H7).]
+      )
+    ],
+    [
+      #figure(
+        image("assets/chapter-4/sprint-3/s3-validation-work-order-paid.jpg", height: 8.6cm),
+        caption: [Driver App (Kotlin) -- Orden de Trabajo `MIR-01-000001` Pagada (H4, H8).]
+      )
+    ]
   )
 ]
 #v(1em)
